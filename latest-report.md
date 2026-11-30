@@ -1,10 +1,10 @@
 # Mage-OS Project Health Report
-Generated: Sun, 29 Nov 2026 20:06:01 GMT
+Generated: Mon, 30 Nov 2026 06:58:07 GMT
 
 ## Summary
 - **176** active repositories across 2 organizations
-- **171** open issues (116 stale >90d)
-- **108** open PRs (26 stale >30d)
+- **167** open issues (115 stale >90d)
+- **99** open PRs (27 stale >30d)
 
 ## Top Action Items
 1. **[Issue: \[BUG\] sansec ecomscan workflow should be removed from this repo](https://github.com/mage-os/github-actions/issues/359)** in `github-actions` (mage-os) — Score: 75/100
@@ -33,26 +33,26 @@ Generated: Sun, 29 Nov 2026 20:06:01 GMT
 |----|------------|-----|--------|---------------|
 | [Fix missing tree-massactions.js file for admin orders mass actions](https://github.com/mage-os/theme-adminhtml-m137/pull/24) | theme-adminhtml-m137 (mage-os) | 448d | Hawksama | none |
 | [Add REST and GraphQL functional test workflows](https://github.com/mage-os/github-actions/pull/138) | github-actions (mage-os) | 349d | gowrizrh | changes_requested |
-| [ci: expose nginx port via warden override for e2e access](https://github.com/mage-os/github-actions/pull/346) | github-actions (mage-os) | 208d | digitalrisedorset | review_requested |
+| [ci: expose nginx port via warden override for e2e access](https://github.com/mage-os/github-actions/pull/346) | github-actions (mage-os) | 209d | digitalrisedorset | review_requested |
 | [ci(e2e): add Playwright-based E2E workflow for Mage-OS](https://github.com/mage-os/github-actions/pull/313) | github-actions (mage-os) | 207d | digitalrisedorset | commented |
+| [Add configurable branch protection patterns per repository](https://github.com/mage-os/terraform/pull/135) | terraform (mage-os) | 202d | rhoerr | review_requested |
 | [refactor(setup-di-compile) port restored Graycore implementation](https://github.com/mage-os/github-actions/pull/360) | github-actions (mage-os) | 201d | digitalrisedorset | review_requested |
-| [Add configurable branch protection patterns per repository](https://github.com/mage-os/terraform/pull/135) | terraform (mage-os) | 201d | rhoerr | review_requested |
-| [Add Lapce editor support documentation](https://github.com/mage-os-lab/magento2-lsp/pull/2) | magento2-lsp (mage-os-lab) | 146d | ProxiBlue | review_requested |
-| [ci: add check-extension](https://github.com/mage-os/module-rma/pull/45) | module-rma (mage-os) | 130d | damienwebdev | review_requested |
+| [Add Lapce editor support documentation](https://github.com/mage-os-lab/magento2-lsp/pull/2) | magento2-lsp (mage-os-lab) | 147d | ProxiBlue | review_requested |
+| [ci: add check-extension](https://github.com/mage-os/module-rma/pull/45) | module-rma (mage-os) | 131d | damienwebdev | review_requested |
 | [Add release-mageos orchestration skill](https://github.com/mage-os/generate-mirror-repo-js/pull/351) | generate-mirror-repo-js (mage-os) | 93d | marcelmtz | commented |
 | [fix issue #27: serialize the widget form the way a browser would](https://github.com/mage-os/module-page-builder-widget/pull/28) | module-page-builder-widget (mage-os) | 90d | lucafuser | review_requested |
 | [fix issue #25: stop overwriting the posted value of a source\_model select](https://github.com/mage-os/module-page-builder-widget/pull/26) | module-page-builder-widget (mage-os) | 90d | lucafuser | review_requested |
 | [fix issue #23: keep the widget when its preview cannot be rendered](https://github.com/mage-os/module-page-builder-widget/pull/24) | module-page-builder-widget (mage-os) | 90d | lucafuser | review_requested |
 | [Add Release Please support](https://github.com/mage-os-lab/module-blog-hyva/pull/2) | module-blog-hyva (mage-os-lab) | 89d | Sental | none |
-| [Capture the search request body on its span with MAGE\_PROFILER\_SEARCH=query](https://github.com/mage-os-lab/module-profiler/pull/4) | module-profiler (mage-os-lab) | 85d | paales | none |
-| [Open one run with the file request parameter and show captured search bodies](https://github.com/mage-os-lab/module-profiler-admin-ui/pull/1) | module-profiler-admin-ui (mage-os-lab) | 85d | paales | none |
+| [Capture the search request body on its span with MAGE\_PROFILER\_SEARCH=query](https://github.com/mage-os-lab/module-profiler/pull/4) | module-profiler (mage-os-lab) | 86d | paales | none |
+| [Open one run with the file request parameter and show captured search bodies](https://github.com/mage-os-lab/module-profiler-admin-ui/pull/1) | module-profiler-admin-ui (mage-os-lab) | 86d | paales | none |
 | [Fix widget security and Mage-OS 3.5 compatibility](https://github.com/mage-os-lab/module-widgetkit/pull/14) | module-widgetkit (mage-os-lab) | 80d | mattmacrocket | none |
-| [Pair a preference by its linked FQCN, not by line number](https://github.com/mage-os-lab/magento2-lsp/pull/3) | magento2-lsp (mage-os-lab) | 76d | kingletas | none |
+| [Pair a preference by its linked FQCN, not by line number](https://github.com/mage-os-lab/magento2-lsp/pull/3) | magento2-lsp (mage-os-lab) | 77d | kingletas | none |
 | [Automate release generation via pull request / commit history](https://github.com/mage-os/module-seo/pull/5) | module-seo (mage-os) | 74d | Sental | none |
-| [WIP: Admin dashboard performance and UX improvements](https://github.com/mage-os/mageos-magento2/pull/347) | mageos-magento2 (mage-os) | 68d | rhoerr | none |
-| [Add AdapterInterface helpers and replace MySQL-with Postgres](https://github.com/mage-os/mageos-magento2/pull/321) | mageos-magento2 (mage-os) | 40d | Genaker | changes_requested |
+| [WIP: Admin dashboard performance and UX improvements](https://github.com/mage-os/mageos-magento2/pull/347) | mageos-magento2 (mage-os) | 69d | rhoerr | none |
+| [Add AdapterInterface helpers and replace MySQL-with Postgres](https://github.com/mage-os/mageos-magento2/pull/321) | mageos-magento2 (mage-os) | 41d | Genaker | changes_requested |
 
-*...and 6 more stale PRs*
+*...and 7 more stale PRs*
 
 ## Stale Issues (>90 days)
 | Issue | Repository | Age |
@@ -60,7 +60,7 @@ Generated: Sun, 29 Nov 2026 20:06:01 GMT
 | [Write a Github Action that runs the MFTF tests of Magento 2 as described here https://developer.adobe.com/commerce/testing/functional-testing-framework/cicd/](https://github.com/mage-os/mageos-magento2/issues/7) | mageos-magento2 (mage-os) | 1493d |
 | [Write a Github Action that runs the integration tests of Magento 2 as described here https://developer.adobe.com/commerce/testing/guide/integration/](https://github.com/mage-os/mageos-magento2/issues/3) | mageos-magento2 (mage-os) | 1493d |
 | [Write a Github Actions that runs the Jasmine tests for the frontend https://developer.adobe.com/commerce/testing/guide/js/](https://github.com/mage-os/mageos-magento2/issues/6) | mageos-magento2 (mage-os) | 1492d |
-| [Write a Github Action that runs the the semantic version checker as defined by https://developer.adobe.com/commerce/testing/guide/svc/](https://github.com/mage-os/mageos-magento2/issues/5) | mageos-magento2 (mage-os) | 1488d |
+| [Write a Github Action that runs the the semantic version checker as defined by https://developer.adobe.com/commerce/testing/guide/svc/](https://github.com/mage-os/mageos-magento2/issues/5) | mageos-magento2 (mage-os) | 1489d |
 | [Host the Swagger API](https://github.com/mage-os/devdocs-website/issues/15) | devdocs-website (mage-os) | 1177d |
 | [Workflows On Inactive Repositories Should Remain Enabled](https://github.com/mage-os/terraform/issues/73) | terraform (mage-os) | 1175d |
 | [Topic: Explain how to add your own payment provider that uses the vault](https://github.com/mage-os/devdocs/issues/58) | devdocs (mage-os) | 1174d |
@@ -78,7 +78,7 @@ Generated: Sun, 29 Nov 2026 20:06:01 GMT
 | [\[FEAT\] Use \`composer.lock\` to find installed Magento version in \`store\` mode of \`get-magento-version\`](https://github.com/mage-os/github-actions/issues/129) | github-actions (mage-os) | 1165d |
 | [\[FEAT\] Add support for \`phpcs\_path\` phpcs in \`coding-standard\`](https://github.com/mage-os/github-actions/issues/133) | github-actions (mage-os) | 1165d |
 
-*...and 96 more stale issues*
+*...and 95 more stale issues*
 
 ## Missing Mirrors
 10 Magento repositories without Mage-OS mirrors.
