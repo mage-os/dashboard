@@ -1,15 +1,802 @@
 {
-  "generatedAt": "2026-12-09T01:25:45.187Z",
+  "generatedAt": "2026-12-09T03:25:01.874Z",
   "stats": {
     "totalRepos": 182,
-    "totalIssues": 225,
-    "totalPRs": 179,
+    "totalIssues": 216,
+    "totalPRs": 177,
     "stalePRs": 8,
     "staleIssues": 113
   },
   "organizations": {
     "mage-os": {
       "repositories": [
+        {
+          "name": "devdocs",
+          "url": "https://github.com/mage-os/devdocs",
+          "lastCommitDate": "2026-12-09T02:37:47Z",
+          "lastWorkflowRun": {
+            "date": "2026-12-09T02:37:52.000Z",
+            "conclusion": "success"
+          },
+          "issues": [
+            {
+              "title": "Docs quality roadmap after the page audit of November 2026",
+              "url": "https://github.com/mage-os/devdocs/issues/115",
+              "createdAt": "2026-11-30T11:13:57Z",
+              "updatedAt": "2026-12-09T02:37:52Z",
+              "ageDays": 0,
+              "staleLevel": "ok",
+              "labels": [
+                {
+                  "name": "documentation",
+                  "color": "0075ca"
+                }
+              ],
+              "priorityScore": 7,
+              "priorityFactors": {
+                "age": 0,
+                "reviewStatus": 0,
+                "labels": 7,
+                "repoActivity": 0
+              }
+            },
+            {
+              "title": "communityNote: the \"human reviewed\" flag is on the weakest pages",
+              "url": "https://github.com/mage-os/devdocs/issues/142",
+              "createdAt": "2026-11-30T11:15:40Z",
+              "updatedAt": "2026-12-09T02:03:02Z",
+              "ageDays": 0,
+              "staleLevel": "ok",
+              "labels": [
+                {
+                  "name": "documentation",
+                  "color": "0075ca"
+                }
+              ],
+              "priorityScore": 7,
+              "priorityFactors": {
+                "age": 0,
+                "reviewStatus": 0,
+                "labels": 7,
+                "repoActivity": 0
+              }
+            },
+            {
+              "title": "Audit follow-ups: frontend, Hyvä and Luma pages",
+              "url": "https://github.com/mage-os/devdocs/issues/144",
+              "createdAt": "2026-11-30T11:15:47Z",
+              "updatedAt": "2026-12-01T08:51:49Z",
+              "ageDays": 7,
+              "staleLevel": "ok",
+              "labels": [
+                {
+                  "name": "documentation",
+                  "color": "0075ca"
+                }
+              ],
+              "priorityScore": 9,
+              "priorityFactors": {
+                "age": 2,
+                "reviewStatus": 0,
+                "labels": 7,
+                "repoActivity": 0
+              }
+            },
+            {
+              "title": "Mark the 4.0.0 workarounds consistently and link their upstream issues",
+              "url": "https://github.com/mage-os/devdocs/issues/138",
+              "createdAt": "2026-11-30T11:15:24Z",
+              "updatedAt": "2026-12-01T08:51:47Z",
+              "ageDays": 7,
+              "staleLevel": "ok",
+              "labels": [
+                {
+                  "name": "documentation",
+                  "color": "0075ca"
+                }
+              ],
+              "priorityScore": 9,
+              "priorityFactors": {
+                "age": 2,
+                "reviewStatus": 0,
+                "labels": 7,
+                "repoActivity": 0
+              }
+            },
+            {
+              "title": "Audit follow-ups: extension, security, community and reference pages",
+              "url": "https://github.com/mage-os/devdocs/issues/149",
+              "createdAt": "2026-11-30T11:16:07Z",
+              "updatedAt": "2026-11-30T11:28:44Z",
+              "ageDays": 8,
+              "staleLevel": "ok",
+              "labels": [
+                {
+                  "name": "documentation",
+                  "color": "0075ca"
+                }
+              ],
+              "priorityScore": 10,
+              "priorityFactors": {
+                "age": 3,
+                "reviewStatus": 0,
+                "labels": 7,
+                "repoActivity": 0
+              }
+            },
+            {
+              "title": "Topic: AMPQ Queues and Bulk API",
+              "url": "https://github.com/mage-os/devdocs/issues/66",
+              "createdAt": "2023-09-21T08:50:56Z",
+              "updatedAt": "2026-11-30T11:16:27Z",
+              "ageDays": 8,
+              "staleLevel": "ok",
+              "labels": [
+                {
+                  "name": "help wanted",
+                  "color": "008672"
+                }
+              ],
+              "priorityScore": 3,
+              "priorityFactors": {
+                "age": 3,
+                "reviewStatus": 0,
+                "labels": 0,
+                "repoActivity": 0
+              }
+            },
+            {
+              "title": "Topic: Inspect a project before you change it",
+              "url": "https://github.com/mage-os/devdocs/issues/126",
+              "createdAt": "2026-11-30T11:14:38Z",
+              "updatedAt": "2026-11-30T11:16:22Z",
+              "ageDays": 8,
+              "staleLevel": "ok",
+              "labels": [
+                {
+                  "name": "documentation",
+                  "color": "0075ca"
+                },
+                {
+                  "name": "help wanted",
+                  "color": "008672"
+                }
+              ],
+              "priorityScore": 10,
+              "priorityFactors": {
+                "age": 3,
+                "reviewStatus": 0,
+                "labels": 7,
+                "repoActivity": 0
+              }
+            },
+            {
+              "title": "File references: add module.xml, config.xml and the other missing files",
+              "url": "https://github.com/mage-os/devdocs/issues/124",
+              "createdAt": "2026-11-30T11:14:31Z",
+              "updatedAt": "2026-11-30T11:16:17Z",
+              "ageDays": 8,
+              "staleLevel": "ok",
+              "labels": [
+                {
+                  "name": "documentation",
+                  "color": "0075ca"
+                },
+                {
+                  "name": "help wanted",
+                  "color": "008672"
+                }
+              ],
+              "priorityScore": 10,
+              "priorityFactors": {
+                "age": 3,
+                "reviewStatus": 0,
+                "labels": 7,
+                "repoActivity": 0
+              }
+            },
+            {
+              "title": "Audit follow-ups: file reference pages",
+              "url": "https://github.com/mage-os/devdocs/issues/150",
+              "createdAt": "2026-11-30T11:16:11Z",
+              "updatedAt": "2026-11-30T11:16:11Z",
+              "ageDays": 8,
+              "staleLevel": "ok",
+              "labels": [
+                {
+                  "name": "documentation",
+                  "color": "0075ca"
+                }
+              ],
+              "priorityScore": 10,
+              "priorityFactors": {
+                "age": 3,
+                "reviewStatus": 0,
+                "labels": 7,
+                "repoActivity": 0
+              }
+            },
+            {
+              "title": "Audit follow-ups: deployment, performance and scalability pages",
+              "url": "https://github.com/mage-os/devdocs/issues/148",
+              "createdAt": "2026-11-30T11:16:03Z",
+              "updatedAt": "2026-11-30T11:16:03Z",
+              "ageDays": 8,
+              "staleLevel": "ok",
+              "labels": [
+                {
+                  "name": "documentation",
+                  "color": "0075ca"
+                }
+              ],
+              "priorityScore": 10,
+              "priorityFactors": {
+                "age": 3,
+                "reviewStatus": 0,
+                "labels": 7,
+                "repoActivity": 0
+              }
+            },
+            {
+              "title": "Audit follow-ups: testing pages",
+              "url": "https://github.com/mage-os/devdocs/issues/147",
+              "createdAt": "2026-11-30T11:16:00Z",
+              "updatedAt": "2026-11-30T11:16:00Z",
+              "ageDays": 8,
+              "staleLevel": "ok",
+              "labels": [
+                {
+                  "name": "documentation",
+                  "color": "0075ca"
+                }
+              ],
+              "priorityScore": 10,
+              "priorityFactors": {
+                "age": 3,
+                "reviewStatus": 0,
+                "labels": 7,
+                "repoActivity": 0
+              }
+            },
+            {
+              "title": "Audit follow-ups: API pages",
+              "url": "https://github.com/mage-os/devdocs/issues/146",
+              "createdAt": "2026-11-30T11:15:55Z",
+              "updatedAt": "2026-11-30T11:15:55Z",
+              "ageDays": 8,
+              "staleLevel": "ok",
+              "labels": [
+                {
+                  "name": "documentation",
+                  "color": "0075ca"
+                }
+              ],
+              "priorityScore": 10,
+              "priorityFactors": {
+                "age": 3,
+                "reviewStatus": 0,
+                "labels": 7,
+                "repoActivity": 0
+              }
+            },
+            {
+              "title": "Audit follow-ups: backend pages",
+              "url": "https://github.com/mage-os/devdocs/issues/145",
+              "createdAt": "2026-11-30T11:15:51Z",
+              "updatedAt": "2026-11-30T11:15:51Z",
+              "ageDays": 8,
+              "staleLevel": "ok",
+              "labels": [
+                {
+                  "name": "documentation",
+                  "color": "0075ca"
+                }
+              ],
+              "priorityScore": 10,
+              "priorityFactors": {
+                "age": 3,
+                "reviewStatus": 0,
+                "labels": 7,
+                "repoActivity": 0
+              }
+            },
+            {
+              "title": "Audit follow-ups: introduction, architecture and development basics pages",
+              "url": "https://github.com/mage-os/devdocs/issues/143",
+              "createdAt": "2026-11-30T11:15:44Z",
+              "updatedAt": "2026-11-30T11:15:44Z",
+              "ageDays": 8,
+              "staleLevel": "ok",
+              "labels": [
+                {
+                  "name": "documentation",
+                  "color": "0075ca"
+                }
+              ],
+              "priorityScore": 10,
+              "priorityFactors": {
+                "age": 3,
+                "reviewStatus": 0,
+                "labels": 7,
+                "repoActivity": 0
+              }
+            },
+            {
+              "title": "Agree on page conventions and write them into the contribution guide",
+              "url": "https://github.com/mage-os/devdocs/issues/140",
+              "createdAt": "2026-11-30T11:15:32Z",
+              "updatedAt": "2026-11-30T11:15:32Z",
+              "ageDays": 8,
+              "staleLevel": "ok",
+              "labels": [
+                {
+                  "name": "documentation",
+                  "color": "0075ca"
+                }
+              ],
+              "priorityScore": 10,
+              "priorityFactors": {
+                "age": 3,
+                "reviewStatus": 0,
+                "labels": 7,
+                "repoActivity": 0
+              }
+            },
+            {
+              "title": "Remove duplicated content: one home per topic, links from the others",
+              "url": "https://github.com/mage-os/devdocs/issues/139",
+              "createdAt": "2026-11-30T11:15:28Z",
+              "updatedAt": "2026-11-30T11:15:28Z",
+              "ageDays": 8,
+              "staleLevel": "ok",
+              "labels": [
+                {
+                  "name": "documentation",
+                  "color": "0075ca"
+                }
+              ],
+              "priorityScore": 10,
+              "priorityFactors": {
+                "age": 3,
+                "reviewStatus": 0,
+                "labels": 7,
+                "repoActivity": 0
+              }
+            },
+            {
+              "title": "Resolve statements that contradict each other across pages",
+              "url": "https://github.com/mage-os/devdocs/issues/137",
+              "createdAt": "2026-11-30T11:15:20Z",
+              "updatedAt": "2026-11-30T11:15:20Z",
+              "ageDays": 8,
+              "staleLevel": "ok",
+              "labels": [
+                {
+                  "name": "documentation",
+                  "color": "0075ca"
+                }
+              ],
+              "priorityScore": 10,
+              "priorityFactors": {
+                "age": 3,
+                "reviewStatus": 0,
+                "labels": 7,
+                "repoActivity": 0
+              }
+            },
+            {
+              "title": "Rework the security features page",
+              "url": "https://github.com/mage-os/devdocs/issues/136",
+              "createdAt": "2026-11-30T11:15:16Z",
+              "updatedAt": "2026-11-30T11:15:16Z",
+              "ageDays": 8,
+              "staleLevel": "ok",
+              "labels": [
+                {
+                  "name": "documentation",
+                  "color": "0075ca"
+                }
+              ],
+              "priorityScore": 10,
+              "priorityFactors": {
+                "age": 3,
+                "reviewStatus": 0,
+                "labels": 7,
+                "repoActivity": 0
+              }
+            },
+            {
+              "title": "Basic configuration: cover the rest of env.php, config.php and config:set",
+              "url": "https://github.com/mage-os/devdocs/issues/135",
+              "createdAt": "2026-11-30T11:15:12Z",
+              "updatedAt": "2026-11-30T11:15:12Z",
+              "ageDays": 8,
+              "staleLevel": "ok",
+              "labels": [
+                {
+                  "name": "documentation",
+                  "color": "0075ca"
+                }
+              ],
+              "priorityScore": 10,
+              "priorityFactors": {
+                "age": 3,
+                "reviewStatus": 0,
+                "labels": 7,
+                "repoActivity": 0
+              }
+            },
+            {
+              "title": "Versions and updates: add a release table and a tested upgrade path",
+              "url": "https://github.com/mage-os/devdocs/issues/134",
+              "createdAt": "2026-11-30T11:15:09Z",
+              "updatedAt": "2026-11-30T11:15:09Z",
+              "ageDays": 8,
+              "staleLevel": "ok",
+              "labels": [
+                {
+                  "name": "documentation",
+                  "color": "0075ca"
+                }
+              ],
+              "priorityScore": 10,
+              "priorityFactors": {
+                "age": 3,
+                "reviewStatus": 0,
+                "labels": 7,
+                "repoActivity": 0
+              }
+            },
+            {
+              "title": "Rework the custom shipping carrier tutorial",
+              "url": "https://github.com/mage-os/devdocs/issues/133",
+              "createdAt": "2026-11-30T11:15:05Z",
+              "updatedAt": "2026-11-30T11:15:05Z",
+              "ageDays": 8,
+              "staleLevel": "ok",
+              "labels": [
+                {
+                  "name": "documentation",
+                  "color": "0075ca"
+                }
+              ],
+              "priorityScore": 10,
+              "priorityFactors": {
+                "age": 3,
+                "reviewStatus": 0,
+                "labels": 7,
+                "repoActivity": 0
+              }
+            },
+            {
+              "title": "Rewrite the development workflows page around the daily Mage-OS workflow",
+              "url": "https://github.com/mage-os/devdocs/issues/132",
+              "createdAt": "2026-11-30T11:15:01Z",
+              "updatedAt": "2026-11-30T11:15:01Z",
+              "ageDays": 8,
+              "staleLevel": "ok",
+              "labels": [
+                {
+                  "name": "documentation",
+                  "color": "0075ca"
+                }
+              ],
+              "priorityScore": 10,
+              "priorityFactors": {
+                "age": 3,
+                "reviewStatus": 0,
+                "labels": 7,
+                "repoActivity": 0
+              }
+            },
+            {
+              "title": "Topic: Customize the checkout",
+              "url": "https://github.com/mage-os/devdocs/issues/127",
+              "createdAt": "2026-11-30T11:14:42Z",
+              "updatedAt": "2026-11-30T11:14:42Z",
+              "ageDays": 8,
+              "staleLevel": "ok",
+              "labels": [
+                {
+                  "name": "documentation",
+                  "color": "0075ca"
+                },
+                {
+                  "name": "help wanted",
+                  "color": "008672"
+                }
+              ],
+              "priorityScore": 10,
+              "priorityFactors": {
+                "age": 3,
+                "reviewStatus": 0,
+                "labels": 7,
+                "repoActivity": 0
+              }
+            },
+            {
+              "title": "Topic: Private content and customer sections on Luma",
+              "url": "https://github.com/mage-os/devdocs/issues/123",
+              "createdAt": "2026-11-30T11:14:27Z",
+              "updatedAt": "2026-11-30T11:14:27Z",
+              "ageDays": 8,
+              "staleLevel": "ok",
+              "labels": [
+                {
+                  "name": "documentation",
+                  "color": "0075ca"
+                },
+                {
+                  "name": "help wanted",
+                  "color": "008672"
+                }
+              ],
+              "priorityScore": 10,
+              "priorityFactors": {
+                "age": 3,
+                "reviewStatus": 0,
+                "labels": 7,
+                "repoActivity": 0
+              }
+            },
+            {
+              "title": "Topic: Admin grids and forms",
+              "url": "https://github.com/mage-os/devdocs/issues/119",
+              "createdAt": "2026-11-30T11:14:12Z",
+              "updatedAt": "2026-11-30T11:14:12Z",
+              "ageDays": 8,
+              "staleLevel": "ok",
+              "labels": [
+                {
+                  "name": "documentation",
+                  "color": "0075ca"
+                },
+                {
+                  "name": "help wanted",
+                  "color": "008672"
+                }
+              ],
+              "priorityScore": 10,
+              "priorityFactors": {
+                "age": 3,
+                "reviewStatus": 0,
+                "labels": 7,
+                "repoActivity": 0
+              }
+            },
+            {
+              "title": "Topic: Storefront controllers and routing",
+              "url": "https://github.com/mage-os/devdocs/issues/118",
+              "createdAt": "2026-11-30T11:14:08Z",
+              "updatedAt": "2026-11-30T11:14:08Z",
+              "ageDays": 8,
+              "staleLevel": "ok",
+              "labels": [
+                {
+                  "name": "documentation",
+                  "color": "0075ca"
+                },
+                {
+                  "name": "help wanted",
+                  "color": "008672"
+                }
+              ],
+              "priorityScore": 10,
+              "priorityFactors": {
+                "age": 3,
+                "reviewStatus": 0,
+                "labels": 7,
+                "repoActivity": 0
+              }
+            },
+            {
+              "title": "Topic: How to integrate your own payment provider",
+              "url": "https://github.com/mage-os/devdocs/issues/52",
+              "createdAt": "2023-09-12T13:42:14Z",
+              "updatedAt": "2024-10-09T11:49:44Z",
+              "ageDays": 790,
+              "staleLevel": "critical",
+              "labels": [
+                {
+                  "name": "help wanted",
+                  "color": "008672"
+                }
+              ],
+              "priorityScore": 55,
+              "priorityFactors": {
+                "age": 30,
+                "reviewStatus": 0,
+                "labels": 0,
+                "repoActivity": 25
+              }
+            },
+            {
+              "title": "Topic: Encryption Key Management",
+              "url": "https://github.com/mage-os/devdocs/issues/69",
+              "createdAt": "2023-09-26T10:05:36Z",
+              "updatedAt": "2024-03-18T17:55:12Z",
+              "ageDays": 995,
+              "staleLevel": "critical",
+              "labels": [
+                {
+                  "name": "help wanted",
+                  "color": "008672"
+                }
+              ],
+              "priorityScore": 55,
+              "priorityFactors": {
+                "age": 30,
+                "reviewStatus": 0,
+                "labels": 0,
+                "repoActivity": 25
+              }
+            },
+            {
+              "title": "Interactive GraphQL Reference",
+              "url": "https://github.com/mage-os/devdocs/issues/74",
+              "createdAt": "2023-10-10T13:35:01Z",
+              "updatedAt": "2023-10-19T07:30:33Z",
+              "ageDays": 1146,
+              "staleLevel": "critical",
+              "labels": [],
+              "priorityScore": 55,
+              "priorityFactors": {
+                "age": 30,
+                "reviewStatus": 0,
+                "labels": 0,
+                "repoActivity": 25
+              }
+            },
+            {
+              "title": "Topic: Explain how to create custom product types",
+              "url": "https://github.com/mage-os/devdocs/issues/53",
+              "createdAt": "2023-09-12T13:42:38Z",
+              "updatedAt": "2023-09-15T15:14:48Z",
+              "ageDays": 1180,
+              "staleLevel": "critical",
+              "labels": [
+                {
+                  "name": "help wanted",
+                  "color": "008672"
+                }
+              ],
+              "priorityScore": 55,
+              "priorityFactors": {
+                "age": 30,
+                "reviewStatus": 0,
+                "labels": 0,
+                "repoActivity": 25
+              }
+            },
+            {
+              "title": "Topic: Explain the different possibilities to CLEANLY import/export data! ",
+              "url": "https://github.com/mage-os/devdocs/issues/60",
+              "createdAt": "2023-09-14T10:33:06Z",
+              "updatedAt": "2023-09-15T08:17:55Z",
+              "ageDays": 1180,
+              "staleLevel": "critical",
+              "labels": [
+                {
+                  "name": "help wanted",
+                  "color": "008672"
+                }
+              ],
+              "priorityScore": 55,
+              "priorityFactors": {
+                "age": 30,
+                "reviewStatus": 0,
+                "labels": 0,
+                "repoActivity": 25
+              }
+            },
+            {
+              "title": "Topic: Explain how to add your own payment provider that uses the vault",
+              "url": "https://github.com/mage-os/devdocs/issues/58",
+              "createdAt": "2023-09-12T13:45:48Z",
+              "updatedAt": "2023-09-12T13:47:37Z",
+              "ageDays": 1183,
+              "staleLevel": "critical",
+              "labels": [
+                {
+                  "name": "help wanted",
+                  "color": "008672"
+                }
+              ],
+              "priorityScore": 55,
+              "priorityFactors": {
+                "age": 30,
+                "reviewStatus": 0,
+                "labels": 0,
+                "repoActivity": 25
+              }
+            },
+            {
+              "title": "Topic: Explain how to add your own 2FA Provider",
+              "url": "https://github.com/mage-os/devdocs/issues/56",
+              "createdAt": "2023-09-12T13:44:47Z",
+              "updatedAt": "2023-09-12T13:46:43Z",
+              "ageDays": 1183,
+              "staleLevel": "critical",
+              "labels": [
+                {
+                  "name": "help wanted",
+                  "color": "008672"
+                }
+              ],
+              "priorityScore": 55,
+              "priorityFactors": {
+                "age": 30,
+                "reviewStatus": 0,
+                "labels": 0,
+                "repoActivity": 25
+              }
+            },
+            {
+              "title": "Topic: Explain how to add your own authorization provider",
+              "url": "https://github.com/mage-os/devdocs/issues/55",
+              "createdAt": "2023-09-12T13:44:32Z",
+              "updatedAt": "2023-09-12T13:46:42Z",
+              "ageDays": 1183,
+              "staleLevel": "critical",
+              "labels": [
+                {
+                  "name": "help wanted",
+                  "color": "008672"
+                }
+              ],
+              "priorityScore": 55,
+              "priorityFactors": {
+                "age": 30,
+                "reviewStatus": 0,
+                "labels": 0,
+                "repoActivity": 25
+              }
+            },
+            {
+              "title": "Topic: Explain how to add your own server-side analytics provider",
+              "url": "https://github.com/mage-os/devdocs/issues/54",
+              "createdAt": "2023-09-12T13:44:18Z",
+              "updatedAt": "2023-09-12T13:46:42Z",
+              "ageDays": 1183,
+              "staleLevel": "critical",
+              "labels": [
+                {
+                  "name": "help wanted",
+                  "color": "008672"
+                }
+              ],
+              "priorityScore": 55,
+              "priorityFactors": {
+                "age": 30,
+                "reviewStatus": 0,
+                "labels": 0,
+                "repoActivity": 25
+              }
+            },
+            {
+              "title": "Topic: How to integrate your own search engine",
+              "url": "https://github.com/mage-os/devdocs/issues/51",
+              "createdAt": "2023-09-12T13:39:14Z",
+              "updatedAt": "2023-09-12T13:44:08Z",
+              "ageDays": 1183,
+              "staleLevel": "critical",
+              "labels": [
+                {
+                  "name": "help wanted",
+                  "color": "008672"
+                }
+              ],
+              "priorityScore": 55,
+              "priorityFactors": {
+                "age": 30,
+                "reviewStatus": 0,
+                "labels": 0,
+                "repoActivity": 25
+              }
+            }
+          ],
+          "pullRequests": []
+        },
         {
           "name": "module-theme-optimization",
           "url": "https://github.com/mage-os/module-theme-optimization",
@@ -71,9 +858,9 @@
         {
           "name": "mageos-magento2",
           "url": "https://github.com/mage-os/mageos-magento2",
-          "lastCommitDate": "2026-12-08T21:52:52Z",
+          "lastCommitDate": "2026-12-09T01:28:25Z",
           "lastWorkflowRun": {
-            "date": "2026-12-08T22:26:04.000Z",
+            "date": "2026-12-09T01:28:28.000Z",
             "conclusion": "success"
           },
           "issues": [
@@ -334,22 +1121,6 @@
               }
             },
             {
-              "title": "setup:performance:generate-fixtures stops at \"Generating admin users\": the fixture password is shorter than the 12 characters Aligent_Pci4Compatibility requires",
-              "url": "https://github.com/mage-os/mageos-magento2/issues/440",
-              "createdAt": "2026-11-30T09:02:18Z",
-              "updatedAt": "2026-11-30T09:02:18Z",
-              "ageDays": 8,
-              "staleLevel": "ok",
-              "labels": [],
-              "priorityScore": 3,
-              "priorityFactors": {
-                "age": 3,
-                "reviewStatus": 0,
-                "labels": 0,
-                "repoActivity": 0
-              }
-            },
-            {
               "title": "varnish:vcl:generate writes no usable VCL with the bundled elgentos/magento2-varnish-extended 2.0.7",
               "url": "https://github.com/mage-os/mageos-magento2/issues/439",
               "createdAt": "2026-11-30T09:02:16Z",
@@ -418,7 +1189,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/issues/355",
               "createdAt": "2026-10-07T02:58:05Z",
               "updatedAt": "2026-10-07T02:58:05Z",
-              "ageDays": 62,
+              "ageDays": 63,
               "staleLevel": "warning",
               "labels": [],
               "priorityScore": 46,
@@ -482,7 +1253,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/issues/204",
               "createdAt": "2026-03-09T14:08:36Z",
               "updatedAt": "2026-04-20T01:29:40Z",
-              "ageDays": 232,
+              "ageDays": 233,
               "staleLevel": "critical",
               "labels": [
                 {
@@ -540,7 +1311,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/issues/166",
               "createdAt": "2025-10-01T14:32:05Z",
               "updatedAt": "2025-11-30T01:31:49Z",
-              "ageDays": 373,
+              "ageDays": 374,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -724,6 +1495,30 @@
           ],
           "pullRequests": [
             {
+              "title": "Fix #477: Add a European Central Bank currency rate import service",
+              "url": "https://github.com/mage-os/mageos-magento2/pull/484",
+              "createdAt": "2026-12-07T16:10:38Z",
+              "updatedAt": "2026-12-09T01:30:37Z",
+              "ageDays": 0,
+              "staleLevel": "ok",
+              "author": "Bashev",
+              "reviewStatus": "approved",
+              "isDraft": false,
+              "approvalStatus": "approved",
+              "additions": 380,
+              "deletions": 1,
+              "changedFiles": 5,
+              "size": "L",
+              "commentCount": 1,
+              "priorityScore": 25,
+              "priorityFactors": {
+                "age": 0,
+                "reviewStatus": 25,
+                "labels": 0,
+                "repoActivity": 0
+              }
+            },
+            {
               "title": "Fix #355: Multi-address cart price rules match on a partial total",
               "url": "https://github.com/mage-os/mageos-magento2/pull/364",
               "createdAt": "2026-10-12T03:43:37Z",
@@ -835,30 +1630,6 @@
               "changedFiles": 2,
               "size": "M",
               "commentCount": 0,
-              "priorityScore": 13,
-              "priorityFactors": {
-                "age": 0,
-                "reviewStatus": 13,
-                "labels": 0,
-                "repoActivity": 0
-              }
-            },
-            {
-              "title": "Fix #477: Add a European Central Bank currency rate import service",
-              "url": "https://github.com/mage-os/mageos-magento2/pull/484",
-              "createdAt": "2026-12-07T16:10:38Z",
-              "updatedAt": "2026-12-08T09:02:47Z",
-              "ageDays": 0,
-              "staleLevel": "ok",
-              "author": "Bashev",
-              "reviewStatus": "review_requested",
-              "isDraft": false,
-              "approvalStatus": "review_required",
-              "additions": 380,
-              "deletions": 1,
-              "changedFiles": 5,
-              "size": "L",
-              "commentCount": 1,
               "priorityScore": 13,
               "priorityFactors": {
                 "age": 0,
@@ -988,30 +1759,6 @@
               }
             },
             {
-              "title": "Fix #440: Give fixture admin users a password the PCI 4 rules accept",
-              "url": "https://github.com/mage-os/mageos-magento2/pull/483",
-              "createdAt": "2026-12-07T13:55:42Z",
-              "updatedAt": "2026-12-07T14:09:47Z",
-              "ageDays": 1,
-              "staleLevel": "ok",
-              "author": "MarcoKriechbaumer",
-              "reviewStatus": "review_requested",
-              "isDraft": false,
-              "approvalStatus": "review_required",
-              "additions": 1,
-              "deletions": 1,
-              "changedFiles": 1,
-              "size": "XS",
-              "commentCount": 0,
-              "priorityScore": 13,
-              "priorityFactors": {
-                "age": 0,
-                "reviewStatus": 13,
-                "labels": 0,
-                "repoActivity": 0
-              }
-            },
-            {
               "title": "Send HTTP QUERY requests with a body from the curl client and adapter",
               "url": "https://github.com/mage-os/mageos-magento2/pull/481",
               "createdAt": "2026-12-06T23:15:06Z",
@@ -1136,7 +1883,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/pull/457",
               "createdAt": "2026-12-01T03:55:02Z",
               "updatedAt": "2026-12-04T03:03:31Z",
-              "ageDays": 4,
+              "ageDays": 5,
               "staleLevel": "ok",
               "author": "Peerapatfc",
               "reviewStatus": "approved",
@@ -1147,9 +1894,9 @@
               "changedFiles": 2,
               "size": "M",
               "commentCount": 1,
-              "priorityScore": 26,
+              "priorityScore": 27,
               "priorityFactors": {
-                "age": 1,
+                "age": 2,
                 "reviewStatus": 25,
                 "labels": 0,
                 "repoActivity": 0
@@ -1256,7 +2003,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/pull/449",
               "createdAt": "2026-11-30T09:04:38Z",
               "updatedAt": "2026-12-01T03:24:40Z",
-              "ageDays": 7,
+              "ageDays": 8,
               "staleLevel": "ok",
               "author": "lbajsarowicz",
               "reviewStatus": "review_requested",
@@ -1267,9 +2014,9 @@
               "changedFiles": 7,
               "size": "L",
               "commentCount": 1,
-              "priorityScore": 15,
+              "priorityScore": 16,
               "priorityFactors": {
-                "age": 2,
+                "age": 3,
                 "reviewStatus": 13,
                 "labels": 0,
                 "repoActivity": 0
@@ -2142,10 +2889,10 @@
         {
           "name": "devdocs-website",
           "url": "https://github.com/mage-os/devdocs-website",
-          "lastCommitDate": "2026-12-09T01:24:38Z",
+          "lastCommitDate": "2026-12-09T02:03:47Z",
           "lastWorkflowRun": {
-            "date": "2026-12-09T01:24:42.000Z",
-            "conclusion": "pending"
+            "date": "2026-12-09T02:03:51.000Z",
+            "conclusion": "success"
           },
           "issues": [
             {
@@ -2153,22 +2900,6 @@
               "url": "https://github.com/mage-os/devdocs-website/issues/57",
               "createdAt": "2024-07-26T13:36:08Z",
               "updatedAt": "2026-11-30T09:55:12Z",
-              "ageDays": 8,
-              "staleLevel": "ok",
-              "labels": [],
-              "priorityScore": 3,
-              "priorityFactors": {
-                "age": 3,
-                "reviewStatus": 0,
-                "labels": 0,
-                "repoActivity": 0
-              }
-            },
-            {
-              "title": "Render FAQPage structured data for docs pages with a FAQ section",
-              "url": "https://github.com/mage-os/devdocs-website/issues/71",
-              "createdAt": "2026-11-30T09:55:10Z",
-              "updatedAt": "2026-11-30T09:55:10Z",
               "ageDays": 8,
               "staleLevel": "ok",
               "labels": [],
@@ -2227,973 +2958,6 @@
             }
           ],
           "pullRequests": []
-        },
-        {
-          "name": "devdocs",
-          "url": "https://github.com/mage-os/devdocs",
-          "lastCommitDate": "2026-12-09T01:22:50Z",
-          "lastWorkflowRun": {
-            "date": "2026-12-09T01:22:55.000Z",
-            "conclusion": "startup_failure"
-          },
-          "issues": [
-            {
-              "title": "Docs quality roadmap after the page audit of November 2026",
-              "url": "https://github.com/mage-os/devdocs/issues/115",
-              "createdAt": "2026-11-30T11:13:57Z",
-              "updatedAt": "2026-12-09T01:24:31Z",
-              "ageDays": 0,
-              "staleLevel": "ok",
-              "labels": [
-                {
-                  "name": "documentation",
-                  "color": "0075ca"
-                }
-              ],
-              "priorityScore": 7,
-              "priorityFactors": {
-                "age": 0,
-                "reviewStatus": 0,
-                "labels": 7,
-                "repoActivity": 0
-              }
-            },
-            {
-              "title": "Audit follow-ups: frontend, Hyvä and Luma pages",
-              "url": "https://github.com/mage-os/devdocs/issues/144",
-              "createdAt": "2026-11-30T11:15:47Z",
-              "updatedAt": "2026-12-01T08:51:49Z",
-              "ageDays": 7,
-              "staleLevel": "ok",
-              "labels": [
-                {
-                  "name": "documentation",
-                  "color": "0075ca"
-                }
-              ],
-              "priorityScore": 9,
-              "priorityFactors": {
-                "age": 2,
-                "reviewStatus": 0,
-                "labels": 7,
-                "repoActivity": 0
-              }
-            },
-            {
-              "title": "Mark the 4.0.0 workarounds consistently and link their upstream issues",
-              "url": "https://github.com/mage-os/devdocs/issues/138",
-              "createdAt": "2026-11-30T11:15:24Z",
-              "updatedAt": "2026-12-01T08:51:47Z",
-              "ageDays": 7,
-              "staleLevel": "ok",
-              "labels": [
-                {
-                  "name": "documentation",
-                  "color": "0075ca"
-                }
-              ],
-              "priorityScore": 9,
-              "priorityFactors": {
-                "age": 2,
-                "reviewStatus": 0,
-                "labels": 7,
-                "repoActivity": 0
-              }
-            },
-            {
-              "title": "Audit follow-ups: extension, security, community and reference pages",
-              "url": "https://github.com/mage-os/devdocs/issues/149",
-              "createdAt": "2026-11-30T11:16:07Z",
-              "updatedAt": "2026-11-30T11:28:44Z",
-              "ageDays": 8,
-              "staleLevel": "ok",
-              "labels": [
-                {
-                  "name": "documentation",
-                  "color": "0075ca"
-                }
-              ],
-              "priorityScore": 10,
-              "priorityFactors": {
-                "age": 3,
-                "reviewStatus": 0,
-                "labels": 7,
-                "repoActivity": 0
-              }
-            },
-            {
-              "title": "Topic: AMPQ Queues and Bulk API",
-              "url": "https://github.com/mage-os/devdocs/issues/66",
-              "createdAt": "2023-09-21T08:50:56Z",
-              "updatedAt": "2026-11-30T11:16:27Z",
-              "ageDays": 8,
-              "staleLevel": "ok",
-              "labels": [
-                {
-                  "name": "help wanted",
-                  "color": "008672"
-                }
-              ],
-              "priorityScore": 3,
-              "priorityFactors": {
-                "age": 3,
-                "reviewStatus": 0,
-                "labels": 0,
-                "repoActivity": 0
-              }
-            },
-            {
-              "title": "Topic: Inspect a project before you change it",
-              "url": "https://github.com/mage-os/devdocs/issues/126",
-              "createdAt": "2026-11-30T11:14:38Z",
-              "updatedAt": "2026-11-30T11:16:22Z",
-              "ageDays": 8,
-              "staleLevel": "ok",
-              "labels": [
-                {
-                  "name": "documentation",
-                  "color": "0075ca"
-                },
-                {
-                  "name": "help wanted",
-                  "color": "008672"
-                }
-              ],
-              "priorityScore": 10,
-              "priorityFactors": {
-                "age": 3,
-                "reviewStatus": 0,
-                "labels": 7,
-                "repoActivity": 0
-              }
-            },
-            {
-              "title": "Topic: Migrate a Magento Open Source project to Mage-OS",
-              "url": "https://github.com/mage-os/devdocs/issues/125",
-              "createdAt": "2026-11-30T11:14:34Z",
-              "updatedAt": "2026-11-30T11:16:20Z",
-              "ageDays": 8,
-              "staleLevel": "ok",
-              "labels": [
-                {
-                  "name": "documentation",
-                  "color": "0075ca"
-                },
-                {
-                  "name": "help wanted",
-                  "color": "008672"
-                }
-              ],
-              "priorityScore": 10,
-              "priorityFactors": {
-                "age": 3,
-                "reviewStatus": 0,
-                "labels": 7,
-                "repoActivity": 0
-              }
-            },
-            {
-              "title": "File references: add module.xml, config.xml and the other missing files",
-              "url": "https://github.com/mage-os/devdocs/issues/124",
-              "createdAt": "2026-11-30T11:14:31Z",
-              "updatedAt": "2026-11-30T11:16:17Z",
-              "ageDays": 8,
-              "staleLevel": "ok",
-              "labels": [
-                {
-                  "name": "documentation",
-                  "color": "0075ca"
-                },
-                {
-                  "name": "help wanted",
-                  "color": "008672"
-                }
-              ],
-              "priorityScore": 10,
-              "priorityFactors": {
-                "age": 3,
-                "reviewStatus": 0,
-                "labels": 7,
-                "repoActivity": 0
-              }
-            },
-            {
-              "title": "Audit follow-ups: file reference pages",
-              "url": "https://github.com/mage-os/devdocs/issues/150",
-              "createdAt": "2026-11-30T11:16:11Z",
-              "updatedAt": "2026-11-30T11:16:11Z",
-              "ageDays": 8,
-              "staleLevel": "ok",
-              "labels": [
-                {
-                  "name": "documentation",
-                  "color": "0075ca"
-                }
-              ],
-              "priorityScore": 10,
-              "priorityFactors": {
-                "age": 3,
-                "reviewStatus": 0,
-                "labels": 7,
-                "repoActivity": 0
-              }
-            },
-            {
-              "title": "Audit follow-ups: deployment, performance and scalability pages",
-              "url": "https://github.com/mage-os/devdocs/issues/148",
-              "createdAt": "2026-11-30T11:16:03Z",
-              "updatedAt": "2026-11-30T11:16:03Z",
-              "ageDays": 8,
-              "staleLevel": "ok",
-              "labels": [
-                {
-                  "name": "documentation",
-                  "color": "0075ca"
-                }
-              ],
-              "priorityScore": 10,
-              "priorityFactors": {
-                "age": 3,
-                "reviewStatus": 0,
-                "labels": 7,
-                "repoActivity": 0
-              }
-            },
-            {
-              "title": "Audit follow-ups: testing pages",
-              "url": "https://github.com/mage-os/devdocs/issues/147",
-              "createdAt": "2026-11-30T11:16:00Z",
-              "updatedAt": "2026-11-30T11:16:00Z",
-              "ageDays": 8,
-              "staleLevel": "ok",
-              "labels": [
-                {
-                  "name": "documentation",
-                  "color": "0075ca"
-                }
-              ],
-              "priorityScore": 10,
-              "priorityFactors": {
-                "age": 3,
-                "reviewStatus": 0,
-                "labels": 7,
-                "repoActivity": 0
-              }
-            },
-            {
-              "title": "Audit follow-ups: API pages",
-              "url": "https://github.com/mage-os/devdocs/issues/146",
-              "createdAt": "2026-11-30T11:15:55Z",
-              "updatedAt": "2026-11-30T11:15:55Z",
-              "ageDays": 8,
-              "staleLevel": "ok",
-              "labels": [
-                {
-                  "name": "documentation",
-                  "color": "0075ca"
-                }
-              ],
-              "priorityScore": 10,
-              "priorityFactors": {
-                "age": 3,
-                "reviewStatus": 0,
-                "labels": 7,
-                "repoActivity": 0
-              }
-            },
-            {
-              "title": "Audit follow-ups: backend pages",
-              "url": "https://github.com/mage-os/devdocs/issues/145",
-              "createdAt": "2026-11-30T11:15:51Z",
-              "updatedAt": "2026-11-30T11:15:51Z",
-              "ageDays": 8,
-              "staleLevel": "ok",
-              "labels": [
-                {
-                  "name": "documentation",
-                  "color": "0075ca"
-                }
-              ],
-              "priorityScore": 10,
-              "priorityFactors": {
-                "age": 3,
-                "reviewStatus": 0,
-                "labels": 7,
-                "repoActivity": 0
-              }
-            },
-            {
-              "title": "Audit follow-ups: introduction, architecture and development basics pages",
-              "url": "https://github.com/mage-os/devdocs/issues/143",
-              "createdAt": "2026-11-30T11:15:44Z",
-              "updatedAt": "2026-11-30T11:15:44Z",
-              "ageDays": 8,
-              "staleLevel": "ok",
-              "labels": [
-                {
-                  "name": "documentation",
-                  "color": "0075ca"
-                }
-              ],
-              "priorityScore": 10,
-              "priorityFactors": {
-                "age": 3,
-                "reviewStatus": 0,
-                "labels": 7,
-                "repoActivity": 0
-              }
-            },
-            {
-              "title": "communityNote: the \"human reviewed\" flag is on the weakest pages",
-              "url": "https://github.com/mage-os/devdocs/issues/142",
-              "createdAt": "2026-11-30T11:15:40Z",
-              "updatedAt": "2026-11-30T11:15:40Z",
-              "ageDays": 8,
-              "staleLevel": "ok",
-              "labels": [
-                {
-                  "name": "documentation",
-                  "color": "0075ca"
-                }
-              ],
-              "priorityScore": 10,
-              "priorityFactors": {
-                "age": 3,
-                "reviewStatus": 0,
-                "labels": 7,
-                "repoActivity": 0
-              }
-            },
-            {
-              "title": "Navigation: labels that still say Magento 2 or don't match the page",
-              "url": "https://github.com/mage-os/devdocs/issues/141",
-              "createdAt": "2026-11-30T11:15:36Z",
-              "updatedAt": "2026-11-30T11:15:36Z",
-              "ageDays": 8,
-              "staleLevel": "ok",
-              "labels": [
-                {
-                  "name": "documentation",
-                  "color": "0075ca"
-                }
-              ],
-              "priorityScore": 10,
-              "priorityFactors": {
-                "age": 3,
-                "reviewStatus": 0,
-                "labels": 7,
-                "repoActivity": 0
-              }
-            },
-            {
-              "title": "Agree on page conventions and write them into the contribution guide",
-              "url": "https://github.com/mage-os/devdocs/issues/140",
-              "createdAt": "2026-11-30T11:15:32Z",
-              "updatedAt": "2026-11-30T11:15:32Z",
-              "ageDays": 8,
-              "staleLevel": "ok",
-              "labels": [
-                {
-                  "name": "documentation",
-                  "color": "0075ca"
-                }
-              ],
-              "priorityScore": 10,
-              "priorityFactors": {
-                "age": 3,
-                "reviewStatus": 0,
-                "labels": 7,
-                "repoActivity": 0
-              }
-            },
-            {
-              "title": "Remove duplicated content: one home per topic, links from the others",
-              "url": "https://github.com/mage-os/devdocs/issues/139",
-              "createdAt": "2026-11-30T11:15:28Z",
-              "updatedAt": "2026-11-30T11:15:28Z",
-              "ageDays": 8,
-              "staleLevel": "ok",
-              "labels": [
-                {
-                  "name": "documentation",
-                  "color": "0075ca"
-                }
-              ],
-              "priorityScore": 10,
-              "priorityFactors": {
-                "age": 3,
-                "reviewStatus": 0,
-                "labels": 7,
-                "repoActivity": 0
-              }
-            },
-            {
-              "title": "Resolve statements that contradict each other across pages",
-              "url": "https://github.com/mage-os/devdocs/issues/137",
-              "createdAt": "2026-11-30T11:15:20Z",
-              "updatedAt": "2026-11-30T11:15:20Z",
-              "ageDays": 8,
-              "staleLevel": "ok",
-              "labels": [
-                {
-                  "name": "documentation",
-                  "color": "0075ca"
-                }
-              ],
-              "priorityScore": 10,
-              "priorityFactors": {
-                "age": 3,
-                "reviewStatus": 0,
-                "labels": 7,
-                "repoActivity": 0
-              }
-            },
-            {
-              "title": "Rework the security features page",
-              "url": "https://github.com/mage-os/devdocs/issues/136",
-              "createdAt": "2026-11-30T11:15:16Z",
-              "updatedAt": "2026-11-30T11:15:16Z",
-              "ageDays": 8,
-              "staleLevel": "ok",
-              "labels": [
-                {
-                  "name": "documentation",
-                  "color": "0075ca"
-                }
-              ],
-              "priorityScore": 10,
-              "priorityFactors": {
-                "age": 3,
-                "reviewStatus": 0,
-                "labels": 7,
-                "repoActivity": 0
-              }
-            },
-            {
-              "title": "Basic configuration: cover the rest of env.php, config.php and config:set",
-              "url": "https://github.com/mage-os/devdocs/issues/135",
-              "createdAt": "2026-11-30T11:15:12Z",
-              "updatedAt": "2026-11-30T11:15:12Z",
-              "ageDays": 8,
-              "staleLevel": "ok",
-              "labels": [
-                {
-                  "name": "documentation",
-                  "color": "0075ca"
-                }
-              ],
-              "priorityScore": 10,
-              "priorityFactors": {
-                "age": 3,
-                "reviewStatus": 0,
-                "labels": 7,
-                "repoActivity": 0
-              }
-            },
-            {
-              "title": "Versions and updates: add a release table and a tested upgrade path",
-              "url": "https://github.com/mage-os/devdocs/issues/134",
-              "createdAt": "2026-11-30T11:15:09Z",
-              "updatedAt": "2026-11-30T11:15:09Z",
-              "ageDays": 8,
-              "staleLevel": "ok",
-              "labels": [
-                {
-                  "name": "documentation",
-                  "color": "0075ca"
-                }
-              ],
-              "priorityScore": 10,
-              "priorityFactors": {
-                "age": 3,
-                "reviewStatus": 0,
-                "labels": 7,
-                "repoActivity": 0
-              }
-            },
-            {
-              "title": "Rework the custom shipping carrier tutorial",
-              "url": "https://github.com/mage-os/devdocs/issues/133",
-              "createdAt": "2026-11-30T11:15:05Z",
-              "updatedAt": "2026-11-30T11:15:05Z",
-              "ageDays": 8,
-              "staleLevel": "ok",
-              "labels": [
-                {
-                  "name": "documentation",
-                  "color": "0075ca"
-                }
-              ],
-              "priorityScore": 10,
-              "priorityFactors": {
-                "age": 3,
-                "reviewStatus": 0,
-                "labels": 7,
-                "repoActivity": 0
-              }
-            },
-            {
-              "title": "Rewrite the development workflows page around the daily Mage-OS workflow",
-              "url": "https://github.com/mage-os/devdocs/issues/132",
-              "createdAt": "2026-11-30T11:15:01Z",
-              "updatedAt": "2026-11-30T11:15:01Z",
-              "ageDays": 8,
-              "staleLevel": "ok",
-              "labels": [
-                {
-                  "name": "documentation",
-                  "color": "0075ca"
-                }
-              ],
-              "priorityScore": 10,
-              "priorityFactors": {
-                "age": 3,
-                "reviewStatus": 0,
-                "labels": 7,
-                "repoActivity": 0
-              }
-            },
-            {
-              "title": "Rewrite the installation guide",
-              "url": "https://github.com/mage-os/devdocs/issues/131",
-              "createdAt": "2026-11-30T11:14:57Z",
-              "updatedAt": "2026-11-30T11:14:57Z",
-              "ageDays": 8,
-              "staleLevel": "ok",
-              "labels": [
-                {
-                  "name": "documentation",
-                  "color": "0075ca"
-                }
-              ],
-              "priorityScore": 10,
-              "priorityFactors": {
-                "age": 3,
-                "reviewStatus": 0,
-                "labels": 7,
-                "repoActivity": 0
-              }
-            },
-            {
-              "title": "Rework the system requirements page: required services, supported versions, PHP extensions",
-              "url": "https://github.com/mage-os/devdocs/issues/130",
-              "createdAt": "2026-11-30T11:14:53Z",
-              "updatedAt": "2026-11-30T11:14:53Z",
-              "ageDays": 8,
-              "staleLevel": "ok",
-              "labels": [
-                {
-                  "name": "documentation",
-                  "color": "0075ca"
-                }
-              ],
-              "priorityScore": 10,
-              "priorityFactors": {
-                "age": 3,
-                "reviewStatus": 0,
-                "labels": 7,
-                "repoActivity": 0
-              }
-            },
-            {
-              "title": "Rewrite the directory structure page",
-              "url": "https://github.com/mage-os/devdocs/issues/129",
-              "createdAt": "2026-11-30T11:14:49Z",
-              "updatedAt": "2026-11-30T11:14:49Z",
-              "ageDays": 8,
-              "staleLevel": "ok",
-              "labels": [
-                {
-                  "name": "documentation",
-                  "color": "0075ca"
-                }
-              ],
-              "priorityScore": 10,
-              "priorityFactors": {
-                "age": 3,
-                "reviewStatus": 0,
-                "labels": 7,
-                "repoActivity": 0
-              }
-            },
-            {
-              "title": "Rewrite the module development page",
-              "url": "https://github.com/mage-os/devdocs/issues/128",
-              "createdAt": "2026-11-30T11:14:46Z",
-              "updatedAt": "2026-11-30T11:14:46Z",
-              "ageDays": 8,
-              "staleLevel": "ok",
-              "labels": [
-                {
-                  "name": "documentation",
-                  "color": "0075ca"
-                }
-              ],
-              "priorityScore": 10,
-              "priorityFactors": {
-                "age": 3,
-                "reviewStatus": 0,
-                "labels": 7,
-                "repoActivity": 0
-              }
-            },
-            {
-              "title": "Topic: Customize the checkout",
-              "url": "https://github.com/mage-os/devdocs/issues/127",
-              "createdAt": "2026-11-30T11:14:42Z",
-              "updatedAt": "2026-11-30T11:14:42Z",
-              "ageDays": 8,
-              "staleLevel": "ok",
-              "labels": [
-                {
-                  "name": "documentation",
-                  "color": "0075ca"
-                },
-                {
-                  "name": "help wanted",
-                  "color": "008672"
-                }
-              ],
-              "priorityScore": 10,
-              "priorityFactors": {
-                "age": 3,
-                "reviewStatus": 0,
-                "labels": 7,
-                "repoActivity": 0
-              }
-            },
-            {
-              "title": "Topic: Private content and customer sections on Luma",
-              "url": "https://github.com/mage-os/devdocs/issues/123",
-              "createdAt": "2026-11-30T11:14:27Z",
-              "updatedAt": "2026-11-30T11:14:27Z",
-              "ageDays": 8,
-              "staleLevel": "ok",
-              "labels": [
-                {
-                  "name": "documentation",
-                  "color": "0075ca"
-                },
-                {
-                  "name": "help wanted",
-                  "color": "008672"
-                }
-              ],
-              "priorityScore": 10,
-              "priorityFactors": {
-                "age": 3,
-                "reviewStatus": 0,
-                "labels": 7,
-                "repoActivity": 0
-              }
-            },
-            {
-              "title": "Topic: Admin grids and forms",
-              "url": "https://github.com/mage-os/devdocs/issues/119",
-              "createdAt": "2026-11-30T11:14:12Z",
-              "updatedAt": "2026-11-30T11:14:12Z",
-              "ageDays": 8,
-              "staleLevel": "ok",
-              "labels": [
-                {
-                  "name": "documentation",
-                  "color": "0075ca"
-                },
-                {
-                  "name": "help wanted",
-                  "color": "008672"
-                }
-              ],
-              "priorityScore": 10,
-              "priorityFactors": {
-                "age": 3,
-                "reviewStatus": 0,
-                "labels": 7,
-                "repoActivity": 0
-              }
-            },
-            {
-              "title": "Topic: Storefront controllers and routing",
-              "url": "https://github.com/mage-os/devdocs/issues/118",
-              "createdAt": "2026-11-30T11:14:08Z",
-              "updatedAt": "2026-11-30T11:14:08Z",
-              "ageDays": 8,
-              "staleLevel": "ok",
-              "labels": [
-                {
-                  "name": "documentation",
-                  "color": "0075ca"
-                },
-                {
-                  "name": "help wanted",
-                  "color": "008672"
-                }
-              ],
-              "priorityScore": 10,
-              "priorityFactors": {
-                "age": 3,
-                "reviewStatus": 0,
-                "labels": 7,
-                "repoActivity": 0
-              }
-            },
-            {
-              "title": "Topic: The modules Mage-OS adds",
-              "url": "https://github.com/mage-os/devdocs/issues/116",
-              "createdAt": "2026-11-30T11:14:00Z",
-              "updatedAt": "2026-11-30T11:14:00Z",
-              "ageDays": 8,
-              "staleLevel": "ok",
-              "labels": [
-                {
-                  "name": "documentation",
-                  "color": "0075ca"
-                },
-                {
-                  "name": "help wanted",
-                  "color": "008672"
-                }
-              ],
-              "priorityScore": 10,
-              "priorityFactors": {
-                "age": 3,
-                "reviewStatus": 0,
-                "labels": 7,
-                "repoActivity": 0
-              }
-            },
-            {
-              "title": "Topic: How to integrate your own payment provider",
-              "url": "https://github.com/mage-os/devdocs/issues/52",
-              "createdAt": "2023-09-12T13:42:14Z",
-              "updatedAt": "2024-10-09T11:49:44Z",
-              "ageDays": 790,
-              "staleLevel": "critical",
-              "labels": [
-                {
-                  "name": "help wanted",
-                  "color": "008672"
-                }
-              ],
-              "priorityScore": 55,
-              "priorityFactors": {
-                "age": 30,
-                "reviewStatus": 0,
-                "labels": 0,
-                "repoActivity": 25
-              }
-            },
-            {
-              "title": "Topic: Encryption Key Management",
-              "url": "https://github.com/mage-os/devdocs/issues/69",
-              "createdAt": "2023-09-26T10:05:36Z",
-              "updatedAt": "2024-03-18T17:55:12Z",
-              "ageDays": 995,
-              "staleLevel": "critical",
-              "labels": [
-                {
-                  "name": "help wanted",
-                  "color": "008672"
-                }
-              ],
-              "priorityScore": 55,
-              "priorityFactors": {
-                "age": 30,
-                "reviewStatus": 0,
-                "labels": 0,
-                "repoActivity": 25
-              }
-            },
-            {
-              "title": "Interactive GraphQL Reference",
-              "url": "https://github.com/mage-os/devdocs/issues/74",
-              "createdAt": "2023-10-10T13:35:01Z",
-              "updatedAt": "2023-10-19T07:30:33Z",
-              "ageDays": 1146,
-              "staleLevel": "critical",
-              "labels": [],
-              "priorityScore": 55,
-              "priorityFactors": {
-                "age": 30,
-                "reviewStatus": 0,
-                "labels": 0,
-                "repoActivity": 25
-              }
-            },
-            {
-              "title": "Topic: Explain how to create custom product types",
-              "url": "https://github.com/mage-os/devdocs/issues/53",
-              "createdAt": "2023-09-12T13:42:38Z",
-              "updatedAt": "2023-09-15T15:14:48Z",
-              "ageDays": 1180,
-              "staleLevel": "critical",
-              "labels": [
-                {
-                  "name": "help wanted",
-                  "color": "008672"
-                }
-              ],
-              "priorityScore": 55,
-              "priorityFactors": {
-                "age": 30,
-                "reviewStatus": 0,
-                "labels": 0,
-                "repoActivity": 25
-              }
-            },
-            {
-              "title": "Topic: Explain the different possibilities to CLEANLY import/export data! ",
-              "url": "https://github.com/mage-os/devdocs/issues/60",
-              "createdAt": "2023-09-14T10:33:06Z",
-              "updatedAt": "2023-09-15T08:17:55Z",
-              "ageDays": 1180,
-              "staleLevel": "critical",
-              "labels": [
-                {
-                  "name": "help wanted",
-                  "color": "008672"
-                }
-              ],
-              "priorityScore": 55,
-              "priorityFactors": {
-                "age": 30,
-                "reviewStatus": 0,
-                "labels": 0,
-                "repoActivity": 25
-              }
-            },
-            {
-              "title": "Topic: Explain how to add your own payment provider that uses the vault",
-              "url": "https://github.com/mage-os/devdocs/issues/58",
-              "createdAt": "2023-09-12T13:45:48Z",
-              "updatedAt": "2023-09-12T13:47:37Z",
-              "ageDays": 1183,
-              "staleLevel": "critical",
-              "labels": [
-                {
-                  "name": "help wanted",
-                  "color": "008672"
-                }
-              ],
-              "priorityScore": 55,
-              "priorityFactors": {
-                "age": 30,
-                "reviewStatus": 0,
-                "labels": 0,
-                "repoActivity": 25
-              }
-            },
-            {
-              "title": "Topic: Explain how to add your own 2FA Provider",
-              "url": "https://github.com/mage-os/devdocs/issues/56",
-              "createdAt": "2023-09-12T13:44:47Z",
-              "updatedAt": "2023-09-12T13:46:43Z",
-              "ageDays": 1183,
-              "staleLevel": "critical",
-              "labels": [
-                {
-                  "name": "help wanted",
-                  "color": "008672"
-                }
-              ],
-              "priorityScore": 55,
-              "priorityFactors": {
-                "age": 30,
-                "reviewStatus": 0,
-                "labels": 0,
-                "repoActivity": 25
-              }
-            },
-            {
-              "title": "Topic: Explain how to add your own authorization provider",
-              "url": "https://github.com/mage-os/devdocs/issues/55",
-              "createdAt": "2023-09-12T13:44:32Z",
-              "updatedAt": "2023-09-12T13:46:42Z",
-              "ageDays": 1183,
-              "staleLevel": "critical",
-              "labels": [
-                {
-                  "name": "help wanted",
-                  "color": "008672"
-                }
-              ],
-              "priorityScore": 55,
-              "priorityFactors": {
-                "age": 30,
-                "reviewStatus": 0,
-                "labels": 0,
-                "repoActivity": 25
-              }
-            },
-            {
-              "title": "Topic: Explain how to add your own server-side analytics provider",
-              "url": "https://github.com/mage-os/devdocs/issues/54",
-              "createdAt": "2023-09-12T13:44:18Z",
-              "updatedAt": "2023-09-12T13:46:42Z",
-              "ageDays": 1183,
-              "staleLevel": "critical",
-              "labels": [
-                {
-                  "name": "help wanted",
-                  "color": "008672"
-                }
-              ],
-              "priorityScore": 55,
-              "priorityFactors": {
-                "age": 30,
-                "reviewStatus": 0,
-                "labels": 0,
-                "repoActivity": 25
-              }
-            },
-            {
-              "title": "Topic: How to integrate your own search engine",
-              "url": "https://github.com/mage-os/devdocs/issues/51",
-              "createdAt": "2023-09-12T13:39:14Z",
-              "updatedAt": "2023-09-12T13:44:08Z",
-              "ageDays": 1183,
-              "staleLevel": "critical",
-              "labels": [
-                {
-                  "name": "help wanted",
-                  "color": "008672"
-                }
-              ],
-              "priorityScore": 55,
-              "priorityFactors": {
-                "age": 30,
-                "reviewStatus": 0,
-                "labels": 0,
-                "repoActivity": 25
-              }
-            }
-          ],
-          "pullRequests": [
-            {
-              "title": "Restore Markdown lint and Sansec scans for DevDocs",
-              "url": "https://github.com/mage-os/devdocs/pull/157",
-              "createdAt": "2026-12-06T09:59:42Z",
-              "updatedAt": "2026-12-06T10:03:20Z",
-              "ageDays": 2,
-              "staleLevel": "ok",
-              "author": "DavidLambauer",
-              "reviewStatus": "commented",
-              "isDraft": false,
-              "approvalStatus": "review_required",
-              "additions": 106,
-              "deletions": 32,
-              "changedFiles": 3,
-              "size": "M",
-              "commentCount": 0,
-              "priorityScore": 11,
-              "priorityFactors": {
-                "age": 1,
-                "reviewStatus": 10,
-                "labels": 0,
-                "repoActivity": 0
-              }
-            }
-          ]
         },
         {
           "name": "migrate-m2-to-mageos",
@@ -3308,7 +3072,7 @@
           "url": "https://github.com/mage-os/dashboard",
           "lastCommitDate": "2026-12-01T10:48:43Z",
           "lastWorkflowRun": {
-            "date": "2026-12-09T01:24:44.000Z",
+            "date": "2026-12-09T03:24:06.000Z",
             "conclusion": "in_progress"
           },
           "issues": [],
@@ -4040,7 +3804,7 @@
               "url": "https://github.com/mage-os/github-actions/issues/153",
               "createdAt": "2023-09-24T20:05:56Z",
               "updatedAt": "2025-05-20T01:45:15Z",
-              "ageDays": 567,
+              "ageDays": 568,
               "staleLevel": "critical",
               "labels": [
                 {
@@ -5303,7 +5067,7 @@
               "url": "https://github.com/mage-os/terraform/issues/142",
               "createdAt": "2026-07-29T02:52:13Z",
               "updatedAt": "2026-07-29T02:52:13Z",
-              "ageDays": 132,
+              "ageDays": 133,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -5779,7 +5543,7 @@
               "url": "https://github.com/mage-os/module-rma/issues/20",
               "createdAt": "2026-04-06T02:34:39Z",
               "updatedAt": "2026-05-11T02:24:23Z",
-              "ageDays": 211,
+              "ageDays": 212,
               "staleLevel": "critical",
               "labels": [
                 {
@@ -5804,7 +5568,7 @@
               "url": "https://github.com/mage-os/module-rma/issues/17",
               "createdAt": "2026-04-06T02:34:30Z",
               "updatedAt": "2026-05-11T02:24:23Z",
-              "ageDays": 211,
+              "ageDays": 212,
               "staleLevel": "critical",
               "labels": [
                 {
@@ -5866,7 +5630,7 @@
               "url": "https://github.com/mage-os/theme-adminhtml-m137/issues/52",
               "createdAt": "2026-03-16T01:45:02Z",
               "updatedAt": "2026-03-16T01:45:02Z",
-              "ageDays": 267,
+              "ageDays": 268,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -6244,7 +6008,7 @@
               "url": "https://github.com/mage-os/module-pagebuilder-template-import-export/pull/23",
               "createdAt": "2026-09-16T10:32:05Z",
               "updatedAt": "2026-10-27T02:57:40Z",
-              "ageDays": 42,
+              "ageDays": 43,
               "staleLevel": "warning",
               "author": "dadolun95",
               "reviewStatus": "changes_requested",
@@ -8035,7 +7799,7 @@
               "url": "https://github.com/mage-os-lab/magento-workflows/issues/16",
               "createdAt": "2026-07-07T15:00:25Z",
               "updatedAt": "2026-07-30T01:58:58Z",
-              "ageDays": 131,
+              "ageDays": 132,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -8051,7 +7815,7 @@
               "url": "https://github.com/mage-os-lab/magento-workflows/issues/14",
               "createdAt": "2026-07-07T15:00:11Z",
               "updatedAt": "2026-07-30T01:58:43Z",
-              "ageDays": 131,
+              "ageDays": 132,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -8705,7 +8469,7 @@
               "url": "https://github.com/mage-os-lab/module-loyalty/pull/8",
               "createdAt": "2026-12-03T01:53:54Z",
               "updatedAt": "2026-12-03T01:53:59Z",
-              "ageDays": 5,
+              "ageDays": 6,
               "staleLevel": "ok",
               "author": "dependabot",
               "reviewStatus": "none",
@@ -8729,7 +8493,7 @@
               "url": "https://github.com/mage-os-lab/module-loyalty/pull/7",
               "createdAt": "2026-12-03T01:53:43Z",
               "updatedAt": "2026-12-03T01:53:47Z",
-              "ageDays": 5,
+              "ageDays": 6,
               "staleLevel": "ok",
               "author": "dependabot",
               "reviewStatus": "none",
@@ -8753,7 +8517,7 @@
               "url": "https://github.com/mage-os-lab/module-loyalty/pull/6",
               "createdAt": "2026-12-03T01:53:41Z",
               "updatedAt": "2026-12-03T01:53:46Z",
-              "ageDays": 5,
+              "ageDays": 6,
               "staleLevel": "ok",
               "author": "dependabot",
               "reviewStatus": "none",
@@ -8861,7 +8625,7 @@
               "url": "https://github.com/mage-os-lab/module-gift-card/pull/9",
               "createdAt": "2026-12-03T02:16:15Z",
               "updatedAt": "2026-12-03T02:16:20Z",
-              "ageDays": 5,
+              "ageDays": 6,
               "staleLevel": "ok",
               "author": "dependabot",
               "reviewStatus": "none",
@@ -8885,7 +8649,7 @@
               "url": "https://github.com/mage-os-lab/module-gift-card/pull/8",
               "createdAt": "2026-12-03T02:12:45Z",
               "updatedAt": "2026-12-03T02:12:50Z",
-              "ageDays": 5,
+              "ageDays": 6,
               "staleLevel": "ok",
               "author": "dependabot",
               "reviewStatus": "none",
@@ -8909,7 +8673,7 @@
               "url": "https://github.com/mage-os-lab/module-gift-card/pull/7",
               "createdAt": "2026-12-03T02:12:44Z",
               "updatedAt": "2026-12-03T02:12:49Z",
-              "ageDays": 5,
+              "ageDays": 6,
               "staleLevel": "ok",
               "author": "dependabot",
               "reviewStatus": "none",
@@ -10694,7 +10458,7 @@
       "url": "https://github.com/mage-os/module-rma/issues/20",
       "createdAt": "2026-04-06T02:34:39Z",
       "updatedAt": "2026-05-11T02:24:23Z",
-      "ageDays": 211,
+      "ageDays": 212,
       "staleLevel": "critical",
       "labels": [
         {
@@ -10722,7 +10486,7 @@
       "url": "https://github.com/mage-os/module-rma/issues/17",
       "createdAt": "2026-04-06T02:34:30Z",
       "updatedAt": "2026-05-11T02:24:23Z",
-      "ageDays": 211,
+      "ageDays": 212,
       "staleLevel": "critical",
       "labels": [
         {
@@ -10945,7 +10709,7 @@
       "url": "https://github.com/mage-os/module-pagebuilder-template-import-export/pull/23",
       "createdAt": "2026-09-16T10:32:05Z",
       "updatedAt": "2026-10-27T02:57:40Z",
-      "ageDays": 42,
+      "ageDays": 43,
       "staleLevel": "warning",
       "author": "dadolun95",
       "reviewStatus": "changes_requested",
@@ -10992,16 +10756,16 @@
       "org": "mage-os"
     },
     {
-      "title": "Remove exclude list and use XML layout flag \"cacheable\" instead?",
-      "url": "https://github.com/mage-os/module-theme-optimization/issues/14",
-      "createdAt": "2025-09-19T13:26:55Z",
-      "updatedAt": "2026-01-15T13:43:18Z",
-      "ageDays": 327,
+      "title": "Topic: How to integrate your own payment provider",
+      "url": "https://github.com/mage-os/devdocs/issues/52",
+      "createdAt": "2023-09-12T13:42:14Z",
+      "updatedAt": "2024-10-09T11:49:44Z",
+      "ageDays": 790,
       "staleLevel": "critical",
       "labels": [
         {
-          "name": "RFC",
-          "color": "FF9333"
+          "name": "help wanted",
+          "color": "008672"
         }
       ],
       "priorityScore": 55,
@@ -11012,7 +10776,7 @@
         "repoActivity": 25
       },
       "type": "issue",
-      "repo": "module-theme-optimization",
+      "repo": "devdocs",
       "org": "mage-os"
     }
   ]

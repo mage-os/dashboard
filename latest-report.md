@@ -1,10 +1,10 @@
 # Mage-OS Project Health Report
-Generated: Wed, 09 Dec 2026 01:25:45 GMT
+Generated: Wed, 09 Dec 2026 03:25:01 GMT
 
 ## Summary
 - **182** active repositories across 2 organizations
-- **225** open issues (113 stale >90d)
-- **179** open PRs (8 stale >30d)
+- **216** open issues (113 stale >90d)
+- **177** open PRs (8 stale >30d)
 
 ## Top Action Items
 1. **[Issue: \[BUG\] sansec ecomscan workflow should be removed from this repo](https://github.com/mage-os/github-actions/issues/359)** in `github-actions` (mage-os) — Score: 75/100
@@ -36,7 +36,7 @@ Generated: Wed, 09 Dec 2026 01:25:45 GMT
 | [Keep NetSuite ids when saving through a repository](https://github.com/mage-os-lab/module-netsuite-connector/pull/5) | module-netsuite-connector (mage-os-lab) | 49d | gabriel3iri | none |
 | [Prevent Redis tag-index loss during concurrent invalidation (3.5+)](https://github.com/mage-os/mageos-magento2/pull/358) | mageos-magento2 (mage-os) | 46d | mattmacrocket | none |
 | [Preserve relative inline-translation links and libxml state (3.5+)](https://github.com/mage-os/mageos-magento2/pull/359) | mageos-magento2 (mage-os) | 46d | mattmacrocket | none |
-| [Add CMS widgets media export](https://github.com/mage-os/module-pagebuilder-template-import-export/pull/23) | module-pagebuilder-template-import-export (mage-os) | 42d | dadolun95 | changes_requested |
+| [Add CMS widgets media export](https://github.com/mage-os/module-pagebuilder-template-import-export/pull/23) | module-pagebuilder-template-import-export (mage-os) | 43d | dadolun95 | changes_requested |
 | [Move Reports' wish list code into a new Magento\_WishlistReports module](https://github.com/mage-os/mageos-magento2/pull/400) | mageos-magento2 (mage-os) | 37d | pingiun | none |
 | [Move the grouped-product wish list plugin into Magento\_Wishlist](https://github.com/mage-os/mageos-magento2/pull/397) | mageos-magento2 (mage-os) | 37d | pingiun | review_requested |
 
