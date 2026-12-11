@@ -1,11 +1,11 @@
 {
-  "generatedAt": "2026-12-10T13:38:31.265Z",
+  "generatedAt": "2026-12-11T08:59:24.040Z",
   "stats": {
     "totalRepos": 182,
-    "totalIssues": 225,
-    "totalPRs": 179,
+    "totalIssues": 234,
+    "totalPRs": 177,
     "stalePRs": 11,
-    "staleIssues": 104
+    "staleIssues": 102
   },
   "organizations": {
     "mage-os": {
@@ -15,7 +15,7 @@
           "url": "https://github.com/mage-os/mage-os-org",
           "lastCommitDate": "2026-12-10T12:39:17Z",
           "lastWorkflowRun": {
-            "date": "2026-12-10T12:39:21.000Z",
+            "date": "2026-12-11T04:56:23.000Z",
             "conclusion": "success"
           },
           "issues": [
@@ -24,7 +24,7 @@
               "url": "https://github.com/mage-os/mage-os-org/issues/112",
               "createdAt": "2026-11-03T19:25:56Z",
               "updatedAt": "2026-12-09T20:15:30Z",
-              "ageDays": 0,
+              "ageDays": 1,
               "staleLevel": "ok",
               "labels": [],
               "priorityScore": 0,
@@ -42,7 +42,7 @@
               "url": "https://github.com/mage-os/mage-os-org/pull/130",
               "createdAt": "2026-11-30T10:39:30Z",
               "updatedAt": "2026-12-03T07:45:38Z",
-              "ageDays": 7,
+              "ageDays": 8,
               "staleLevel": "ok",
               "author": "DavidLambauer",
               "reviewStatus": "commented",
@@ -53,9 +53,9 @@
               "changedFiles": 11,
               "size": "XL",
               "commentCount": 8,
-              "priorityScore": 12,
+              "priorityScore": 13,
               "priorityFactors": {
-                "age": 2,
+                "age": 3,
                 "reviewStatus": 10,
                 "labels": 0,
                 "repoActivity": 0
@@ -66,12 +66,75 @@
         {
           "name": "devdocs",
           "url": "https://github.com/mage-os/devdocs",
-          "lastCommitDate": "2026-12-10T12:44:38Z",
+          "lastCommitDate": "2026-12-10T18:41:50Z",
           "lastWorkflowRun": {
-            "date": "2026-12-10T12:44:43.000Z",
+            "date": "2026-12-10T18:41:55.000Z",
             "conclusion": "success"
           },
           "issues": [
+            {
+              "title": "Audit follow-ups: frontend, Hyvä and Luma pages",
+              "url": "https://github.com/mage-os/devdocs/issues/144",
+              "createdAt": "2026-11-30T11:15:47Z",
+              "updatedAt": "2026-12-10T17:56:18Z",
+              "ageDays": 0,
+              "staleLevel": "ok",
+              "labels": [
+                {
+                  "name": "documentation",
+                  "color": "0075ca"
+                }
+              ],
+              "priorityScore": 7,
+              "priorityFactors": {
+                "age": 0,
+                "reviewStatus": 0,
+                "labels": 7,
+                "repoActivity": 0
+              }
+            },
+            {
+              "title": "Audit follow-ups: backend pages",
+              "url": "https://github.com/mage-os/devdocs/issues/145",
+              "createdAt": "2026-11-30T11:15:51Z",
+              "updatedAt": "2026-12-10T17:56:17Z",
+              "ageDays": 0,
+              "staleLevel": "ok",
+              "labels": [
+                {
+                  "name": "documentation",
+                  "color": "0075ca"
+                }
+              ],
+              "priorityScore": 7,
+              "priorityFactors": {
+                "age": 0,
+                "reviewStatus": 0,
+                "labels": 7,
+                "repoActivity": 0
+              }
+            },
+            {
+              "title": "Docs quality roadmap after the page audit of November 2026",
+              "url": "https://github.com/mage-os/devdocs/issues/115",
+              "createdAt": "2026-11-30T11:13:57Z",
+              "updatedAt": "2026-12-10T15:59:16Z",
+              "ageDays": 0,
+              "staleLevel": "ok",
+              "labels": [
+                {
+                  "name": "documentation",
+                  "color": "0075ca"
+                }
+              ],
+              "priorityScore": 7,
+              "priorityFactors": {
+                "age": 0,
+                "reviewStatus": 0,
+                "labels": 7,
+                "repoActivity": 0
+              }
+            },
             {
               "title": "Audit follow-ups: testing pages",
               "url": "https://github.com/mage-os/devdocs/issues/147",
@@ -98,90 +161,6 @@
               "url": "https://github.com/mage-os/devdocs/issues/149",
               "createdAt": "2026-11-30T11:16:07Z",
               "updatedAt": "2026-12-10T11:38:47Z",
-              "ageDays": 0,
-              "staleLevel": "ok",
-              "labels": [
-                {
-                  "name": "documentation",
-                  "color": "0075ca"
-                }
-              ],
-              "priorityScore": 7,
-              "priorityFactors": {
-                "age": 0,
-                "reviewStatus": 0,
-                "labels": 7,
-                "repoActivity": 0
-              }
-            },
-            {
-              "title": "Docs quality roadmap after the page audit of November 2026",
-              "url": "https://github.com/mage-os/devdocs/issues/115",
-              "createdAt": "2026-11-30T11:13:57Z",
-              "updatedAt": "2026-12-10T11:38:46Z",
-              "ageDays": 0,
-              "staleLevel": "ok",
-              "labels": [
-                {
-                  "name": "documentation",
-                  "color": "0075ca"
-                }
-              ],
-              "priorityScore": 7,
-              "priorityFactors": {
-                "age": 0,
-                "reviewStatus": 0,
-                "labels": 7,
-                "repoActivity": 0
-              }
-            },
-            {
-              "title": "Audit follow-ups: backend pages",
-              "url": "https://github.com/mage-os/devdocs/issues/145",
-              "createdAt": "2026-11-30T11:15:51Z",
-              "updatedAt": "2026-12-09T15:43:10Z",
-              "ageDays": 0,
-              "staleLevel": "ok",
-              "labels": [
-                {
-                  "name": "documentation",
-                  "color": "0075ca"
-                }
-              ],
-              "priorityScore": 7,
-              "priorityFactors": {
-                "age": 0,
-                "reviewStatus": 0,
-                "labels": 7,
-                "repoActivity": 0
-              }
-            },
-            {
-              "title": "Audit follow-ups: file reference pages",
-              "url": "https://github.com/mage-os/devdocs/issues/150",
-              "createdAt": "2026-11-30T11:16:11Z",
-              "updatedAt": "2026-12-09T15:41:21Z",
-              "ageDays": 0,
-              "staleLevel": "ok",
-              "labels": [
-                {
-                  "name": "documentation",
-                  "color": "0075ca"
-                }
-              ],
-              "priorityScore": 7,
-              "priorityFactors": {
-                "age": 0,
-                "reviewStatus": 0,
-                "labels": 7,
-                "repoActivity": 0
-              }
-            },
-            {
-              "title": "Audit follow-ups: frontend, Hyvä and Luma pages",
-              "url": "https://github.com/mage-os/devdocs/issues/144",
-              "createdAt": "2026-11-30T11:15:47Z",
-              "updatedAt": "2026-12-09T15:33:48Z",
               "ageDays": 0,
               "staleLevel": "ok",
               "labels": [
@@ -266,7 +245,7 @@
               "url": "https://github.com/mage-os/devdocs/issues/74",
               "createdAt": "2023-10-10T13:35:01Z",
               "updatedAt": "2023-10-19T07:30:33Z",
-              "ageDays": 1148,
+              "ageDays": 1149,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -288,36 +267,14 @@
             "date": "2026-12-08T14:21:12.000Z",
             "conclusion": "success"
           },
-          "issues": [
-            {
-              "title": "Remove exclude list and use XML layout flag \"cacheable\" instead?",
-              "url": "https://github.com/mage-os/module-theme-optimization/issues/14",
-              "createdAt": "2025-09-19T13:26:55Z",
-              "updatedAt": "2026-01-15T13:43:18Z",
-              "ageDays": 328,
-              "staleLevel": "critical",
-              "labels": [
-                {
-                  "name": "RFC",
-                  "color": "FF9333"
-                }
-              ],
-              "priorityScore": 55,
-              "priorityFactors": {
-                "age": 30,
-                "reviewStatus": 0,
-                "labels": 0,
-                "repoActivity": 25
-              }
-            }
-          ],
+          "issues": [],
           "pullRequests": [
             {
               "title": "ci: run graycoreio/github-actions-magento2 check-extension",
               "url": "https://github.com/mage-os/module-theme-optimization/pull/35",
               "createdAt": "2026-12-05T19:40:38Z",
               "updatedAt": "2026-12-05T19:45:16Z",
-              "ageDays": 4,
+              "ageDays": 5,
               "staleLevel": "ok",
               "author": "damienwebdev",
               "reviewStatus": "review_requested",
@@ -328,9 +285,9 @@
               "changedFiles": 4,
               "size": "M",
               "commentCount": 0,
-              "priorityScore": 14,
+              "priorityScore": 15,
               "priorityFactors": {
-                "age": 1,
+                "age": 2,
                 "reviewStatus": 13,
                 "labels": 0,
                 "repoActivity": 0
@@ -341,12 +298,140 @@
         {
           "name": "mageos-magento2",
           "url": "https://github.com/mage-os/mageos-magento2",
-          "lastCommitDate": "2026-12-09T14:34:17Z",
+          "lastCommitDate": "2026-12-11T01:36:35Z",
           "lastWorkflowRun": {
-            "date": "2026-12-10T12:01:04.000Z",
-            "conclusion": "action_required"
+            "date": "2026-12-11T03:17:49.000Z",
+            "conclusion": "success"
           },
           "issues": [
+            {
+              "title": "Parallel reindex (MAGE_INDEXER_THREADS_COUNT > 1) fails with a Redis cache backend on Mage-OS 4.1.0: please backport magento/magento2@19640e8",
+              "url": "https://github.com/mage-os/mageos-magento2/issues/516",
+              "createdAt": "2026-12-10T09:11:57Z",
+              "updatedAt": "2026-12-10T18:41:01Z",
+              "ageDays": 0,
+              "staleLevel": "ok",
+              "labels": [],
+              "priorityScore": 0,
+              "priorityFactors": {
+                "age": 0,
+                "reviewStatus": 0,
+                "labels": 0,
+                "repoActivity": 0
+              }
+            },
+            {
+              "title": "OpenSearch HTTP auth: a password with #, / or ? breaks the connection with \"Could not parse URI\" and exposes the password in the error",
+              "url": "https://github.com/mage-os/mageos-magento2/issues/537",
+              "createdAt": "2026-12-10T18:40:33Z",
+              "updatedAt": "2026-12-10T18:40:33Z",
+              "ageDays": 0,
+              "staleLevel": "ok",
+              "labels": [],
+              "priorityScore": 0,
+              "priorityFactors": {
+                "age": 0,
+                "reviewStatus": 0,
+                "labels": 0,
+                "repoActivity": 0
+              }
+            },
+            {
+              "title": "Partial catalog search reindex ignores OpenSearch bulk errors: rejected product updates are lost without a log entry",
+              "url": "https://github.com/mage-os/mageos-magento2/issues/536",
+              "createdAt": "2026-12-10T18:40:28Z",
+              "updatedAt": "2026-12-10T18:40:28Z",
+              "ageDays": 0,
+              "staleLevel": "ok",
+              "labels": [],
+              "priorityScore": 0,
+              "priorityFactors": {
+                "age": 0,
+                "reviewStatus": 0,
+                "labels": 0,
+                "repoActivity": 0
+              }
+            },
+            {
+              "title": "Stopwords: one cache entry for all locales, so every store view uses the stopwords of the locale searched first",
+              "url": "https://github.com/mage-os/mageos-magento2/issues/535",
+              "createdAt": "2026-12-10T18:40:22Z",
+              "updatedAt": "2026-12-10T18:40:22Z",
+              "ageDays": 0,
+              "staleLevel": "ok",
+              "labels": [],
+              "priorityScore": 0,
+              "priorityFactors": {
+                "age": 0,
+                "reviewStatus": 0,
+                "labels": 0,
+                "repoActivity": 0
+              }
+            },
+            {
+              "title": "Stopword removal is case-sensitive: \"The yellow\" keeps \"The\" and matches almost every product",
+              "url": "https://github.com/mage-os/mageos-magento2/issues/534",
+              "createdAt": "2026-12-10T18:40:17Z",
+              "updatedAt": "2026-12-10T18:40:17Z",
+              "ageDays": 0,
+              "staleLevel": "ok",
+              "labels": [],
+              "priorityScore": 0,
+              "priorityFactors": {
+                "age": 0,
+                "reviewStatus": 0,
+                "labels": 0,
+                "repoActivity": 0
+              }
+            },
+            {
+              "title": "`Api\\Search\\SearchCriteriaBuilder::create()` adds an empty sort order, so a search without `addSortOrder()` fails",
+              "url": "https://github.com/mage-os/mageos-magento2/issues/533",
+              "createdAt": "2026-12-10T18:40:11Z",
+              "updatedAt": "2026-12-10T18:40:11Z",
+              "ageDays": 0,
+              "staleLevel": "ok",
+              "labels": [],
+              "priorityScore": 0,
+              "priorityFactors": {
+                "age": 0,
+                "reviewStatus": 0,
+                "labels": 0,
+                "repoActivity": 0
+              }
+            },
+            {
+              "title": "Layout XML <head>: script type=\"module\", .svg links, meta http-equiv and meta property don't render as declared",
+              "url": "https://github.com/mage-os/mageos-magento2/issues/531",
+              "createdAt": "2026-12-10T15:55:44Z",
+              "updatedAt": "2026-12-10T15:55:44Z",
+              "ageDays": 0,
+              "staleLevel": "ok",
+              "labels": [],
+              "priorityScore": 0,
+              "priorityFactors": {
+                "age": 0,
+                "reviewStatus": 0,
+                "labels": 0,
+                "repoActivity": 0
+              }
+            },
+            {
+              "title": "One invalid cron expression stops schedule generation and job processing for its whole cron group",
+              "url": "https://github.com/mage-os/mageos-magento2/issues/530",
+              "createdAt": "2026-12-10T15:55:43Z",
+              "updatedAt": "2026-12-10T15:55:43Z",
+              "ageDays": 0,
+              "staleLevel": "ok",
+              "labels": [],
+              "priorityScore": 0,
+              "priorityFactors": {
+                "age": 0,
+                "reviewStatus": 0,
+                "labels": 0,
+                "repoActivity": 0
+              }
+            },
             {
               "title": "MFTF suites fail in their after block with Selenium 4: backport the upstream session cleanup fix",
               "url": "https://github.com/mage-os/mageos-magento2/issues/527",
@@ -524,27 +609,11 @@
               }
             },
             {
-              "title": "Parallel reindex (MAGE_INDEXER_THREADS_COUNT > 1) fails with a Redis cache backend on Mage-OS 4.1.0: please backport magento/magento2@19640e8",
-              "url": "https://github.com/mage-os/mageos-magento2/issues/516",
-              "createdAt": "2026-12-10T09:11:57Z",
-              "updatedAt": "2026-12-10T09:11:57Z",
-              "ageDays": 0,
-              "staleLevel": "ok",
-              "labels": [],
-              "priorityScore": 0,
-              "priorityFactors": {
-                "age": 0,
-                "reviewStatus": 0,
-                "labels": 0,
-                "repoActivity": 0
-              }
-            },
-            {
               "title": "Product export writes the attribute's default label to configurable_variation_labels instead of the product's own label",
               "url": "https://github.com/mage-os/mageos-magento2/issues/515",
               "createdAt": "2026-12-10T02:05:58Z",
               "updatedAt": "2026-12-10T02:05:58Z",
-              "ageDays": 0,
+              "ageDays": 1,
               "staleLevel": "ok",
               "labels": [],
               "priorityScore": 0,
@@ -560,7 +629,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/issues/514",
               "createdAt": "2026-12-10T02:05:56Z",
               "updatedAt": "2026-12-10T02:05:56Z",
-              "ageDays": 0,
+              "ageDays": 1,
               "staleLevel": "ok",
               "labels": [],
               "priorityScore": 0,
@@ -576,7 +645,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/issues/513",
               "createdAt": "2026-12-10T02:05:54Z",
               "updatedAt": "2026-12-10T02:05:54Z",
-              "ageDays": 0,
+              "ageDays": 1,
               "staleLevel": "ok",
               "labels": [],
               "priorityScore": 0,
@@ -592,7 +661,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/issues/509",
               "createdAt": "2026-12-09T21:35:23Z",
               "updatedAt": "2026-12-09T21:35:23Z",
-              "ageDays": 0,
+              "ageDays": 1,
               "staleLevel": "ok",
               "labels": [],
               "priorityScore": 0,
@@ -608,7 +677,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/issues/508",
               "createdAt": "2026-12-09T21:35:22Z",
               "updatedAt": "2026-12-09T21:35:22Z",
-              "ageDays": 0,
+              "ageDays": 1,
               "staleLevel": "ok",
               "labels": [],
               "priorityScore": 0,
@@ -624,7 +693,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/issues/507",
               "createdAt": "2026-12-09T16:39:26Z",
               "updatedAt": "2026-12-09T16:39:26Z",
-              "ageDays": 0,
+              "ageDays": 1,
               "staleLevel": "ok",
               "labels": [],
               "priorityScore": 0,
@@ -640,7 +709,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/issues/505",
               "createdAt": "2026-12-09T15:12:11Z",
               "updatedAt": "2026-12-09T15:12:11Z",
-              "ageDays": 0,
+              "ageDays": 1,
               "staleLevel": "ok",
               "labels": [],
               "priorityScore": 0,
@@ -656,7 +725,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/issues/504",
               "createdAt": "2026-12-09T15:12:10Z",
               "updatedAt": "2026-12-09T15:12:10Z",
-              "ageDays": 0,
+              "ageDays": 1,
               "staleLevel": "ok",
               "labels": [],
               "priorityScore": 0,
@@ -672,7 +741,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/issues/503",
               "createdAt": "2026-12-09T15:12:08Z",
               "updatedAt": "2026-12-09T15:12:08Z",
-              "ageDays": 0,
+              "ageDays": 1,
               "staleLevel": "ok",
               "labels": [],
               "priorityScore": 0,
@@ -688,7 +757,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/issues/502",
               "createdAt": "2026-12-09T15:12:07Z",
               "updatedAt": "2026-12-09T15:12:07Z",
-              "ageDays": 0,
+              "ageDays": 1,
               "staleLevel": "ok",
               "labels": [],
               "priorityScore": 0,
@@ -848,7 +917,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/issues/485",
               "createdAt": "2026-12-07T18:12:47Z",
               "updatedAt": "2026-12-07T18:12:47Z",
-              "ageDays": 2,
+              "ageDays": 3,
               "staleLevel": "ok",
               "labels": [],
               "priorityScore": 1,
@@ -864,7 +933,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/issues/477",
               "createdAt": "2026-12-06T20:09:12Z",
               "updatedAt": "2026-12-07T16:13:43Z",
-              "ageDays": 2,
+              "ageDays": 3,
               "staleLevel": "ok",
               "labels": [],
               "priorityScore": 1,
@@ -928,12 +997,12 @@
               "url": "https://github.com/mage-os/mageos-magento2/issues/463",
               "createdAt": "2026-12-02T12:05:59Z",
               "updatedAt": "2026-12-02T15:39:12Z",
-              "ageDays": 7,
+              "ageDays": 8,
               "staleLevel": "ok",
               "labels": [],
-              "priorityScore": 2,
+              "priorityScore": 3,
               "priorityFactors": {
-                "age": 2,
+                "age": 3,
                 "reviewStatus": 0,
                 "labels": 0,
                 "repoActivity": 0
@@ -956,27 +1025,11 @@
               }
             },
             {
-              "title": "Listing pages load every configurable parent in full just to read its cache tag (ProductIdentitiesExtender)",
-              "url": "https://github.com/mage-os/mageos-magento2/issues/458",
-              "createdAt": "2026-12-01T08:14:14Z",
-              "updatedAt": "2026-12-01T11:59:54Z",
-              "ageDays": 9,
-              "staleLevel": "ok",
-              "labels": [],
-              "priorityScore": 3,
-              "priorityFactors": {
-                "age": 3,
-                "reviewStatus": 0,
-                "labels": 0,
-                "repoActivity": 0
-              }
-            },
-            {
               "title": "Installer: bypass admin 2FA in developer mode instead of disabling the 2FA modules",
               "url": "https://github.com/mage-os/mageos-magento2/issues/460",
               "createdAt": "2026-12-01T08:55:06Z",
               "updatedAt": "2026-12-01T08:55:06Z",
-              "ageDays": 9,
+              "ageDays": 10,
               "staleLevel": "ok",
               "labels": [],
               "priorityScore": 3,
@@ -992,7 +1045,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/issues/446",
               "createdAt": "2026-11-30T09:02:28Z",
               "updatedAt": "2026-12-01T05:24:19Z",
-              "ageDays": 9,
+              "ageDays": 10,
               "staleLevel": "ok",
               "labels": [],
               "priorityScore": 3,
@@ -1068,22 +1121,6 @@
               }
             },
             {
-              "title": "config:set --lock-env twofactorauth/general/force_providers writes an array to env.php and breaks bin/magento and the Admin",
-              "url": "https://github.com/mage-os/mageos-magento2/issues/441",
-              "createdAt": "2026-11-30T09:02:20Z",
-              "updatedAt": "2026-11-30T09:02:20Z",
-              "ageDays": 10,
-              "staleLevel": "ok",
-              "labels": [],
-              "priorityScore": 3,
-              "priorityFactors": {
-                "age": 3,
-                "reviewStatus": 0,
-                "labels": 0,
-                "repoActivity": 0
-              }
-            },
-            {
               "title": "varnish:vcl:generate writes no usable VCL with the bundled elgentos/magento2-varnish-extended 2.0.7",
               "url": "https://github.com/mage-os/mageos-magento2/issues/439",
               "createdAt": "2026-11-30T09:02:16Z",
@@ -1104,7 +1141,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/issues/438",
               "createdAt": "2026-11-28T16:10:30Z",
               "updatedAt": "2026-11-28T16:10:30Z",
-              "ageDays": 11,
+              "ageDays": 12,
               "staleLevel": "ok",
               "labels": [],
               "priorityScore": 4,
@@ -1120,7 +1157,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/issues/437",
               "createdAt": "2026-11-28T16:09:57Z",
               "updatedAt": "2026-11-28T16:09:57Z",
-              "ageDays": 11,
+              "ageDays": 12,
               "staleLevel": "ok",
               "labels": [],
               "priorityScore": 4,
@@ -1136,7 +1173,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/issues/436",
               "createdAt": "2026-11-28T16:09:55Z",
               "updatedAt": "2026-11-28T16:09:55Z",
-              "ageDays": 11,
+              "ageDays": 12,
               "staleLevel": "ok",
               "labels": [],
               "priorityScore": 4,
@@ -1145,22 +1182,6 @@
                 "reviewStatus": 0,
                 "labels": 0,
                 "repoActivity": 0
-              }
-            },
-            {
-              "title": "Subselect condition: multishipping path still matches on partial totals and may double-count child items",
-              "url": "https://github.com/mage-os/mageos-magento2/issues/355",
-              "createdAt": "2026-10-07T02:58:05Z",
-              "updatedAt": "2026-10-07T02:58:05Z",
-              "ageDays": 64,
-              "staleLevel": "warning",
-              "labels": [],
-              "priorityScore": 46,
-              "priorityFactors": {
-                "age": 21,
-                "reviewStatus": 0,
-                "labels": 0,
-                "repoActivity": 25
               }
             },
             {
@@ -1184,7 +1205,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/issues/343",
               "createdAt": "2026-09-15T08:27:53Z",
               "updatedAt": "2026-09-24T05:50:58Z",
-              "ageDays": 77,
+              "ageDays": 78,
               "staleLevel": "warning",
               "labels": [],
               "priorityScore": 51,
@@ -1200,12 +1221,12 @@
               "url": "https://github.com/mage-os/mageos-magento2/issues/342",
               "createdAt": "2026-09-12T22:55:38Z",
               "updatedAt": "2026-09-12T23:00:41Z",
-              "ageDays": 88,
+              "ageDays": 89,
               "staleLevel": "warning",
               "labels": [],
-              "priorityScore": 54,
+              "priorityScore": 55,
               "priorityFactors": {
-                "age": 29,
+                "age": 30,
                 "reviewStatus": 0,
                 "labels": 0,
                 "repoActivity": 25
@@ -1216,7 +1237,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/issues/204",
               "createdAt": "2026-03-09T14:08:36Z",
               "updatedAt": "2026-04-20T01:29:40Z",
-              "ageDays": 234,
+              "ageDays": 235,
               "staleLevel": "critical",
               "labels": [
                 {
@@ -1237,7 +1258,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/issues/203",
               "createdAt": "2026-03-04T18:56:51Z",
               "updatedAt": "2026-03-04T18:56:51Z",
-              "ageDays": 280,
+              "ageDays": 281,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -1253,7 +1274,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/issues/18",
               "createdAt": "2022-12-06T14:32:18Z",
               "updatedAt": "2026-01-20T15:36:18Z",
-              "ageDays": 323,
+              "ageDays": 324,
               "staleLevel": "critical",
               "labels": [
                 {
@@ -1274,7 +1295,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/issues/166",
               "createdAt": "2025-10-01T14:32:05Z",
               "updatedAt": "2025-11-30T01:31:49Z",
-              "ageDays": 375,
+              "ageDays": 376,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -1332,7 +1353,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/issues/76",
               "createdAt": "2024-01-24T18:37:32Z",
               "updatedAt": "2025-05-06T03:57:29Z",
-              "ageDays": 583,
+              "ageDays": 584,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -1364,7 +1385,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/issues/77",
               "createdAt": "2024-01-24T18:59:01Z",
               "updatedAt": "2024-01-25T15:37:04Z",
-              "ageDays": 1049,
+              "ageDays": 1050,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -1380,7 +1401,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/issues/75",
               "createdAt": "2024-01-24T18:06:12Z",
               "updatedAt": "2024-01-24T18:06:12Z",
-              "ageDays": 1050,
+              "ageDays": 1051,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -1396,7 +1417,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/issues/5",
               "createdAt": "2022-10-28T19:25:24Z",
               "updatedAt": "2022-11-02T03:30:15Z",
-              "ageDays": 1499,
+              "ageDays": 1500,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -1428,7 +1449,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/issues/7",
               "createdAt": "2022-10-28T19:30:30Z",
               "updatedAt": "2022-10-28T19:30:30Z",
-              "ageDays": 1503,
+              "ageDays": 1504,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -1444,7 +1465,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/issues/3",
               "createdAt": "2022-10-28T19:11:43Z",
               "updatedAt": "2022-10-28T19:14:26Z",
-              "ageDays": 1503,
+              "ageDays": 1504,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -1457,6 +1478,30 @@
             }
           ],
           "pullRequests": [
+            {
+              "title": "Backport magento/magento2#41833: Don't use a null bulk uuid as an array key in Operation\\Details",
+              "url": "https://github.com/mage-os/mageos-magento2/pull/532",
+              "createdAt": "2026-12-10T16:35:38Z",
+              "updatedAt": "2026-12-10T16:35:39Z",
+              "ageDays": 0,
+              "staleLevel": "ok",
+              "author": "mlparthtrivedi",
+              "reviewStatus": "review_requested",
+              "isDraft": false,
+              "approvalStatus": "review_required",
+              "additions": 47,
+              "deletions": 7,
+              "changedFiles": 2,
+              "size": "M",
+              "commentCount": 0,
+              "priorityScore": 13,
+              "priorityFactors": {
+                "age": 0,
+                "reviewStatus": 13,
+                "labels": 0,
+                "repoActivity": 0
+              }
+            },
             {
               "title": "Make registration benefits editable per store view",
               "url": "https://github.com/mage-os/mageos-magento2/pull/476",
@@ -1606,7 +1651,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/pull/481",
               "createdAt": "2026-12-06T23:15:06Z",
               "updatedAt": "2026-12-09T21:48:14Z",
-              "ageDays": 0,
+              "ageDays": 1,
               "staleLevel": "ok",
               "author": "lbajsarowicz",
               "reviewStatus": "approved",
@@ -1630,7 +1675,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/pull/479",
               "createdAt": "2026-12-06T23:15:01Z",
               "updatedAt": "2026-12-09T21:48:10Z",
-              "ageDays": 0,
+              "ageDays": 1,
               "staleLevel": "ok",
               "author": "lbajsarowicz",
               "reviewStatus": "approved",
@@ -1654,7 +1699,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/pull/480",
               "createdAt": "2026-12-06T23:15:03Z",
               "updatedAt": "2026-12-09T21:48:03Z",
-              "ageDays": 0,
+              "ageDays": 1,
               "staleLevel": "ok",
               "author": "lbajsarowicz",
               "reviewStatus": "approved",
@@ -1678,7 +1723,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/pull/512",
               "createdAt": "2026-12-09T21:39:15Z",
               "updatedAt": "2026-12-09T21:39:38Z",
-              "ageDays": 0,
+              "ageDays": 1,
               "staleLevel": "ok",
               "author": "DavidLambauer",
               "reviewStatus": "review_requested",
@@ -1702,7 +1747,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/pull/511",
               "createdAt": "2026-12-09T21:38:54Z",
               "updatedAt": "2026-12-09T21:38:55Z",
-              "ageDays": 0,
+              "ageDays": 1,
               "staleLevel": "ok",
               "author": "DavidLambauer",
               "reviewStatus": "review_requested",
@@ -1726,7 +1771,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/pull/510",
               "createdAt": "2026-12-09T21:38:51Z",
               "updatedAt": "2026-12-09T21:38:52Z",
-              "ageDays": 0,
+              "ageDays": 1,
               "staleLevel": "ok",
               "author": "DavidLambauer",
               "reviewStatus": "review_requested",
@@ -1750,7 +1795,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/pull/490",
               "createdAt": "2026-12-08T14:30:24Z",
               "updatedAt": "2026-12-09T15:42:15Z",
-              "ageDays": 0,
+              "ageDays": 1,
               "staleLevel": "ok",
               "author": "lbajsarowicz",
               "reviewStatus": "approved",
@@ -1774,7 +1819,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/pull/506",
               "createdAt": "2026-12-09T15:27:12Z",
               "updatedAt": "2026-12-09T15:28:00Z",
-              "ageDays": 0,
+              "ageDays": 1,
               "staleLevel": "ok",
               "author": "DavidLambauer",
               "reviewStatus": "review_requested",
@@ -1798,7 +1843,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/pull/484",
               "createdAt": "2026-12-07T16:10:38Z",
               "updatedAt": "2026-12-09T01:30:37Z",
-              "ageDays": 1,
+              "ageDays": 2,
               "staleLevel": "ok",
               "author": "Bashev",
               "reviewStatus": "approved",
@@ -1809,33 +1854,9 @@
               "changedFiles": 5,
               "size": "L",
               "commentCount": 1,
-              "priorityScore": 25,
+              "priorityScore": 26,
               "priorityFactors": {
-                "age": 0,
-                "reviewStatus": 25,
-                "labels": 0,
-                "repoActivity": 0
-              }
-            },
-            {
-              "title": "Fix #355: Multi-address cart price rules match on a partial total",
-              "url": "https://github.com/mage-os/mageos-magento2/pull/364",
-              "createdAt": "2026-10-12T03:43:37Z",
-              "updatedAt": "2026-12-09T00:11:07Z",
-              "ageDays": 1,
-              "staleLevel": "ok",
-              "author": "ajith107",
-              "reviewStatus": "approved",
-              "isDraft": false,
-              "approvalStatus": "approved",
-              "additions": 870,
-              "deletions": 38,
-              "changedFiles": 7,
-              "size": "L",
-              "commentCount": 4,
-              "priorityScore": 25,
-              "priorityFactors": {
-                "age": 0,
+                "age": 1,
                 "reviewStatus": 25,
                 "labels": 0,
                 "repoActivity": 0
@@ -1846,7 +1867,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/pull/465",
               "createdAt": "2026-12-02T12:25:41Z",
               "updatedAt": "2026-12-08T18:10:49Z",
-              "ageDays": 1,
+              "ageDays": 2,
               "staleLevel": "ok",
               "author": "DavidLambauer",
               "reviewStatus": "commented",
@@ -1857,34 +1878,10 @@
               "changedFiles": 3,
               "size": "L",
               "commentCount": 4,
-              "priorityScore": 10,
-              "priorityFactors": {
-                "age": 0,
-                "reviewStatus": 10,
-                "labels": 0,
-                "repoActivity": 0
-              }
-            },
-            {
-              "title": "Fix #441: Write a list as a comma-separated string with config:set --lock-env",
-              "url": "https://github.com/mage-os/mageos-magento2/pull/467",
-              "createdAt": "2026-12-02T12:25:47Z",
-              "updatedAt": "2026-12-08T05:00:55Z",
-              "ageDays": 2,
-              "staleLevel": "ok",
-              "author": "DavidLambauer",
-              "reviewStatus": "approved",
-              "isDraft": false,
-              "approvalStatus": "approved",
-              "additions": 47,
-              "deletions": 0,
-              "changedFiles": 2,
-              "size": "S",
-              "commentCount": 1,
-              "priorityScore": 26,
+              "priorityScore": 11,
               "priorityFactors": {
                 "age": 1,
-                "reviewStatus": 25,
+                "reviewStatus": 10,
                 "labels": 0,
                 "repoActivity": 0
               }
@@ -1894,7 +1891,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/pull/419",
               "createdAt": "2026-11-18T16:46:11Z",
               "updatedAt": "2026-12-08T03:41:58Z",
-              "ageDays": 2,
+              "ageDays": 3,
               "staleLevel": "ok",
               "author": "lbajsarowicz",
               "reviewStatus": "none",
@@ -1918,7 +1915,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/pull/482",
               "createdAt": "2026-12-07T08:56:42Z",
               "updatedAt": "2026-12-07T19:50:23Z",
-              "ageDays": 2,
+              "ageDays": 3,
               "staleLevel": "ok",
               "author": "lbajsarowicz",
               "reviewStatus": "approved",
@@ -1942,7 +1939,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/pull/448",
               "createdAt": "2026-11-30T09:04:33Z",
               "updatedAt": "2026-12-05T18:06:20Z",
-              "ageDays": 4,
+              "ageDays": 5,
               "staleLevel": "ok",
               "author": "lbajsarowicz",
               "reviewStatus": "approved",
@@ -1953,9 +1950,9 @@
               "changedFiles": 2,
               "size": "M",
               "commentCount": 2,
-              "priorityScore": 26,
+              "priorityScore": 27,
               "priorityFactors": {
-                "age": 1,
+                "age": 2,
                 "reviewStatus": 25,
                 "labels": 0,
                 "repoActivity": 0
@@ -1986,35 +1983,11 @@
               }
             },
             {
-              "title": "Fix #458: Stop loading configurable parents to tag their child products on listings",
-              "url": "https://github.com/mage-os/mageos-magento2/pull/459",
-              "createdAt": "2026-12-01T08:14:24Z",
-              "updatedAt": "2026-12-04T01:01:55Z",
-              "ageDays": 6,
-              "staleLevel": "ok",
-              "author": "ProxiBlue",
-              "reviewStatus": "approved",
-              "isDraft": false,
-              "approvalStatus": "approved",
-              "additions": 106,
-              "deletions": 77,
-              "changedFiles": 2,
-              "size": "M",
-              "commentCount": 3,
-              "priorityScore": 27,
-              "priorityFactors": {
-                "age": 2,
-                "reviewStatus": 25,
-                "labels": 0,
-                "repoActivity": 0
-              }
-            },
-            {
               "title": "Fix #446: Keep the other console commands working when one command can't be created",
               "url": "https://github.com/mage-os/mageos-magento2/pull/456",
               "createdAt": "2026-11-30T16:52:02Z",
               "updatedAt": "2026-12-03T08:02:56Z",
-              "ageDays": 7,
+              "ageDays": 8,
               "staleLevel": "ok",
               "author": "DavidLambauer",
               "reviewStatus": "commented",
@@ -2025,9 +1998,9 @@
               "changedFiles": 2,
               "size": "M",
               "commentCount": 4,
-              "priorityScore": 12,
+              "priorityScore": 13,
               "priorityFactors": {
-                "age": 2,
+                "age": 3,
                 "reviewStatus": 10,
                 "labels": 0,
                 "repoActivity": 0
@@ -2038,7 +2011,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/pull/462",
               "createdAt": "2026-12-01T12:30:07Z",
               "updatedAt": "2026-12-03T07:37:14Z",
-              "ageDays": 7,
+              "ageDays": 8,
               "staleLevel": "ok",
               "author": "digitalrisedorset",
               "reviewStatus": "approved",
@@ -2049,9 +2022,9 @@
               "changedFiles": 1,
               "size": "XS",
               "commentCount": 0,
-              "priorityScore": 27,
+              "priorityScore": 28,
               "priorityFactors": {
-                "age": 2,
+                "age": 3,
                 "reviewStatus": 25,
                 "labels": 0,
                 "repoActivity": 0
@@ -2062,7 +2035,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/pull/453",
               "createdAt": "2026-11-30T16:12:16Z",
               "updatedAt": "2026-12-01T08:55:11Z",
-              "ageDays": 9,
+              "ageDays": 10,
               "staleLevel": "ok",
               "author": "DavidLambauer",
               "reviewStatus": "approved",
@@ -2086,7 +2059,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/pull/449",
               "createdAt": "2026-11-30T09:04:38Z",
               "updatedAt": "2026-12-01T03:24:40Z",
-              "ageDays": 9,
+              "ageDays": 10,
               "staleLevel": "ok",
               "author": "lbajsarowicz",
               "reviewStatus": "review_requested",
@@ -2110,7 +2083,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/pull/452",
               "createdAt": "2026-11-30T16:09:43Z",
               "updatedAt": "2026-11-30T16:16:27Z",
-              "ageDays": 9,
+              "ageDays": 10,
               "staleLevel": "ok",
               "author": "DavidLambauer",
               "reviewStatus": "review_requested",
@@ -2134,7 +2107,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/pull/395",
               "createdAt": "2026-11-01T19:07:31Z",
               "updatedAt": "2026-12-03T08:05:54Z",
-              "ageDays": 7,
+              "ageDays": 8,
               "staleLevel": "ok",
               "author": "pingiun",
               "reviewStatus": "approved",
@@ -2145,9 +2118,9 @@
               "changedFiles": 31,
               "size": "L",
               "commentCount": 4,
-              "priorityScore": 27,
+              "priorityScore": 28,
               "priorityFactors": {
-                "age": 2,
+                "age": 3,
                 "reviewStatus": 25,
                 "labels": 0,
                 "repoActivity": 0
@@ -2158,7 +2131,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/pull/421",
               "createdAt": "2026-11-18T23:55:15Z",
               "updatedAt": "2026-11-30T15:51:44Z",
-              "ageDays": 9,
+              "ageDays": 10,
               "staleLevel": "ok",
               "author": "lbajsarowicz",
               "reviewStatus": "approved",
@@ -2182,7 +2155,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/pull/366",
               "createdAt": "2026-10-14T08:28:16Z",
               "updatedAt": "2026-11-30T15:49:25Z",
-              "ageDays": 9,
+              "ageDays": 10,
               "staleLevel": "ok",
               "author": "ImanuelBertrand",
               "reviewStatus": "approved",
@@ -2206,7 +2179,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/pull/321",
               "createdAt": "2026-08-18T05:50:16Z",
               "updatedAt": "2026-11-30T15:39:13Z",
-              "ageDays": 9,
+              "ageDays": 10,
               "staleLevel": "ok",
               "author": "Genaker",
               "reviewStatus": "changes_requested",
@@ -2230,7 +2203,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/pull/367",
               "createdAt": "2026-10-16T13:29:28Z",
               "updatedAt": "2026-11-30T03:34:57Z",
-              "ageDays": 10,
+              "ageDays": 11,
               "staleLevel": "ok",
               "author": "Blumm",
               "reviewStatus": "changes_requested",
@@ -2241,9 +2214,9 @@
               "changedFiles": 2,
               "size": "M",
               "commentCount": 2,
-              "priorityScore": 22,
+              "priorityScore": 23,
               "priorityFactors": {
-                "age": 3,
+                "age": 4,
                 "reviewStatus": 19,
                 "labels": 0,
                 "repoActivity": 0
@@ -2254,7 +2227,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/pull/423",
               "createdAt": "2026-11-20T07:40:27Z",
               "updatedAt": "2026-11-30T01:24:01Z",
-              "ageDays": 10,
+              "ageDays": 11,
               "staleLevel": "ok",
               "author": "lbajsarowicz",
               "reviewStatus": "commented",
@@ -2265,9 +2238,9 @@
               "changedFiles": 26,
               "size": "XL",
               "commentCount": 9,
-              "priorityScore": 13,
+              "priorityScore": 14,
               "priorityFactors": {
-                "age": 3,
+                "age": 4,
                 "reviewStatus": 10,
                 "labels": 0,
                 "repoActivity": 0
@@ -2278,7 +2251,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/pull/399",
               "createdAt": "2026-11-01T19:33:51Z",
               "updatedAt": "2026-11-09T03:35:32Z",
-              "ageDays": 31,
+              "ageDays": 32,
               "staleLevel": "warning",
               "author": "pingiun",
               "reviewStatus": "review_requested",
@@ -2289,9 +2262,9 @@
               "changedFiles": 20,
               "size": "L",
               "commentCount": 1,
-              "priorityScore": 48,
+              "priorityScore": 49,
               "priorityFactors": {
-                "age": 10,
+                "age": 11,
                 "reviewStatus": 13,
                 "labels": 0,
                 "repoActivity": 25
@@ -2302,7 +2275,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/pull/398",
               "createdAt": "2026-11-01T19:19:39Z",
               "updatedAt": "2026-11-09T03:35:31Z",
-              "ageDays": 31,
+              "ageDays": 32,
               "staleLevel": "warning",
               "author": "pingiun",
               "reviewStatus": "review_requested",
@@ -2313,9 +2286,9 @@
               "changedFiles": 12,
               "size": "L",
               "commentCount": 1,
-              "priorityScore": 48,
+              "priorityScore": 49,
               "priorityFactors": {
-                "age": 10,
+                "age": 11,
                 "reviewStatus": 13,
                 "labels": 0,
                 "repoActivity": 25
@@ -2326,7 +2299,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/pull/400",
               "createdAt": "2026-11-01T19:41:10Z",
               "updatedAt": "2026-11-01T19:46:59Z",
-              "ageDays": 38,
+              "ageDays": 39,
               "staleLevel": "warning",
               "author": "pingiun",
               "reviewStatus": "none",
@@ -2350,7 +2323,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/pull/397",
               "createdAt": "2026-11-01T19:16:15Z",
               "updatedAt": "2026-11-01T19:43:30Z",
-              "ageDays": 38,
+              "ageDays": 39,
               "staleLevel": "warning",
               "author": "pingiun",
               "reviewStatus": "review_requested",
@@ -2374,7 +2347,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/pull/396",
               "createdAt": "2026-11-01T19:12:33Z",
               "updatedAt": "2026-11-09T03:35:30Z",
-              "ageDays": 31,
+              "ageDays": 32,
               "staleLevel": "warning",
               "author": "pingiun",
               "reviewStatus": "review_requested",
@@ -2385,9 +2358,9 @@
               "changedFiles": 18,
               "size": "M",
               "commentCount": 1,
-              "priorityScore": 48,
+              "priorityScore": 49,
               "priorityFactors": {
-                "age": 10,
+                "age": 11,
                 "reviewStatus": 13,
                 "labels": 0,
                 "repoActivity": 25
@@ -2398,7 +2371,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/pull/358",
               "createdAt": "2026-10-08T16:24:40Z",
               "updatedAt": "2026-10-23T16:25:26Z",
-              "ageDays": 47,
+              "ageDays": 48,
               "staleLevel": "warning",
               "author": "mattmacrocket",
               "reviewStatus": "none",
@@ -2422,7 +2395,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/pull/359",
               "createdAt": "2026-10-08T16:24:50Z",
               "updatedAt": "2026-10-23T15:19:20Z",
-              "ageDays": 47,
+              "ageDays": 48,
               "staleLevel": "warning",
               "author": "mattmacrocket",
               "reviewStatus": "none",
@@ -2448,7 +2421,7 @@
           "url": "https://github.com/mage-os/module-shopping-feed",
           "lastCommitDate": "2026-12-10T04:06:36Z",
           "lastWorkflowRun": {
-            "date": "2026-12-10T10:29:37.000Z",
+            "date": "2026-12-10T15:38:13.000Z",
             "conclusion": "failure"
           },
           "issues": [
@@ -2457,7 +2430,7 @@
               "url": "https://github.com/mage-os/module-shopping-feed/issues/39",
               "createdAt": "2026-12-09T14:25:57Z",
               "updatedAt": "2026-12-09T14:25:57Z",
-              "ageDays": 0,
+              "ageDays": 1,
               "staleLevel": "ok",
               "labels": [],
               "priorityScore": 0,
@@ -2474,17 +2447,17 @@
               "title": "Accept known jwt-framework advisories on Magento 2.4.7 and 2.4.8 in CI",
               "url": "https://github.com/mage-os/module-shopping-feed/pull/32",
               "createdAt": "2026-12-06T03:27:27Z",
-              "updatedAt": "2026-12-10T10:29:34Z",
+              "updatedAt": "2026-12-10T15:38:08Z",
               "ageDays": 0,
               "staleLevel": "ok",
               "author": "mattmacrocket",
               "reviewStatus": "review_requested",
               "isDraft": false,
               "approvalStatus": "review_required",
-              "additions": 201,
-              "deletions": 39,
+              "additions": 245,
+              "deletions": 40,
               "changedFiles": 13,
-              "size": "M",
+              "size": "L",
               "commentCount": 0,
               "priorityScore": 13,
               "priorityFactors": {
@@ -2530,11 +2503,27 @@
           },
           "issues": [
             {
+              "title": "Widget preview build fails for widgets that declare no `template` parameter",
+              "url": "https://github.com/mage-os/module-page-builder-widget/issues/23",
+              "createdAt": "2026-08-10T16:53:51Z",
+              "updatedAt": "2026-12-10T15:55:55Z",
+              "ageDays": 0,
+              "staleLevel": "ok",
+              "labels": [],
+              "priorityScore": 0,
+              "priorityFactors": {
+                "age": 0,
+                "reviewStatus": 0,
+                "labels": 0,
+                "repoActivity": 0
+              }
+            },
+            {
               "title": "Widget parameters rendered twice are submitted as a list of both values, and the widget is saved with the wrong one",
               "url": "https://github.com/mage-os/module-page-builder-widget/issues/27",
               "createdAt": "2026-08-31T19:17:39Z",
               "updatedAt": "2026-08-31T19:17:39Z",
-              "ageDays": 100,
+              "ageDays": 101,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -2550,23 +2539,7 @@
               "url": "https://github.com/mage-os/module-page-builder-widget/issues/25",
               "createdAt": "2026-08-31T19:03:11Z",
               "updatedAt": "2026-08-31T19:03:11Z",
-              "ageDays": 100,
-              "staleLevel": "critical",
-              "labels": [],
-              "priorityScore": 55,
-              "priorityFactors": {
-                "age": 30,
-                "reviewStatus": 0,
-                "labels": 0,
-                "repoActivity": 25
-              }
-            },
-            {
-              "title": "Widget preview build fails for widgets that declare no `template` parameter",
-              "url": "https://github.com/mage-os/module-page-builder-widget/issues/23",
-              "createdAt": "2026-08-10T16:53:51Z",
-              "updatedAt": "2026-08-10T16:53:51Z",
-              "ageDays": 121,
+              "ageDays": 101,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -2596,11 +2569,35 @@
           ],
           "pullRequests": [
             {
+              "title": "fix issue #23: keep the widget when its preview cannot be rendered",
+              "url": "https://github.com/mage-os/module-page-builder-widget/pull/24",
+              "createdAt": "2026-08-31T18:50:00Z",
+              "updatedAt": "2026-12-10T16:18:56Z",
+              "ageDays": 0,
+              "staleLevel": "ok",
+              "author": "lucafuser",
+              "reviewStatus": "approved",
+              "isDraft": false,
+              "approvalStatus": "review_required",
+              "additions": 349,
+              "deletions": 48,
+              "changedFiles": 2,
+              "size": "L",
+              "commentCount": 4,
+              "priorityScore": 25,
+              "priorityFactors": {
+                "age": 0,
+                "reviewStatus": 25,
+                "labels": 0,
+                "repoActivity": 0
+              }
+            },
+            {
               "title": "fix issue #25: stop overwriting the posted value of a source_model select",
               "url": "https://github.com/mage-os/module-page-builder-widget/pull/26",
               "createdAt": "2026-08-31T19:05:31Z",
               "updatedAt": "2026-12-08T18:22:36Z",
-              "ageDays": 1,
+              "ageDays": 2,
               "staleLevel": "ok",
               "author": "lucafuser",
               "reviewStatus": "approved",
@@ -2611,9 +2608,9 @@
               "changedFiles": 2,
               "size": "M",
               "commentCount": 1,
-              "priorityScore": 25,
+              "priorityScore": 26,
               "priorityFactors": {
-                "age": 0,
+                "age": 1,
                 "reviewStatus": 25,
                 "labels": 0,
                 "repoActivity": 0
@@ -2624,7 +2621,7 @@
               "url": "https://github.com/mage-os/module-page-builder-widget/pull/28",
               "createdAt": "2026-08-31T19:19:31Z",
               "updatedAt": "2026-12-08T18:19:38Z",
-              "ageDays": 1,
+              "ageDays": 2,
               "staleLevel": "ok",
               "author": "lucafuser",
               "reviewStatus": "approved",
@@ -2635,34 +2632,10 @@
               "changedFiles": 2,
               "size": "M",
               "commentCount": 2,
-              "priorityScore": 25,
-              "priorityFactors": {
-                "age": 0,
-                "reviewStatus": 25,
-                "labels": 0,
-                "repoActivity": 0
-              }
-            },
-            {
-              "title": "fix issue #23: keep the widget when its preview cannot be rendered",
-              "url": "https://github.com/mage-os/module-page-builder-widget/pull/24",
-              "createdAt": "2026-08-31T18:50:00Z",
-              "updatedAt": "2026-12-07T12:08:28Z",
-              "ageDays": 3,
-              "staleLevel": "ok",
-              "author": "lucafuser",
-              "reviewStatus": "commented",
-              "isDraft": false,
-              "approvalStatus": "review_required",
-              "additions": 349,
-              "deletions": 48,
-              "changedFiles": 2,
-              "size": "L",
-              "commentCount": 2,
-              "priorityScore": 11,
+              "priorityScore": 26,
               "priorityFactors": {
                 "age": 1,
-                "reviewStatus": 10,
+                "reviewStatus": 25,
                 "labels": 0,
                 "repoActivity": 0
               }
@@ -2672,7 +2645,7 @@
               "url": "https://github.com/mage-os/module-page-builder-widget/pull/31",
               "createdAt": "2026-12-05T19:39:55Z",
               "updatedAt": "2026-12-05T19:45:05Z",
-              "ageDays": 4,
+              "ageDays": 5,
               "staleLevel": "ok",
               "author": "damienwebdev",
               "reviewStatus": "review_requested",
@@ -2683,9 +2656,9 @@
               "changedFiles": 4,
               "size": "M",
               "commentCount": 0,
-              "priorityScore": 14,
+              "priorityScore": 15,
               "priorityFactors": {
-                "age": 1,
+                "age": 2,
                 "reviewStatus": 13,
                 "labels": 0,
                 "repoActivity": 0
@@ -2720,7 +2693,7 @@
               "url": "https://github.com/mage-os/module-page-builder-widget/pull/29",
               "createdAt": "2026-11-01T19:59:47Z",
               "updatedAt": "2026-11-16T06:32:33Z",
-              "ageDays": 24,
+              "ageDays": 25,
               "staleLevel": "ok",
               "author": "pingiun",
               "reviewStatus": "none",
@@ -2746,7 +2719,7 @@
           "url": "https://github.com/mage-os/devdocs-website",
           "lastCommitDate": "2026-12-09T02:03:47Z",
           "lastWorkflowRun": {
-            "date": "2026-12-09T02:03:51.000Z",
+            "date": "2026-12-10T16:36:18.000Z",
             "conclusion": "success"
           },
           "issues": [
@@ -2784,7 +2757,7 @@
               "url": "https://github.com/mage-os/devdocs-website/issues/15",
               "createdAt": "2023-07-24T10:25:47Z",
               "updatedAt": "2023-09-09T18:13:24Z",
-              "ageDays": 1187,
+              "ageDays": 1188,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -2803,8 +2776,8 @@
           "url": "https://github.com/mage-os/migrate-m2-to-mageos",
           "lastCommitDate": "2026-12-01T22:51:45Z",
           "lastWorkflowRun": {
-            "date": "2026-12-10T09:45:54.000Z",
-            "conclusion": "startup_failure"
+            "date": "2026-12-10T19:12:13.000Z",
+            "conclusion": "success"
           },
           "issues": [
             {
@@ -2893,7 +2866,7 @@
               "url": "https://github.com/mage-os/module-admin-activity-log/issues/43",
               "createdAt": "2026-12-09T14:25:55Z",
               "updatedAt": "2026-12-09T14:25:55Z",
-              "ageDays": 0,
+              "ageDays": 1,
               "staleLevel": "ok",
               "labels": [],
               "priorityScore": 0,
@@ -2909,12 +2882,12 @@
               "url": "https://github.com/mage-os/module-admin-activity-log/issues/41",
               "createdAt": "2026-12-02T17:16:00Z",
               "updatedAt": "2026-12-02T17:16:00Z",
-              "ageDays": 7,
+              "ageDays": 8,
               "staleLevel": "ok",
               "labels": [],
-              "priorityScore": 2,
+              "priorityScore": 3,
               "priorityFactors": {
-                "age": 2,
+                "age": 3,
                 "reviewStatus": 0,
                 "labels": 0,
                 "repoActivity": 0
@@ -2943,7 +2916,7 @@
               "url": "https://github.com/mage-os/module-admin-activity-log/pull/42",
               "createdAt": "2026-12-05T19:40:31Z",
               "updatedAt": "2026-12-05T19:44:55Z",
-              "ageDays": 4,
+              "ageDays": 5,
               "staleLevel": "ok",
               "author": "damienwebdev",
               "reviewStatus": "review_requested",
@@ -2954,9 +2927,9 @@
               "changedFiles": 4,
               "size": "M",
               "commentCount": 0,
-              "priorityScore": 14,
+              "priorityScore": 15,
               "priorityFactors": {
-                "age": 1,
+                "age": 2,
                 "reviewStatus": 13,
                 "labels": 0,
                 "repoActivity": 0
@@ -2969,7 +2942,7 @@
           "url": "https://github.com/mage-os/dashboard",
           "lastCommitDate": "2026-12-01T10:48:43Z",
           "lastWorkflowRun": {
-            "date": "2026-12-10T13:37:28.000Z",
+            "date": "2026-12-11T08:58:33.000Z",
             "conclusion": "in_progress"
           },
           "issues": [],
@@ -2978,9 +2951,9 @@
         {
           "name": "generate-mirror-repo-js",
           "url": "https://github.com/mage-os/generate-mirror-repo-js",
-          "lastCommitDate": "2026-12-09T00:29:54Z",
+          "lastCommitDate": "2026-12-10T23:11:51Z",
           "lastWorkflowRun": {
-            "date": "2026-12-10T12:55:56.000Z",
+            "date": "2026-12-11T04:28:59.000Z",
             "conclusion": "success"
           },
           "issues": [
@@ -2989,7 +2962,7 @@
               "url": "https://github.com/mage-os/generate-mirror-repo-js/issues/394",
               "createdAt": "2026-12-07T13:52:17Z",
               "updatedAt": "2026-12-07T13:52:17Z",
-              "ageDays": 2,
+              "ageDays": 3,
               "staleLevel": "ok",
               "labels": [],
               "priorityScore": 1,
@@ -3021,7 +2994,7 @@
               "url": "https://github.com/mage-os/generate-mirror-repo-js/issues/361",
               "createdAt": "2026-09-23T15:30:14Z",
               "updatedAt": "2026-09-23T15:30:14Z",
-              "ageDays": 77,
+              "ageDays": 78,
               "staleLevel": "warning",
               "labels": [],
               "priorityScore": 51,
@@ -3037,7 +3010,7 @@
               "url": "https://github.com/mage-os/generate-mirror-repo-js/issues/342",
               "createdAt": "2026-07-14T02:46:45Z",
               "updatedAt": "2026-08-12T17:08:36Z",
-              "ageDays": 119,
+              "ageDays": 120,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -3053,7 +3026,7 @@
               "url": "https://github.com/mage-os/generate-mirror-repo-js/issues/263",
               "createdAt": "2025-10-20T12:40:14Z",
               "updatedAt": "2026-04-30T18:19:32Z",
-              "ageDays": 223,
+              "ageDays": 224,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -3069,7 +3042,7 @@
               "url": "https://github.com/mage-os/generate-mirror-repo-js/issues/151",
               "createdAt": "2023-10-24T14:15:20Z",
               "updatedAt": "2025-10-02T23:43:02Z",
-              "ageDays": 433,
+              "ageDays": 434,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -3085,7 +3058,7 @@
               "url": "https://github.com/mage-os/generate-mirror-repo-js/issues/143",
               "createdAt": "2023-10-10T18:40:56Z",
               "updatedAt": "2025-10-02T23:43:01Z",
-              "ageDays": 433,
+              "ageDays": 434,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -3103,7 +3076,7 @@
               "url": "https://github.com/mage-os/generate-mirror-repo-js/pull/400",
               "createdAt": "2026-12-08T19:53:35Z",
               "updatedAt": "2026-12-10T08:52:02Z",
-              "ageDays": 0,
+              "ageDays": 1,
               "staleLevel": "ok",
               "author": "rhoerr",
               "reviewStatus": "commented",
@@ -3127,7 +3100,7 @@
               "url": "https://github.com/mage-os/generate-mirror-repo-js/pull/399",
               "createdAt": "2026-12-08T19:53:32Z",
               "updatedAt": "2026-12-10T08:52:00Z",
-              "ageDays": 0,
+              "ageDays": 1,
               "staleLevel": "ok",
               "author": "rhoerr",
               "reviewStatus": "commented",
@@ -3151,7 +3124,7 @@
               "url": "https://github.com/mage-os/generate-mirror-repo-js/pull/398",
               "createdAt": "2026-12-08T19:53:20Z",
               "updatedAt": "2026-12-10T08:51:58Z",
-              "ageDays": 0,
+              "ageDays": 1,
               "staleLevel": "ok",
               "author": "rhoerr",
               "reviewStatus": "commented",
@@ -3166,30 +3139,6 @@
               "priorityFactors": {
                 "age": 0,
                 "reviewStatus": 10,
-                "labels": 0,
-                "repoActivity": 0
-              }
-            },
-            {
-              "title": "Add history files for Mage-OS 4.1.0 and keep product-community-edition's replace",
-              "url": "https://github.com/mage-os/generate-mirror-repo-js/pull/395",
-              "createdAt": "2026-12-08T15:18:51Z",
-              "updatedAt": "2026-12-08T18:04:28Z",
-              "ageDays": 1,
-              "staleLevel": "ok",
-              "author": "rhoerr",
-              "reviewStatus": "approved",
-              "isDraft": false,
-              "approvalStatus": "approved",
-              "additions": 907,
-              "deletions": 0,
-              "changedFiles": 8,
-              "size": "L",
-              "commentCount": 1,
-              "priorityScore": 25,
-              "priorityFactors": {
-                "age": 0,
-                "reviewStatus": 25,
                 "labels": 0,
                 "repoActivity": 0
               }
@@ -3247,7 +3196,7 @@
               "url": "https://github.com/mage-os/generate-mirror-repo-js/pull/393",
               "createdAt": "2026-12-03T08:05:31Z",
               "updatedAt": "2026-12-03T08:05:32Z",
-              "ageDays": 7,
+              "ageDays": 8,
               "staleLevel": "ok",
               "author": "DavidLambauer",
               "reviewStatus": "review_requested",
@@ -3258,34 +3207,10 @@
               "changedFiles": 2,
               "size": "M",
               "commentCount": 0,
-              "priorityScore": 15,
-              "priorityFactors": {
-                "age": 2,
-                "reviewStatus": 13,
-                "labels": 0,
-                "repoActivity": 0
-              }
-            },
-            {
-              "title": "Write down why the platform PHP is the floor of the range",
-              "url": "https://github.com/mage-os/generate-mirror-repo-js/pull/391",
-              "createdAt": "2026-12-01T17:07:24Z",
-              "updatedAt": "2026-12-01T17:13:43Z",
-              "ageDays": 8,
-              "staleLevel": "ok",
-              "author": "marcelmtz",
-              "reviewStatus": "approved",
-              "isDraft": false,
-              "approvalStatus": "approved",
-              "additions": 23,
-              "deletions": 0,
-              "changedFiles": 2,
-              "size": "S",
-              "commentCount": 0,
-              "priorityScore": 28,
+              "priorityScore": 16,
               "priorityFactors": {
                 "age": 3,
-                "reviewStatus": 25,
+                "reviewStatus": 13,
                 "labels": 0,
                 "repoActivity": 0
               }
@@ -3295,7 +3220,7 @@
               "url": "https://github.com/mage-os/generate-mirror-repo-js/pull/351",
               "createdAt": "2026-08-12T16:30:36Z",
               "updatedAt": "2026-08-28T17:19:14Z",
-              "ageDays": 103,
+              "ageDays": 104,
               "staleLevel": "critical",
               "author": "marcelmtz",
               "reviewStatus": "commented",
@@ -3319,9 +3244,9 @@
         {
           "name": "github-actions",
           "url": "https://github.com/mage-os/github-actions",
-          "lastCommitDate": "2026-12-01T18:06:30Z",
+          "lastCommitDate": "2026-12-11T00:27:41Z",
           "lastWorkflowRun": {
-            "date": "2026-12-08T16:12:10.000Z",
+            "date": "2026-12-11T01:39:43.000Z",
             "conclusion": "success"
           },
           "issues": [
@@ -3346,7 +3271,7 @@
               "url": "https://github.com/mage-os/github-actions/issues/330",
               "createdAt": "2026-05-02T16:39:43Z",
               "updatedAt": "2026-09-07T23:34:52Z",
-              "ageDays": 93,
+              "ageDays": 94,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -3362,7 +3287,7 @@
               "url": "https://github.com/mage-os/github-actions/issues/359",
               "createdAt": "2026-05-12T13:24:23Z",
               "updatedAt": "2026-05-22T08:43:33Z",
-              "ageDays": 202,
+              "ageDays": 203,
               "staleLevel": "critical",
               "labels": [
                 {
@@ -3383,7 +3308,7 @@
               "url": "https://github.com/mage-os/github-actions/issues/336",
               "createdAt": "2026-05-02T16:46:17Z",
               "updatedAt": "2026-05-14T15:35:04Z",
-              "ageDays": 209,
+              "ageDays": 210,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -3399,7 +3324,7 @@
               "url": "https://github.com/mage-os/github-actions/issues/364",
               "createdAt": "2026-05-13T20:41:28Z",
               "updatedAt": "2026-05-13T20:44:31Z",
-              "ageDays": 210,
+              "ageDays": 211,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -3415,7 +3340,7 @@
               "url": "https://github.com/mage-os/github-actions/issues/363",
               "createdAt": "2026-05-13T20:41:09Z",
               "updatedAt": "2026-05-13T20:41:09Z",
-              "ageDays": 210,
+              "ageDays": 211,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -3463,7 +3388,7 @@
               "url": "https://github.com/mage-os/github-actions/issues/338",
               "createdAt": "2026-05-02T16:48:25Z",
               "updatedAt": "2026-05-06T14:26:53Z",
-              "ageDays": 217,
+              "ageDays": 218,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -3479,7 +3404,7 @@
               "url": "https://github.com/mage-os/github-actions/issues/344",
               "createdAt": "2026-05-04T13:24:58Z",
               "updatedAt": "2026-05-06T14:25:13Z",
-              "ageDays": 217,
+              "ageDays": 218,
               "staleLevel": "critical",
               "labels": [
                 {
@@ -3504,7 +3429,7 @@
               "url": "https://github.com/mage-os/github-actions/issues/329",
               "createdAt": "2026-05-02T16:37:34Z",
               "updatedAt": "2026-05-04T19:55:27Z",
-              "ageDays": 219,
+              "ageDays": 220,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -3520,7 +3445,7 @@
               "url": "https://github.com/mage-os/github-actions/issues/341",
               "createdAt": "2026-05-02T17:01:48Z",
               "updatedAt": "2026-05-02T17:02:33Z",
-              "ageDays": 221,
+              "ageDays": 222,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -3536,7 +3461,7 @@
               "url": "https://github.com/mage-os/github-actions/issues/340",
               "createdAt": "2026-05-02T16:58:59Z",
               "updatedAt": "2026-05-02T16:58:59Z",
-              "ageDays": 221,
+              "ageDays": 222,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -3552,7 +3477,7 @@
               "url": "https://github.com/mage-os/github-actions/issues/339",
               "createdAt": "2026-05-02T16:50:46Z",
               "updatedAt": "2026-05-02T16:55:11Z",
-              "ageDays": 221,
+              "ageDays": 222,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -3568,7 +3493,7 @@
               "url": "https://github.com/mage-os/github-actions/issues/337",
               "createdAt": "2026-05-02T16:48:00Z",
               "updatedAt": "2026-05-02T16:48:00Z",
-              "ageDays": 221,
+              "ageDays": 222,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -3584,7 +3509,7 @@
               "url": "https://github.com/mage-os/github-actions/issues/314",
               "createdAt": "2026-03-02T04:07:26Z",
               "updatedAt": "2026-03-02T04:07:26Z",
-              "ageDays": 283,
+              "ageDays": 284,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -3616,7 +3541,7 @@
               "url": "https://github.com/mage-os/github-actions/issues/123",
               "createdAt": "2023-09-12T18:49:30Z",
               "updatedAt": "2025-12-15T17:05:00Z",
-              "ageDays": 359,
+              "ageDays": 360,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -3632,7 +3557,7 @@
               "url": "https://github.com/mage-os/github-actions/issues/144",
               "createdAt": "2023-09-19T15:41:08Z",
               "updatedAt": "2025-12-15T16:48:11Z",
-              "ageDays": 359,
+              "ageDays": 360,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -3648,7 +3573,7 @@
               "url": "https://github.com/mage-os/github-actions/issues/124",
               "createdAt": "2023-09-14T13:13:42Z",
               "updatedAt": "2025-12-15T16:46:51Z",
-              "ageDays": 359,
+              "ageDays": 360,
               "staleLevel": "critical",
               "labels": [
                 {
@@ -3669,7 +3594,7 @@
               "url": "https://github.com/mage-os/github-actions/issues/20",
               "createdAt": "2023-04-25T14:21:25Z",
               "updatedAt": "2025-12-15T16:38:31Z",
-              "ageDays": 359,
+              "ageDays": 360,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -3685,7 +3610,7 @@
               "url": "https://github.com/mage-os/github-actions/issues/17",
               "createdAt": "2023-04-25T14:17:23Z",
               "updatedAt": "2025-12-15T16:35:55Z",
-              "ageDays": 359,
+              "ageDays": 360,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -3701,7 +3626,7 @@
               "url": "https://github.com/mage-os/github-actions/issues/153",
               "createdAt": "2023-09-24T20:05:56Z",
               "updatedAt": "2025-05-20T01:45:15Z",
-              "ageDays": 569,
+              "ageDays": 570,
               "staleLevel": "critical",
               "labels": [
                 {
@@ -3848,7 +3773,7 @@
               "url": "https://github.com/mage-os/github-actions/issues/22",
               "createdAt": "2023-04-25T14:26:46Z",
               "updatedAt": "2023-09-15T15:36:23Z",
-              "ageDays": 1181,
+              "ageDays": 1182,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -3864,7 +3789,7 @@
               "url": "https://github.com/mage-os/github-actions/issues/15",
               "createdAt": "2023-04-25T14:14:48Z",
               "updatedAt": "2023-09-15T15:36:21Z",
-              "ageDays": 1181,
+              "ageDays": 1182,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -3880,7 +3805,7 @@
               "url": "https://github.com/mage-os/github-actions/issues/97",
               "createdAt": "2023-08-14T06:24:57Z",
               "updatedAt": "2023-09-15T15:36:04Z",
-              "ageDays": 1181,
+              "ageDays": 1182,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -3896,7 +3821,7 @@
               "url": "https://github.com/mage-os/github-actions/issues/131",
               "createdAt": "2023-09-14T18:15:49Z",
               "updatedAt": "2023-09-14T18:16:25Z",
-              "ageDays": 1182,
+              "ageDays": 1183,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -3909,6 +3834,54 @@
             }
           ],
           "pullRequests": [
+            {
+              "title": "feat(supported-version): add Mage-OS 4.2.0 (Magento 2.4.9)",
+              "url": "https://github.com/mage-os/github-actions/pull/407",
+              "createdAt": "2026-12-11T01:39:39Z",
+              "updatedAt": "2026-12-11T01:41:49Z",
+              "ageDays": 0,
+              "staleLevel": "ok",
+              "author": "marcelmtz",
+              "reviewStatus": "review_requested",
+              "isDraft": false,
+              "approvalStatus": "review_required",
+              "additions": 41,
+              "deletions": 9,
+              "changedFiles": 4,
+              "size": "M",
+              "commentCount": 0,
+              "priorityScore": 13,
+              "priorityFactors": {
+                "age": 0,
+                "reviewStatus": 13,
+                "labels": 0,
+                "repoActivity": 0
+              }
+            },
+            {
+              "title": "chore: release 2.1.0",
+              "url": "https://github.com/mage-os/github-actions/pull/404",
+              "createdAt": "2026-12-01T18:07:18Z",
+              "updatedAt": "2026-12-11T00:28:15Z",
+              "ageDays": 0,
+              "staleLevel": "ok",
+              "author": "mage-os-ci",
+              "reviewStatus": "none",
+              "isDraft": false,
+              "approvalStatus": "review_required",
+              "additions": 16,
+              "deletions": 4,
+              "changedFiles": 4,
+              "size": "S",
+              "commentCount": 0,
+              "priorityScore": 6,
+              "priorityFactors": {
+                "age": 0,
+                "reviewStatus": 6,
+                "labels": 0,
+                "repoActivity": 0
+              }
+            },
             {
               "title": "test(e2e): run browser-based storefront tests against a Warden environment",
               "url": "https://github.com/mage-os/github-actions/pull/396",
@@ -3934,35 +3907,11 @@
               }
             },
             {
-              "title": "chore: release 2.1.0",
-              "url": "https://github.com/mage-os/github-actions/pull/404",
-              "createdAt": "2026-12-01T18:07:18Z",
-              "updatedAt": "2026-12-01T18:11:20Z",
-              "ageDays": 8,
-              "staleLevel": "ok",
-              "author": "mage-os-ci",
-              "reviewStatus": "approved",
-              "isDraft": false,
-              "approvalStatus": "approved",
-              "additions": 11,
-              "deletions": 4,
-              "changedFiles": 4,
-              "size": "S",
-              "commentCount": 0,
-              "priorityScore": 28,
-              "priorityFactors": {
-                "age": 3,
-                "reviewStatus": 25,
-                "labels": 0,
-                "repoActivity": 0
-              }
-            },
-            {
               "title": "Add REST and GraphQL functional test workflows",
               "url": "https://github.com/mage-os/github-actions/pull/138",
               "createdAt": "2023-09-16T04:01:35Z",
               "updatedAt": "2026-12-01T15:27:25Z",
-              "ageDays": 8,
+              "ageDays": 9,
               "staleLevel": "ok",
               "author": "gowrizrh",
               "reviewStatus": "changes_requested",
@@ -4010,7 +3959,7 @@
               "url": "https://github.com/mage-os/github-actions/pull/401",
               "createdAt": "2026-11-28T11:31:46Z",
               "updatedAt": "2026-12-01T08:38:12Z",
-              "ageDays": 9,
+              "ageDays": 10,
               "staleLevel": "ok",
               "author": "DavidLambauer",
               "reviewStatus": "commented",
@@ -4045,8 +3994,8 @@
               "url": "https://github.com/mage-os/mage-os-installer/issues/23",
               "createdAt": "2026-11-02T22:39:43Z",
               "updatedAt": "2026-11-10T15:07:11Z",
-              "ageDays": 29,
-              "staleLevel": "ok",
+              "ageDays": 30,
+              "staleLevel": "warning",
               "labels": [],
               "priorityScore": 10,
               "priorityFactors": {
@@ -4073,7 +4022,7 @@
               "url": "https://github.com/mage-os/module-passkey-auth/issues/26",
               "createdAt": "2026-12-10T02:06:05Z",
               "updatedAt": "2026-12-10T02:06:05Z",
-              "ageDays": 0,
+              "ageDays": 1,
               "staleLevel": "ok",
               "labels": [],
               "priorityScore": 0,
@@ -4089,7 +4038,7 @@
               "url": "https://github.com/mage-os/module-passkey-auth/issues/24",
               "createdAt": "2026-12-01T08:51:30Z",
               "updatedAt": "2026-12-01T08:51:30Z",
-              "ageDays": 9,
+              "ageDays": 10,
               "staleLevel": "ok",
               "labels": [],
               "priorityScore": 3,
@@ -4105,7 +4054,7 @@
               "url": "https://github.com/mage-os/module-passkey-auth/issues/22",
               "createdAt": "2026-10-12T08:32:07Z",
               "updatedAt": "2026-10-12T08:32:07Z",
-              "ageDays": 59,
+              "ageDays": 60,
               "staleLevel": "warning",
               "labels": [],
               "priorityScore": 45,
@@ -4155,7 +4104,7 @@
               "url": "https://github.com/mage-os/module-passkey-auth/pull/25",
               "createdAt": "2026-12-05T19:40:34Z",
               "updatedAt": "2026-12-05T19:45:09Z",
-              "ageDays": 4,
+              "ageDays": 5,
               "staleLevel": "ok",
               "author": "damienwebdev",
               "reviewStatus": "review_requested",
@@ -4166,9 +4115,9 @@
               "changedFiles": 3,
               "size": "M",
               "commentCount": 0,
-              "priorityScore": 14,
+              "priorityScore": 15,
               "priorityFactors": {
-                "age": 1,
+                "age": 2,
                 "reviewStatus": 13,
                 "labels": 0,
                 "repoActivity": 0
@@ -4211,12 +4160,12 @@
               "url": "https://github.com/mage-os/module-seo/issues/65",
               "createdAt": "2026-12-02T17:16:14Z",
               "updatedAt": "2026-12-02T17:16:14Z",
-              "ageDays": 7,
+              "ageDays": 8,
               "staleLevel": "ok",
               "labels": [],
-              "priorityScore": 2,
+              "priorityScore": 3,
               "priorityFactors": {
-                "age": 2,
+                "age": 3,
                 "reviewStatus": 0,
                 "labels": 0,
                 "repoActivity": 0
@@ -4227,12 +4176,12 @@
               "url": "https://github.com/mage-os/module-seo/issues/64",
               "createdAt": "2026-12-02T17:16:13Z",
               "updatedAt": "2026-12-02T17:16:13Z",
-              "ageDays": 7,
+              "ageDays": 8,
               "staleLevel": "ok",
               "labels": [],
-              "priorityScore": 2,
+              "priorityScore": 3,
               "priorityFactors": {
-                "age": 2,
+                "age": 3,
                 "reviewStatus": 0,
                 "labels": 0,
                 "repoActivity": 0
@@ -4259,7 +4208,7 @@
               "url": "https://github.com/mage-os/module-seo/issues/62",
               "createdAt": "2026-11-04T06:35:06Z",
               "updatedAt": "2026-11-04T06:35:06Z",
-              "ageDays": 36,
+              "ageDays": 37,
               "staleLevel": "warning",
               "labels": [],
               "priorityScore": 37,
@@ -4357,7 +4306,7 @@
               "url": "https://github.com/mage-os/module-seo/pull/61",
               "createdAt": "2026-11-03T20:52:58Z",
               "updatedAt": "2026-12-03T08:55:17Z",
-              "ageDays": 7,
+              "ageDays": 8,
               "staleLevel": "ok",
               "author": "vberthet",
               "reviewStatus": "changes_requested",
@@ -4368,9 +4317,9 @@
               "changedFiles": 35,
               "size": "XL",
               "commentCount": 0,
-              "priorityScore": 21,
+              "priorityScore": 22,
               "priorityFactors": {
-                "age": 2,
+                "age": 3,
                 "reviewStatus": 19,
                 "labels": 0,
                 "repoActivity": 0
@@ -4388,11 +4337,27 @@
           },
           "issues": [
             {
+              "title": "CatalogCron never catches the save error (missing `use Exception`), and the cron expression fields aren't validated",
+              "url": "https://github.com/mage-os/module-automatic-translation/issues/84",
+              "createdAt": "2026-12-10T15:55:52Z",
+              "updatedAt": "2026-12-10T15:55:52Z",
+              "ageDays": 0,
+              "staleLevel": "ok",
+              "labels": [],
+              "priorityScore": 0,
+              "priorityFactors": {
+                "age": 0,
+                "reviewStatus": 0,
+                "labels": 0,
+                "repoActivity": 0
+              }
+            },
+            {
               "title": "Improve 'translate' attribute defaults",
               "url": "https://github.com/mage-os/module-automatic-translation/issues/47",
               "createdAt": "2026-03-09T13:41:02Z",
               "updatedAt": "2026-04-15T21:25:53Z",
-              "ageDays": 238,
+              "ageDays": 239,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -4488,7 +4453,7 @@
               "url": "https://github.com/mage-os/module-automatic-translation/issues/11",
               "createdAt": "2025-02-17T12:25:46Z",
               "updatedAt": "2025-05-20T14:24:56Z",
-              "ageDays": 568,
+              "ageDays": 569,
               "staleLevel": "critical",
               "labels": [
                 {
@@ -4511,7 +4476,7 @@
               "url": "https://github.com/mage-os/module-automatic-translation/pull/83",
               "createdAt": "2026-12-05T19:39:49Z",
               "updatedAt": "2026-12-05T19:44:59Z",
-              "ageDays": 4,
+              "ageDays": 5,
               "staleLevel": "ok",
               "author": "damienwebdev",
               "reviewStatus": "review_requested",
@@ -4522,9 +4487,9 @@
               "changedFiles": 4,
               "size": "M",
               "commentCount": 0,
-              "priorityScore": 14,
+              "priorityScore": 15,
               "priorityFactors": {
-                "age": 1,
+                "age": 2,
                 "reviewStatus": 13,
                 "labels": 0,
                 "repoActivity": 0
@@ -4537,21 +4502,37 @@
           "url": "https://github.com/mage-os/mageos-inventory",
           "lastCommitDate": "2026-12-01T14:00:53Z",
           "lastWorkflowRun": {
-            "date": "2026-12-10T00:50:27.000Z",
+            "date": "2026-12-11T03:20:22.000Z",
             "conclusion": "success"
           },
           "issues": [
+            {
+              "title": "Source reservation sweep schedules accept any text, and a typo stops the default cron group",
+              "url": "https://github.com/mage-os/mageos-inventory/issues/27",
+              "createdAt": "2026-12-10T15:55:37Z",
+              "updatedAt": "2026-12-10T15:55:37Z",
+              "ageDays": 0,
+              "staleLevel": "ok",
+              "labels": [],
+              "priorityScore": 0,
+              "priorityFactors": {
+                "age": 0,
+                "reviewStatus": 0,
+                "labels": 0,
+                "repoActivity": 0
+              }
+            },
             {
               "title": "Stocks sharing a source keep a stale is_salable at low stock (source-level reservations on)",
               "url": "https://github.com/mage-os/mageos-inventory/issues/17",
               "createdAt": "2026-10-30T23:28:27Z",
               "updatedAt": "2026-10-30T23:28:27Z",
-              "ageDays": 40,
+              "ageDays": 41,
               "staleLevel": "warning",
               "labels": [],
-              "priorityScore": 38,
+              "priorityScore": 39,
               "priorityFactors": {
-                "age": 13,
+                "age": 14,
                 "reviewStatus": 0,
                 "labels": 0,
                 "repoActivity": 25
@@ -4564,7 +4545,7 @@
               "url": "https://github.com/mage-os/mageos-inventory/pull/26",
               "createdAt": "2026-12-09T16:44:22Z",
               "updatedAt": "2026-12-09T16:44:23Z",
-              "ageDays": 0,
+              "ageDays": 1,
               "staleLevel": "ok",
               "author": "henkvalk",
               "reviewStatus": "review_requested",
@@ -4636,7 +4617,7 @@
               "url": "https://github.com/mage-os/mageos-inventory/pull/25",
               "createdAt": "2026-12-02T16:48:33Z",
               "updatedAt": "2026-12-02T19:15:24Z",
-              "ageDays": 7,
+              "ageDays": 8,
               "staleLevel": "ok",
               "author": "lbajsarowicz",
               "reviewStatus": "review_requested",
@@ -4647,9 +4628,9 @@
               "changedFiles": 10,
               "size": "XL",
               "commentCount": 0,
-              "priorityScore": 15,
+              "priorityScore": 16,
               "priorityFactors": {
-                "age": 2,
+                "age": 3,
                 "reviewStatus": 13,
                 "labels": 0,
                 "repoActivity": 0
@@ -4660,7 +4641,7 @@
               "url": "https://github.com/mage-os/mageos-inventory/pull/24",
               "createdAt": "2026-12-02T16:48:27Z",
               "updatedAt": "2026-12-02T18:59:01Z",
-              "ageDays": 7,
+              "ageDays": 8,
               "staleLevel": "ok",
               "author": "lbajsarowicz",
               "reviewStatus": "review_requested",
@@ -4671,9 +4652,9 @@
               "changedFiles": 11,
               "size": "L",
               "commentCount": 0,
-              "priorityScore": 15,
+              "priorityScore": 16,
               "priorityFactors": {
-                "age": 2,
+                "age": 3,
                 "reviewStatus": 13,
                 "labels": 0,
                 "repoActivity": 0
@@ -4684,7 +4665,7 @@
               "url": "https://github.com/mage-os/mageos-inventory/pull/22",
               "createdAt": "2026-12-02T16:48:13Z",
               "updatedAt": "2026-12-02T18:58:57Z",
-              "ageDays": 7,
+              "ageDays": 8,
               "staleLevel": "ok",
               "author": "lbajsarowicz",
               "reviewStatus": "review_requested",
@@ -4695,9 +4676,9 @@
               "changedFiles": 5,
               "size": "L",
               "commentCount": 0,
-              "priorityScore": 15,
+              "priorityScore": 16,
               "priorityFactors": {
-                "age": 2,
+                "age": 3,
                 "reviewStatus": 13,
                 "labels": 0,
                 "repoActivity": 0
@@ -4708,7 +4689,7 @@
               "url": "https://github.com/mage-os/mageos-inventory/pull/23",
               "createdAt": "2026-12-02T16:48:21Z",
               "updatedAt": "2026-12-02T18:53:06Z",
-              "ageDays": 7,
+              "ageDays": 8,
               "staleLevel": "ok",
               "author": "lbajsarowicz",
               "reviewStatus": "review_requested",
@@ -4719,9 +4700,9 @@
               "changedFiles": 4,
               "size": "L",
               "commentCount": 0,
-              "priorityScore": 15,
+              "priorityScore": 16,
               "priorityFactors": {
-                "age": 2,
+                "age": 3,
                 "reviewStatus": 13,
                 "labels": 0,
                 "repoActivity": 0
@@ -4743,7 +4724,7 @@
               "url": "https://github.com/mage-os/module-ai-base/issues/84",
               "createdAt": "2026-11-28T15:51:10Z",
               "updatedAt": "2026-11-28T15:51:10Z",
-              "ageDays": 11,
+              "ageDays": 12,
               "staleLevel": "ok",
               "labels": [
                 {
@@ -4785,7 +4766,7 @@
               "url": "https://github.com/mage-os/module-ai-base/issues/72",
               "createdAt": "2026-10-26T21:35:13Z",
               "updatedAt": "2026-10-26T21:35:13Z",
-              "ageDays": 44,
+              "ageDays": 45,
               "staleLevel": "warning",
               "labels": [
                 {
@@ -4812,7 +4793,7 @@
               "url": "https://github.com/mage-os/module-ai-base/pull/80",
               "createdAt": "2026-11-04T12:21:44Z",
               "updatedAt": "2026-12-06T21:15:41Z",
-              "ageDays": 3,
+              "ageDays": 4,
               "staleLevel": "ok",
               "author": "michielgerritsen",
               "reviewStatus": "review_requested",
@@ -4836,7 +4817,7 @@
               "url": "https://github.com/mage-os/module-ai-base/pull/76",
               "createdAt": "2026-11-04T07:58:15Z",
               "updatedAt": "2026-12-06T21:14:38Z",
-              "ageDays": 3,
+              "ageDays": 4,
               "staleLevel": "ok",
               "author": "michielgerritsen",
               "reviewStatus": "review_requested",
@@ -4860,7 +4841,7 @@
               "url": "https://github.com/mage-os/module-ai-base/pull/78",
               "createdAt": "2026-11-04T10:27:36Z",
               "updatedAt": "2026-12-06T19:04:35Z",
-              "ageDays": 3,
+              "ageDays": 4,
               "staleLevel": "ok",
               "author": "michielgerritsen",
               "reviewStatus": "approved",
@@ -4921,21 +4902,21 @@
           "url": "https://github.com/mage-os/module-aeo",
           "lastCommitDate": "2026-12-08T14:21:23Z",
           "lastWorkflowRun": {
-            "date": "2026-12-08T15:30:51.000Z",
-            "conclusion": "success"
+            "date": "2026-12-11T08:59:16.000Z",
+            "conclusion": "action_required"
           },
           "issues": [
             {
-              "title": "Is you site agent ready?",
-              "url": "https://github.com/mage-os/module-aeo/issues/13",
-              "createdAt": "2026-11-06T11:54:59Z",
-              "updatedAt": "2026-12-07T14:38:51Z",
-              "ageDays": 2,
+              "title": "Publish an ARD capability manifest (/.well-known/ai-catalog.json)",
+              "url": "https://github.com/mage-os/module-aeo/issues/18",
+              "createdAt": "2026-12-10T14:25:16Z",
+              "updatedAt": "2026-12-11T08:17:43Z",
+              "ageDays": 0,
               "staleLevel": "ok",
               "labels": [],
-              "priorityScore": 1,
+              "priorityScore": 0,
               "priorityFactors": {
-                "age": 1,
+                "age": 0,
                 "reviewStatus": 0,
                 "labels": 0,
                 "repoActivity": 0
@@ -4945,45 +4926,117 @@
               "title": "WebMCP support",
               "url": "https://github.com/mage-os/module-aeo/issues/11",
               "createdAt": "2026-10-13T09:23:35Z",
-              "updatedAt": "2026-10-13T12:20:21Z",
-              "ageDays": 58,
-              "staleLevel": "warning",
+              "updatedAt": "2026-12-10T16:44:26Z",
+              "ageDays": 0,
+              "staleLevel": "ok",
               "labels": [
                 {
                   "name": "enhancement",
                   "color": "a2eeef"
                 }
               ],
-              "priorityScore": 57,
+              "priorityScore": 13,
               "priorityFactors": {
-                "age": 19,
+                "age": 0,
                 "reviewStatus": 0,
                 "labels": 13,
-                "repoActivity": 25
+                "repoActivity": 0
+              }
+            },
+            {
+              "title": "Publish an Agent Skills discovery index (/.well-known/agent-skills/index.json)",
+              "url": "https://github.com/mage-os/module-aeo/issues/16",
+              "createdAt": "2026-12-10T14:25:08Z",
+              "updatedAt": "2026-12-10T16:06:40Z",
+              "ageDays": 0,
+              "staleLevel": "ok",
+              "labels": [],
+              "priorityScore": 0,
+              "priorityFactors": {
+                "age": 0,
+                "reviewStatus": 0,
+                "labels": 0,
+                "repoActivity": 0
+              }
+            },
+            {
+              "title": "Is you site agent ready?",
+              "url": "https://github.com/mage-os/module-aeo/issues/13",
+              "createdAt": "2026-11-06T11:54:59Z",
+              "updatedAt": "2026-12-10T14:25:45Z",
+              "ageDays": 0,
+              "staleLevel": "ok",
+              "labels": [],
+              "priorityScore": 0,
+              "priorityFactors": {
+                "age": 0,
+                "reviewStatus": 0,
+                "labels": 0,
+                "repoActivity": 0
+              }
+            },
+            {
+              "title": "Storefront MCP server and MCP Server Card (/.well-known/mcp/server-card.json)",
+              "url": "https://github.com/mage-os/module-aeo/issues/17",
+              "createdAt": "2026-12-10T14:25:09Z",
+              "updatedAt": "2026-12-10T14:25:09Z",
+              "ageDays": 0,
+              "staleLevel": "ok",
+              "labels": [],
+              "priorityScore": 0,
+              "priorityFactors": {
+                "age": 0,
+                "reviewStatus": 0,
+                "labels": 0,
+                "repoActivity": 0
               }
             }
           ],
           "pullRequests": [
             {
-              "title": "feat: add Content-Signal line to robots.txt",
-              "url": "https://github.com/mage-os/module-aeo/pull/15",
-              "createdAt": "2026-12-08T15:18:01Z",
-              "updatedAt": "2026-12-08T15:31:51Z",
-              "ageDays": 1,
+              "title": "Add WebMCP tools for browser agents",
+              "url": "https://github.com/mage-os/module-aeo/pull/19",
+              "createdAt": "2026-12-10T17:19:32Z",
+              "updatedAt": "2026-12-10T17:19:33Z",
+              "ageDays": 0,
               "staleLevel": "ok",
-              "author": "mlparthtrivedi",
+              "author": "DavidLambauer",
               "reviewStatus": "review_requested",
               "isDraft": false,
               "approvalStatus": "review_required",
-              "additions": 359,
-              "deletions": 7,
-              "changedFiles": 14,
-              "size": "L",
+              "additions": 1005,
+              "deletions": 3,
+              "changedFiles": 23,
+              "size": "XL",
               "commentCount": 0,
               "priorityScore": 13,
               "priorityFactors": {
                 "age": 0,
                 "reviewStatus": 13,
+                "labels": 0,
+                "repoActivity": 0
+              }
+            },
+            {
+              "title": "feat: add Content-Signal line to robots.txt",
+              "url": "https://github.com/mage-os/module-aeo/pull/15",
+              "createdAt": "2026-12-08T15:18:01Z",
+              "updatedAt": "2026-12-10T16:41:15Z",
+              "ageDays": 0,
+              "staleLevel": "ok",
+              "author": "mlparthtrivedi",
+              "reviewStatus": "approved",
+              "isDraft": false,
+              "approvalStatus": "review_required",
+              "additions": 360,
+              "deletions": 7,
+              "changedFiles": 14,
+              "size": "L",
+              "commentCount": 1,
+              "priorityScore": 25,
+              "priorityFactors": {
+                "age": 0,
+                "reviewStatus": 25,
                 "labels": 0,
                 "repoActivity": 0
               }
@@ -5004,7 +5057,7 @@
               "url": "https://github.com/mage-os/terraform/issues/166",
               "createdAt": "2026-12-09T14:50:58Z",
               "updatedAt": "2026-12-09T14:53:41Z",
-              "ageDays": 0,
+              "ageDays": 1,
               "staleLevel": "ok",
               "labels": [],
               "priorityScore": 0,
@@ -5020,7 +5073,7 @@
               "url": "https://github.com/mage-os/terraform/issues/142",
               "createdAt": "2026-07-29T02:52:13Z",
               "updatedAt": "2026-07-29T02:52:13Z",
-              "ageDays": 134,
+              "ageDays": 135,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -5068,7 +5121,7 @@
               "url": "https://github.com/mage-os/terraform/issues/27",
               "createdAt": "2022-11-08T19:34:21Z",
               "updatedAt": "2024-12-29T19:41:34Z",
-              "ageDays": 710,
+              "ageDays": 711,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -5084,7 +5137,7 @@
               "url": "https://github.com/mage-os/terraform/issues/73",
               "createdAt": "2023-09-11T19:56:27Z",
               "updatedAt": "2023-09-11T19:56:27Z",
-              "ageDays": 1185,
+              "ageDays": 1186,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -5102,7 +5155,7 @@
               "url": "https://github.com/mage-os/terraform/pull/165",
               "createdAt": "2026-12-09T00:25:29Z",
               "updatedAt": "2026-12-09T01:17:05Z",
-              "ageDays": 1,
+              "ageDays": 2,
               "staleLevel": "ok",
               "author": "rhoerr",
               "reviewStatus": "none",
@@ -5113,9 +5166,9 @@
               "changedFiles": 1,
               "size": "S",
               "commentCount": 3,
-              "priorityScore": 6,
+              "priorityScore": 7,
               "priorityFactors": {
-                "age": 0,
+                "age": 1,
                 "reviewStatus": 6,
                 "labels": 0,
                 "repoActivity": 0
@@ -5126,7 +5179,7 @@
               "url": "https://github.com/mage-os/terraform/pull/160",
               "createdAt": "2026-12-08T05:18:31Z",
               "updatedAt": "2026-12-09T01:05:26Z",
-              "ageDays": 1,
+              "ageDays": 2,
               "staleLevel": "ok",
               "author": "rhoerr",
               "reviewStatus": "commented",
@@ -5137,9 +5190,9 @@
               "changedFiles": 4,
               "size": "M",
               "commentCount": 5,
-              "priorityScore": 10,
+              "priorityScore": 11,
               "priorityFactors": {
-                "age": 0,
+                "age": 1,
                 "reviewStatus": 10,
                 "labels": 0,
                 "repoActivity": 0
@@ -5174,7 +5227,7 @@
               "url": "https://github.com/mage-os/terraform/pull/155",
               "createdAt": "2026-12-01T14:27:47Z",
               "updatedAt": "2026-12-01T14:27:47Z",
-              "ageDays": 8,
+              "ageDays": 9,
               "staleLevel": "ok",
               "author": "pingiun",
               "reviewStatus": "none",
@@ -5224,7 +5277,7 @@
           "url": "https://github.com/mage-os/directory",
           "lastCommitDate": "2026-12-08T14:21:44Z",
           "lastWorkflowRun": {
-            "date": "2026-12-09T19:05:20.000Z",
+            "date": "2026-12-11T07:13:50.000Z",
             "conclusion": "success"
           },
           "issues": [
@@ -5251,7 +5304,7 @@
               "url": "https://github.com/mage-os/directory/pull/35",
               "createdAt": "2026-12-03T08:03:45Z",
               "updatedAt": "2026-12-03T08:03:45Z",
-              "ageDays": 7,
+              "ageDays": 8,
               "staleLevel": "ok",
               "author": "DavidLambauer",
               "reviewStatus": "none",
@@ -5262,9 +5315,9 @@
               "changedFiles": 1,
               "size": "XS",
               "commentCount": 0,
-              "priorityScore": 8,
+              "priorityScore": 9,
               "priorityFactors": {
-                "age": 2,
+                "age": 3,
                 "reviewStatus": 6,
                 "labels": 0,
                 "repoActivity": 0
@@ -5310,12 +5363,12 @@
               "url": "https://github.com/mage-os/module-rma/issues/70",
               "createdAt": "2026-12-02T17:15:55Z",
               "updatedAt": "2026-12-02T17:30:41Z",
-              "ageDays": 7,
+              "ageDays": 8,
               "staleLevel": "ok",
               "labels": [],
-              "priorityScore": 2,
+              "priorityScore": 3,
               "priorityFactors": {
-                "age": 2,
+                "age": 3,
                 "reviewStatus": 0,
                 "labels": 0,
                 "repoActivity": 0
@@ -5326,12 +5379,12 @@
               "url": "https://github.com/mage-os/module-rma/issues/69",
               "createdAt": "2026-12-02T17:15:53Z",
               "updatedAt": "2026-12-02T17:30:40Z",
-              "ageDays": 7,
+              "ageDays": 8,
               "staleLevel": "ok",
               "labels": [],
-              "priorityScore": 2,
+              "priorityScore": 3,
               "priorityFactors": {
-                "age": 2,
+                "age": 3,
                 "reviewStatus": 0,
                 "labels": 0,
                 "repoActivity": 0
@@ -5342,12 +5395,12 @@
               "url": "https://github.com/mage-os/module-rma/issues/72",
               "createdAt": "2026-12-02T17:15:58Z",
               "updatedAt": "2026-12-02T17:15:58Z",
-              "ageDays": 7,
+              "ageDays": 8,
               "staleLevel": "ok",
               "labels": [],
-              "priorityScore": 2,
+              "priorityScore": 3,
               "priorityFactors": {
-                "age": 2,
+                "age": 3,
                 "reviewStatus": 0,
                 "labels": 0,
                 "repoActivity": 0
@@ -5358,12 +5411,12 @@
               "url": "https://github.com/mage-os/module-rma/issues/71",
               "createdAt": "2026-12-02T17:15:57Z",
               "updatedAt": "2026-12-02T17:15:57Z",
-              "ageDays": 7,
+              "ageDays": 8,
               "staleLevel": "ok",
               "labels": [],
-              "priorityScore": 2,
+              "priorityScore": 3,
               "priorityFactors": {
-                "age": 2,
+                "age": 3,
                 "reviewStatus": 0,
                 "labels": 0,
                 "repoActivity": 0
@@ -5374,8 +5427,8 @@
               "url": "https://github.com/mage-os/module-rma/issues/63",
               "createdAt": "2026-11-11T07:56:20Z",
               "updatedAt": "2026-11-11T07:56:20Z",
-              "ageDays": 29,
-              "staleLevel": "ok",
+              "ageDays": 30,
+              "staleLevel": "warning",
               "labels": [],
               "priorityScore": 10,
               "priorityFactors": {
@@ -5390,8 +5443,8 @@
               "url": "https://github.com/mage-os/module-rma/issues/61",
               "createdAt": "2026-11-11T07:56:14Z",
               "updatedAt": "2026-11-11T07:56:14Z",
-              "ageDays": 29,
-              "staleLevel": "ok",
+              "ageDays": 30,
+              "staleLevel": "warning",
               "labels": [],
               "priorityScore": 10,
               "priorityFactors": {
@@ -5406,7 +5459,7 @@
               "url": "https://github.com/mage-os/module-rma/issues/56",
               "createdAt": "2026-10-11T08:29:32Z",
               "updatedAt": "2026-11-09T14:48:55Z",
-              "ageDays": 30,
+              "ageDays": 31,
               "staleLevel": "warning",
               "labels": [
                 {
@@ -5414,12 +5467,12 @@
                   "color": "d876e3"
                 }
               ],
-              "priorityScore": 10,
+              "priorityScore": 35,
               "priorityFactors": {
                 "age": 10,
                 "reviewStatus": 0,
                 "labels": 0,
-                "repoActivity": 0
+                "repoActivity": 25
               }
             },
             {
@@ -5427,7 +5480,7 @@
               "url": "https://github.com/mage-os/module-rma/issues/52",
               "createdAt": "2026-09-24T11:58:40Z",
               "updatedAt": "2026-11-08T23:40:59Z",
-              "ageDays": 31,
+              "ageDays": 32,
               "staleLevel": "warning",
               "labels": [
                 {
@@ -5435,9 +5488,9 @@
                   "color": "d73a4a"
                 }
               ],
-              "priorityScore": 55,
+              "priorityScore": 56,
               "priorityFactors": {
-                "age": 10,
+                "age": 11,
                 "reviewStatus": 0,
                 "labels": 20,
                 "repoActivity": 25
@@ -5448,7 +5501,7 @@
               "url": "https://github.com/mage-os/module-rma/issues/41",
               "createdAt": "2026-06-17T14:30:37Z",
               "updatedAt": "2026-06-19T04:46:08Z",
-              "ageDays": 174,
+              "ageDays": 175,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -5464,7 +5517,7 @@
               "url": "https://github.com/mage-os/module-rma/issues/40",
               "createdAt": "2026-06-17T14:27:57Z",
               "updatedAt": "2026-06-18T20:26:43Z",
-              "ageDays": 174,
+              "ageDays": 175,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -5480,7 +5533,7 @@
               "url": "https://github.com/mage-os/module-rma/issues/38",
               "createdAt": "2026-06-15T09:54:30Z",
               "updatedAt": "2026-06-18T20:23:39Z",
-              "ageDays": 174,
+              "ageDays": 175,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -5496,7 +5549,7 @@
               "url": "https://github.com/mage-os/module-rma/issues/20",
               "createdAt": "2026-04-06T02:34:39Z",
               "updatedAt": "2026-05-11T02:24:23Z",
-              "ageDays": 213,
+              "ageDays": 214,
               "staleLevel": "critical",
               "labels": [
                 {
@@ -5521,7 +5574,7 @@
               "url": "https://github.com/mage-os/module-rma/issues/17",
               "createdAt": "2026-04-06T02:34:30Z",
               "updatedAt": "2026-05-11T02:24:23Z",
-              "ageDays": 213,
+              "ageDays": 214,
               "staleLevel": "critical",
               "labels": [
                 {
@@ -5548,7 +5601,7 @@
               "url": "https://github.com/mage-os/module-rma/pull/45",
               "createdAt": "2026-07-08T18:44:28Z",
               "updatedAt": "2026-12-05T19:48:25Z",
-              "ageDays": 4,
+              "ageDays": 5,
               "staleLevel": "ok",
               "author": "damienwebdev",
               "reviewStatus": "review_requested",
@@ -5559,9 +5612,9 @@
               "changedFiles": 4,
               "size": "M",
               "commentCount": 7,
-              "priorityScore": 14,
+              "priorityScore": 15,
               "priorityFactors": {
-                "age": 1,
+                "age": 2,
                 "reviewStatus": 13,
                 "labels": 0,
                 "repoActivity": 0
@@ -5574,7 +5627,7 @@
           "url": "https://github.com/mage-os/theme-adminhtml-m137",
           "lastCommitDate": "2026-12-08T14:21:31Z",
           "lastWorkflowRun": {
-            "date": "2026-12-08T14:21:34.000Z",
+            "date": "2026-12-11T05:44:41.000Z",
             "conclusion": "success"
           },
           "issues": [
@@ -5583,7 +5636,7 @@
               "url": "https://github.com/mage-os/theme-adminhtml-m137/issues/52",
               "createdAt": "2026-03-16T01:45:02Z",
               "updatedAt": "2026-03-16T01:45:02Z",
-              "ageDays": 269,
+              "ageDays": 270,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -5599,7 +5652,7 @@
               "url": "https://github.com/mage-os/theme-adminhtml-m137/issues/42",
               "createdAt": "2025-10-13T12:52:40Z",
               "updatedAt": "2026-03-15T03:48:48Z",
-              "ageDays": 270,
+              "ageDays": 271,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -5631,7 +5684,7 @@
               "url": "https://github.com/mage-os/theme-adminhtml-m137/issues/46",
               "createdAt": "2026-01-31T18:12:23Z",
               "updatedAt": "2026-01-31T18:12:23Z",
-              "ageDays": 312,
+              "ageDays": 313,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -5647,7 +5700,7 @@
               "url": "https://github.com/mage-os/theme-adminhtml-m137/issues/41",
               "createdAt": "2025-09-17T07:13:24Z",
               "updatedAt": "2025-11-05T17:44:21Z",
-              "ageDays": 399,
+              "ageDays": 400,
               "staleLevel": "critical",
               "labels": [
                 {
@@ -5689,7 +5742,7 @@
               "url": "https://github.com/mage-os/theme-adminhtml-m137/issues/25",
               "createdAt": "2025-09-12T15:04:52Z",
               "updatedAt": "2025-09-12T15:04:52Z",
-              "ageDays": 453,
+              "ageDays": 454,
               "staleLevel": "critical",
               "labels": [
                 {
@@ -5710,7 +5763,7 @@
               "url": "https://github.com/mage-os/theme-adminhtml-m137/issues/12",
               "createdAt": "2025-05-15T15:26:16Z",
               "updatedAt": "2025-05-23T13:49:54Z",
-              "ageDays": 565,
+              "ageDays": 566,
               "staleLevel": "critical",
               "labels": [
                 {
@@ -5731,7 +5784,7 @@
               "url": "https://github.com/mage-os/theme-adminhtml-m137/issues/9",
               "createdAt": "2025-04-17T16:43:13Z",
               "updatedAt": "2025-04-17T17:25:35Z",
-              "ageDays": 601,
+              "ageDays": 602,
               "staleLevel": "critical",
               "labels": [
                 {
@@ -5754,7 +5807,7 @@
               "url": "https://github.com/mage-os/theme-adminhtml-m137/pull/57",
               "createdAt": "2026-12-05T19:40:06Z",
               "updatedAt": "2026-12-05T19:45:18Z",
-              "ageDays": 4,
+              "ageDays": 5,
               "staleLevel": "ok",
               "author": "damienwebdev",
               "reviewStatus": "review_requested",
@@ -5765,9 +5818,9 @@
               "changedFiles": 4,
               "size": "M",
               "commentCount": 0,
-              "priorityScore": 14,
+              "priorityScore": 15,
               "priorityFactors": {
-                "age": 1,
+                "age": 2,
                 "reviewStatus": 13,
                 "labels": 0,
                 "repoActivity": 0
@@ -5778,7 +5831,7 @@
               "url": "https://github.com/mage-os/theme-adminhtml-m137/pull/38",
               "createdAt": "2025-09-15T19:38:33Z",
               "updatedAt": "2026-12-01T18:14:19Z",
-              "ageDays": 8,
+              "ageDays": 9,
               "staleLevel": "ok",
               "author": "GrimLink",
               "reviewStatus": "none",
@@ -5804,7 +5857,7 @@
           "url": "https://github.com/mage-os/module-pagebuilder-template-import-export",
           "lastCommitDate": "2026-12-08T14:21:11Z",
           "lastWorkflowRun": {
-            "date": "2026-12-08T14:21:14.000Z",
+            "date": "2026-12-10T20:52:29.000Z",
             "conclusion": "success"
           },
           "issues": [
@@ -5813,12 +5866,12 @@
               "url": "https://github.com/mage-os/module-pagebuilder-template-import-export/issues/29",
               "createdAt": "2026-12-02T17:16:07Z",
               "updatedAt": "2026-12-02T17:16:07Z",
-              "ageDays": 7,
+              "ageDays": 8,
               "staleLevel": "ok",
               "labels": [],
-              "priorityScore": 2,
+              "priorityScore": 3,
               "priorityFactors": {
-                "age": 2,
+                "age": 3,
                 "reviewStatus": 0,
                 "labels": 0,
                 "repoActivity": 0
@@ -5829,12 +5882,12 @@
               "url": "https://github.com/mage-os/module-pagebuilder-template-import-export/issues/28",
               "createdAt": "2026-12-02T17:16:06Z",
               "updatedAt": "2026-12-02T17:16:06Z",
-              "ageDays": 7,
+              "ageDays": 8,
               "staleLevel": "ok",
               "labels": [],
-              "priorityScore": 2,
+              "priorityScore": 3,
               "priorityFactors": {
-                "age": 2,
+                "age": 3,
                 "reviewStatus": 0,
                 "labels": 0,
                 "repoActivity": 0
@@ -5845,12 +5898,12 @@
               "url": "https://github.com/mage-os/module-pagebuilder-template-import-export/issues/27",
               "createdAt": "2026-12-02T17:16:05Z",
               "updatedAt": "2026-12-02T17:16:05Z",
-              "ageDays": 7,
+              "ageDays": 8,
               "staleLevel": "ok",
               "labels": [],
-              "priorityScore": 2,
+              "priorityScore": 3,
               "priorityFactors": {
-                "age": 2,
+                "age": 3,
                 "reviewStatus": 0,
                 "labels": 0,
                 "repoActivity": 0
@@ -5861,12 +5914,12 @@
               "url": "https://github.com/mage-os/module-pagebuilder-template-import-export/issues/26",
               "createdAt": "2026-12-02T17:16:03Z",
               "updatedAt": "2026-12-02T17:16:03Z",
-              "ageDays": 7,
+              "ageDays": 8,
               "staleLevel": "ok",
               "labels": [],
-              "priorityScore": 2,
+              "priorityScore": 3,
               "priorityFactors": {
-                "age": 2,
+                "age": 3,
                 "reviewStatus": 0,
                 "labels": 0,
                 "repoActivity": 0
@@ -5877,7 +5930,7 @@
               "url": "https://github.com/mage-os/module-pagebuilder-template-import-export/issues/8",
               "createdAt": "2025-09-26T02:58:25Z",
               "updatedAt": "2026-01-20T15:08:26Z",
-              "ageDays": 323,
+              "ageDays": 324,
               "staleLevel": "critical",
               "labels": [
                 {
@@ -5898,7 +5951,7 @@
               "url": "https://github.com/mage-os/module-pagebuilder-template-import-export/issues/10",
               "createdAt": "2025-09-26T03:03:37Z",
               "updatedAt": "2026-01-20T15:08:17Z",
-              "ageDays": 323,
+              "ageDays": 324,
               "staleLevel": "critical",
               "labels": [
                 {
@@ -5919,7 +5972,7 @@
               "url": "https://github.com/mage-os/module-pagebuilder-template-import-export/issues/9",
               "createdAt": "2025-09-26T03:00:07Z",
               "updatedAt": "2025-10-12T19:51:53Z",
-              "ageDays": 423,
+              "ageDays": 424,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -5937,7 +5990,7 @@
               "url": "https://github.com/mage-os/module-pagebuilder-template-import-export/pull/30",
               "createdAt": "2026-12-05T19:39:59Z",
               "updatedAt": "2026-12-05T19:45:07Z",
-              "ageDays": 4,
+              "ageDays": 5,
               "staleLevel": "ok",
               "author": "damienwebdev",
               "reviewStatus": "review_requested",
@@ -5948,9 +6001,9 @@
               "changedFiles": 4,
               "size": "M",
               "commentCount": 0,
-              "priorityScore": 14,
+              "priorityScore": 15,
               "priorityFactors": {
-                "age": 1,
+                "age": 2,
                 "reviewStatus": 13,
                 "labels": 0,
                 "repoActivity": 0
@@ -5961,7 +6014,7 @@
               "url": "https://github.com/mage-os/module-pagebuilder-template-import-export/pull/23",
               "createdAt": "2026-09-16T10:32:05Z",
               "updatedAt": "2026-10-27T02:57:40Z",
-              "ageDays": 44,
+              "ageDays": 45,
               "staleLevel": "warning",
               "author": "dadolun95",
               "reviewStatus": "changes_requested",
@@ -5987,7 +6040,7 @@
           "url": "https://github.com/mage-os/nx-for-php",
           "lastCommitDate": "2026-10-27T03:09:55Z",
           "lastWorkflowRun": {
-            "date": "2026-11-23T01:10:53.000Z",
+            "date": "2026-12-10T19:24:12.000Z",
             "conclusion": "success"
           },
           "issues": [],
@@ -6042,7 +6095,7 @@
           "url": "https://github.com/mage-os/mageos-commerce-data-export",
           "lastCommitDate": "2026-12-10T00:50:02Z",
           "lastWorkflowRun": {
-            "date": "2026-12-10T00:50:06.000Z",
+            "date": "2026-12-11T03:19:35.000Z",
             "conclusion": "success"
           },
           "issues": [],
@@ -6141,21 +6194,53 @@
           "url": "https://github.com/mage-os/infrastructure",
           "lastCommitDate": "2026-11-21T17:20:46Z",
           "lastWorkflowRun": {
-            "date": "2026-12-10T00:34:01.000Z",
+            "date": "2026-12-11T03:00:16.000Z",
             "conclusion": "success"
           },
           "issues": [
+            {
+              "title": "demo.mage-os.org: upgrade to Mage-OS 4.1.0 and reach 100 on isitagentready.com",
+              "url": "https://github.com/mage-os/infrastructure/issues/54",
+              "createdAt": "2026-12-10T14:25:33Z",
+              "updatedAt": "2026-12-10T16:10:13Z",
+              "ageDays": 0,
+              "staleLevel": "ok",
+              "labels": [],
+              "priorityScore": 0,
+              "priorityFactors": {
+                "age": 0,
+                "reviewStatus": 0,
+                "labels": 0,
+                "repoActivity": 0
+              }
+            },
+            {
+              "title": "Cloudflare blocks agents and the agent readiness scanner on demo.mage-os.org",
+              "url": "https://github.com/mage-os/infrastructure/issues/53",
+              "createdAt": "2026-12-10T14:25:06Z",
+              "updatedAt": "2026-12-10T14:25:06Z",
+              "ageDays": 0,
+              "staleLevel": "ok",
+              "labels": [],
+              "priorityScore": 0,
+              "priorityFactors": {
+                "age": 0,
+                "reviewStatus": 0,
+                "labels": 0,
+                "repoActivity": 0
+              }
+            },
             {
               "title": "Make private vulnerability reporting the default for all repos",
               "url": "https://github.com/mage-os/infrastructure/issues/52",
               "createdAt": "2026-11-17T22:02:26Z",
               "updatedAt": "2026-11-17T22:12:55Z",
-              "ageDays": 22,
+              "ageDays": 23,
               "staleLevel": "ok",
               "labels": [],
-              "priorityScore": 7,
+              "priorityScore": 8,
               "priorityFactors": {
-                "age": 7,
+                "age": 8,
                 "reviewStatus": 0,
                 "labels": 0,
                 "repoActivity": 0
@@ -6166,7 +6251,7 @@
               "url": "https://github.com/mage-os/infrastructure/issues/48",
               "createdAt": "2026-07-28T11:10:46Z",
               "updatedAt": "2026-07-29T07:00:41Z",
-              "ageDays": 134,
+              "ageDays": 135,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -6185,7 +6270,7 @@
           "url": "https://github.com/mage-os/mageos-magento2-page-builder",
           "lastCommitDate": "2026-08-10T13:36:21Z",
           "lastWorkflowRun": {
-            "date": "2026-12-10T00:48:10.000Z",
+            "date": "2026-12-11T03:18:25.000Z",
             "conclusion": "success"
           },
           "issues": [],
@@ -6195,7 +6280,7 @@
               "url": "https://github.com/mage-os/mageos-magento2-page-builder/pull/16",
               "createdAt": "2026-12-02T16:48:53Z",
               "updatedAt": "2026-12-02T19:05:51Z",
-              "ageDays": 7,
+              "ageDays": 8,
               "staleLevel": "ok",
               "author": "lbajsarowicz",
               "reviewStatus": "none",
@@ -6206,9 +6291,9 @@
               "changedFiles": 31,
               "size": "XL",
               "commentCount": 0,
-              "priorityScore": 8,
+              "priorityScore": 9,
               "priorityFactors": {
-                "age": 2,
+                "age": 3,
                 "reviewStatus": 6,
                 "labels": 0,
                 "repoActivity": 0
@@ -6219,7 +6304,7 @@
               "url": "https://github.com/mage-os/mageos-magento2-page-builder/pull/19",
               "createdAt": "2026-12-02T16:49:13Z",
               "updatedAt": "2026-12-02T18:53:30Z",
-              "ageDays": 7,
+              "ageDays": 8,
               "staleLevel": "ok",
               "author": "lbajsarowicz",
               "reviewStatus": "none",
@@ -6230,9 +6315,9 @@
               "changedFiles": 5,
               "size": "L",
               "commentCount": 0,
-              "priorityScore": 8,
+              "priorityScore": 9,
               "priorityFactors": {
-                "age": 2,
+                "age": 3,
                 "reviewStatus": 6,
                 "labels": 0,
                 "repoActivity": 0
@@ -6243,7 +6328,7 @@
               "url": "https://github.com/mage-os/mageos-magento2-page-builder/pull/18",
               "createdAt": "2026-12-02T16:49:06Z",
               "updatedAt": "2026-12-02T18:53:25Z",
-              "ageDays": 7,
+              "ageDays": 8,
               "staleLevel": "ok",
               "author": "lbajsarowicz",
               "reviewStatus": "none",
@@ -6254,9 +6339,9 @@
               "changedFiles": 19,
               "size": "XL",
               "commentCount": 0,
-              "priorityScore": 8,
+              "priorityScore": 9,
               "priorityFactors": {
-                "age": 2,
+                "age": 3,
                 "reviewStatus": 6,
                 "labels": 0,
                 "repoActivity": 0
@@ -6267,7 +6352,7 @@
               "url": "https://github.com/mage-os/mageos-magento2-page-builder/pull/17",
               "createdAt": "2026-12-02T16:48:59Z",
               "updatedAt": "2026-12-02T18:53:21Z",
-              "ageDays": 7,
+              "ageDays": 8,
               "staleLevel": "ok",
               "author": "lbajsarowicz",
               "reviewStatus": "none",
@@ -6278,9 +6363,9 @@
               "changedFiles": 1,
               "size": "L",
               "commentCount": 0,
-              "priorityScore": 8,
+              "priorityScore": 9,
               "priorityFactors": {
-                "age": 2,
+                "age": 3,
                 "reviewStatus": 6,
                 "labels": 0,
                 "repoActivity": 0
@@ -6291,7 +6376,7 @@
               "url": "https://github.com/mage-os/mageos-magento2-page-builder/pull/15",
               "createdAt": "2026-12-02T16:48:47Z",
               "updatedAt": "2026-12-02T18:53:16Z",
-              "ageDays": 7,
+              "ageDays": 8,
               "staleLevel": "ok",
               "author": "lbajsarowicz",
               "reviewStatus": "none",
@@ -6302,9 +6387,9 @@
               "changedFiles": 7,
               "size": "M",
               "commentCount": 0,
-              "priorityScore": 8,
+              "priorityScore": 9,
               "priorityFactors": {
-                "age": 2,
+                "age": 3,
                 "reviewStatus": 6,
                 "labels": 0,
                 "repoActivity": 0
@@ -6315,7 +6400,7 @@
               "url": "https://github.com/mage-os/mageos-magento2-page-builder/pull/14",
               "createdAt": "2026-12-02T16:48:40Z",
               "updatedAt": "2026-12-02T18:53:11Z",
-              "ageDays": 7,
+              "ageDays": 8,
               "staleLevel": "ok",
               "author": "lbajsarowicz",
               "reviewStatus": "none",
@@ -6326,9 +6411,9 @@
               "changedFiles": 2,
               "size": "M",
               "commentCount": 0,
-              "priorityScore": 8,
+              "priorityScore": 9,
               "priorityFactors": {
-                "age": 2,
+                "age": 3,
                 "reviewStatus": 6,
                 "labels": 0,
                 "repoActivity": 0
@@ -6341,7 +6426,7 @@
           "url": "https://github.com/mage-os/mageos-magento-composer-installer",
           "lastCommitDate": "2026-08-10T13:36:08Z",
           "lastWorkflowRun": {
-            "date": "2026-12-10T00:50:58.000Z",
+            "date": "2026-12-11T03:20:51.000Z",
             "conclusion": "success"
           },
           "issues": [],
@@ -6352,7 +6437,7 @@
           "url": "https://github.com/mage-os/mageos-magento-zend-db",
           "lastCommitDate": "2026-08-10T13:35:44Z",
           "lastWorkflowRun": {
-            "date": "2026-12-10T00:50:15.000Z",
+            "date": "2026-12-11T03:20:13.000Z",
             "conclusion": "success"
           },
           "issues": [],
@@ -6372,12 +6457,12 @@
               "url": "https://github.com/mage-os/module-meta-robots-tag/issues/8",
               "createdAt": "2026-09-30T14:37:05Z",
               "updatedAt": "2026-09-30T15:33:55Z",
-              "ageDays": 70,
+              "ageDays": 71,
               "staleLevel": "warning",
               "labels": [],
-              "priorityScore": 48,
+              "priorityScore": 49,
               "priorityFactors": {
-                "age": 23,
+                "age": 24,
                 "reviewStatus": 0,
                 "labels": 0,
                 "repoActivity": 25
@@ -6388,7 +6473,7 @@
               "url": "https://github.com/mage-os/module-meta-robots-tag/issues/6",
               "createdAt": "2026-03-09T13:45:37Z",
               "updatedAt": "2026-03-09T13:45:37Z",
-              "ageDays": 275,
+              "ageDays": 276,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -6429,7 +6514,7 @@
           "url": "https://github.com/mage-os/mageos-magento2-sample-data",
           "lastCommitDate": "2026-08-10T13:35:14Z",
           "lastWorkflowRun": {
-            "date": "2026-12-10T00:50:21.000Z",
+            "date": "2026-12-11T03:20:24.000Z",
             "conclusion": "success"
           },
           "issues": [
@@ -6438,7 +6523,7 @@
               "url": "https://github.com/mage-os/mageos-magento2-sample-data/issues/7",
               "createdAt": "2026-12-06T20:18:25Z",
               "updatedAt": "2026-12-06T20:18:25Z",
-              "ageDays": 3,
+              "ageDays": 4,
               "staleLevel": "ok",
               "labels": [],
               "priorityScore": 1,
@@ -6456,7 +6541,7 @@
               "url": "https://github.com/mage-os/mageos-magento2-sample-data/pull/8",
               "createdAt": "2026-12-06T20:45:33Z",
               "updatedAt": "2026-12-06T20:45:34Z",
-              "ageDays": 3,
+              "ageDays": 4,
               "staleLevel": "ok",
               "author": "Top-CMS",
               "reviewStatus": "review_requested",
@@ -6482,7 +6567,7 @@
           "url": "https://github.com/mage-os/mageos-magento-coding-standard",
           "lastCommitDate": "2026-08-10T13:34:18Z",
           "lastWorkflowRun": {
-            "date": "2026-12-10T00:49:23.000Z",
+            "date": "2026-12-11T08:22:15.000Z",
             "conclusion": "success"
           },
           "issues": [],
@@ -6493,7 +6578,7 @@
           "url": "https://github.com/mage-os/mageos-magento-zend-log",
           "lastCommitDate": "2026-08-10T13:35:04Z",
           "lastWorkflowRun": {
-            "date": "2026-12-10T00:47:37.000Z",
+            "date": "2026-12-11T03:18:07.000Z",
             "conclusion": "success"
           },
           "issues": [],
@@ -6513,12 +6598,12 @@
               "url": "https://github.com/mage-os/module-theme-adminhtml-switcher/issues/12",
               "createdAt": "2026-12-02T17:16:09Z",
               "updatedAt": "2026-12-02T17:16:09Z",
-              "ageDays": 7,
+              "ageDays": 8,
               "staleLevel": "ok",
               "labels": [],
-              "priorityScore": 2,
+              "priorityScore": 3,
               "priorityFactors": {
-                "age": 2,
+                "age": 3,
                 "reviewStatus": 0,
                 "labels": 0,
                 "repoActivity": 0
@@ -6531,7 +6616,7 @@
               "url": "https://github.com/mage-os/module-theme-adminhtml-switcher/pull/13",
               "createdAt": "2026-12-05T19:40:03Z",
               "updatedAt": "2026-12-05T19:45:13Z",
-              "ageDays": 4,
+              "ageDays": 5,
               "staleLevel": "ok",
               "author": "damienwebdev",
               "reviewStatus": "review_requested",
@@ -6542,9 +6627,9 @@
               "changedFiles": 4,
               "size": "M",
               "commentCount": 0,
-              "priorityScore": 14,
+              "priorityScore": 15,
               "priorityFactors": {
-                "age": 1,
+                "age": 2,
                 "reviewStatus": 13,
                 "labels": 0,
                 "repoActivity": 0
@@ -6567,7 +6652,7 @@
               "url": "https://github.com/mage-os/mageos-common-async-events/pull/32",
               "createdAt": "2026-12-05T23:35:09Z",
               "updatedAt": "2026-12-07T08:50:20Z",
-              "ageDays": 3,
+              "ageDays": 4,
               "staleLevel": "ok",
               "author": "damienwebdev",
               "reviewStatus": "review_requested",
@@ -6593,7 +6678,7 @@
           "url": "https://github.com/mage-os/mageos-magento-zend-exception",
           "lastCommitDate": "2026-08-10T13:34:49Z",
           "lastWorkflowRun": {
-            "date": "2026-12-10T00:49:29.000Z",
+            "date": "2026-12-11T03:19:20.000Z",
             "conclusion": "success"
           },
           "issues": [],
@@ -6604,7 +6689,7 @@
           "url": "https://github.com/mage-os/mageos-composer-dependency-version-audit-plugin",
           "lastCommitDate": "2026-08-10T13:36:23Z",
           "lastWorkflowRun": {
-            "date": "2026-12-10T00:49:07.000Z",
+            "date": "2026-12-11T03:19:03.000Z",
             "conclusion": "success"
           },
           "issues": [],
@@ -6625,7 +6710,7 @@
               "url": "https://github.com/mage-os/mageos-async-events/pull/52",
               "createdAt": "2026-12-05T23:35:02Z",
               "updatedAt": "2026-12-05T23:35:03Z",
-              "ageDays": 4,
+              "ageDays": 5,
               "staleLevel": "ok",
               "author": "damienwebdev",
               "reviewStatus": "review_requested",
@@ -6636,9 +6721,9 @@
               "changedFiles": 5,
               "size": "M",
               "commentCount": 0,
-              "priorityScore": 14,
+              "priorityScore": 15,
               "priorityFactors": {
-                "age": 1,
+                "age": 2,
                 "reviewStatus": 13,
                 "labels": 0,
                 "repoActivity": 0
@@ -6662,7 +6747,7 @@
           "url": "https://github.com/mage-os/mageos-composer",
           "lastCommitDate": "2026-08-10T13:36:27Z",
           "lastWorkflowRun": {
-            "date": "2026-12-10T00:47:00.000Z",
+            "date": "2026-12-11T03:16:25.000Z",
             "conclusion": "success"
           },
           "issues": [],
@@ -6673,7 +6758,7 @@
           "url": "https://github.com/mage-os/mageos-security-package",
           "lastCommitDate": "2026-08-10T13:36:06Z",
           "lastWorkflowRun": {
-            "date": "2026-12-10T00:46:41.000Z",
+            "date": "2026-12-11T03:15:54.000Z",
             "conclusion": "success"
           },
           "issues": [
@@ -6682,7 +6767,7 @@
               "url": "https://github.com/mage-os/mageos-security-package/issues/15",
               "createdAt": "2026-12-10T02:06:04Z",
               "updatedAt": "2026-12-10T02:06:04Z",
-              "ageDays": 0,
+              "ageDays": 1,
               "staleLevel": "ok",
               "labels": [],
               "priorityScore": 0,
@@ -6700,7 +6785,7 @@
               "url": "https://github.com/mage-os/mageos-security-package/pull/14",
               "createdAt": "2026-12-02T16:29:34Z",
               "updatedAt": "2026-12-02T20:28:07Z",
-              "ageDays": 7,
+              "ageDays": 8,
               "staleLevel": "ok",
               "author": "lbajsarowicz",
               "reviewStatus": "review_requested",
@@ -6711,9 +6796,9 @@
               "changedFiles": 5,
               "size": "S",
               "commentCount": 0,
-              "priorityScore": 15,
+              "priorityScore": 16,
               "priorityFactors": {
-                "age": 2,
+                "age": 3,
                 "reviewStatus": 13,
                 "labels": 0,
                 "repoActivity": 0
@@ -6724,7 +6809,7 @@
               "url": "https://github.com/mage-os/mageos-security-package/pull/13",
               "createdAt": "2026-12-02T16:29:31Z",
               "updatedAt": "2026-12-02T18:52:55Z",
-              "ageDays": 7,
+              "ageDays": 8,
               "staleLevel": "ok",
               "author": "lbajsarowicz",
               "reviewStatus": "review_requested",
@@ -6735,9 +6820,9 @@
               "changedFiles": 13,
               "size": "L",
               "commentCount": 0,
-              "priorityScore": 15,
+              "priorityScore": 16,
               "priorityFactors": {
-                "age": 2,
+                "age": 3,
                 "reviewStatus": 13,
                 "labels": 0,
                 "repoActivity": 0
@@ -6748,7 +6833,7 @@
               "url": "https://github.com/mage-os/mageos-security-package/pull/12",
               "createdAt": "2026-12-02T16:29:28Z",
               "updatedAt": "2026-12-02T18:52:50Z",
-              "ageDays": 7,
+              "ageDays": 8,
               "staleLevel": "ok",
               "author": "lbajsarowicz",
               "reviewStatus": "review_requested",
@@ -6759,9 +6844,9 @@
               "changedFiles": 4,
               "size": "S",
               "commentCount": 0,
-              "priorityScore": 15,
+              "priorityScore": 16,
               "priorityFactors": {
-                "age": 2,
+                "age": 3,
                 "reviewStatus": 13,
                 "labels": 0,
                 "repoActivity": 0
@@ -6772,7 +6857,7 @@
               "url": "https://github.com/mage-os/mageos-security-package/pull/11",
               "createdAt": "2026-12-02T16:29:25Z",
               "updatedAt": "2026-12-02T18:52:46Z",
-              "ageDays": 7,
+              "ageDays": 8,
               "staleLevel": "ok",
               "author": "lbajsarowicz",
               "reviewStatus": "review_requested",
@@ -6783,9 +6868,9 @@
               "changedFiles": 2,
               "size": "M",
               "commentCount": 0,
-              "priorityScore": 15,
+              "priorityScore": 16,
               "priorityFactors": {
-                "age": 2,
+                "age": 3,
                 "reviewStatus": 13,
                 "labels": 0,
                 "repoActivity": 0
@@ -6820,7 +6905,7 @@
           "url": "https://github.com/mage-os/mageos-composer-root-update-plugin",
           "lastCommitDate": "2026-08-10T13:35:18Z",
           "lastWorkflowRun": {
-            "date": "2026-12-10T00:50:10.000Z",
+            "date": "2026-12-11T03:19:51.000Z",
             "conclusion": "success"
           },
           "issues": [],
@@ -6831,7 +6916,7 @@
           "url": "https://github.com/mage-os/module-inventory-reservations-grid",
           "lastCommitDate": "2026-12-08T14:21:13Z",
           "lastWorkflowRun": {
-            "date": "2026-12-08T14:21:16.000Z",
+            "date": "2026-12-11T05:01:22.000Z",
             "conclusion": "success"
           },
           "issues": [],
@@ -6841,7 +6926,7 @@
               "url": "https://github.com/mage-os/module-inventory-reservations-grid/pull/21",
               "createdAt": "2026-12-05T19:39:52Z",
               "updatedAt": "2026-12-05T19:45:03Z",
-              "ageDays": 4,
+              "ageDays": 5,
               "staleLevel": "ok",
               "author": "damienwebdev",
               "reviewStatus": "review_requested",
@@ -6852,9 +6937,9 @@
               "changedFiles": 4,
               "size": "M",
               "commentCount": 0,
-              "priorityScore": 14,
+              "priorityScore": 15,
               "priorityFactors": {
-                "age": 1,
+                "age": 2,
                 "reviewStatus": 13,
                 "labels": 0,
                 "repoActivity": 0
@@ -6902,7 +6987,7 @@
           "url": "https://github.com/mage-os/mageos-magento2-functional-testing-framework",
           "lastCommitDate": "2026-08-10T13:35:42Z",
           "lastWorkflowRun": {
-            "date": "2026-12-10T00:47:48.000Z",
+            "date": "2026-12-11T03:18:04.000Z",
             "conclusion": "success"
           },
           "issues": [],
@@ -6924,7 +7009,7 @@
           "url": "https://github.com/mage-os/mageos-magento-zend-memory",
           "lastCommitDate": "2026-08-10T13:36:09Z",
           "lastWorkflowRun": {
-            "date": "2026-12-10T00:49:01.000Z",
+            "date": "2026-12-11T03:18:59.000Z",
             "conclusion": "success"
           },
           "issues": [],
@@ -6946,7 +7031,7 @@
           "url": "https://github.com/mage-os/mageos-magento-zf-db",
           "lastCommitDate": "2026-08-10T13:34:33Z",
           "lastWorkflowRun": {
-            "date": "2026-12-10T00:47:31.000Z",
+            "date": "2026-12-11T03:17:27.000Z",
             "conclusion": "success"
           },
           "issues": [],
@@ -6957,7 +7042,7 @@
           "url": "https://github.com/mage-os/mageos-magento-zend-cache",
           "lastCommitDate": "2026-08-10T13:35:02Z",
           "lastWorkflowRun": {
-            "date": "2026-12-10T00:51:37.000Z",
+            "date": "2026-12-11T03:21:56.000Z",
             "conclusion": "success"
           },
           "issues": [],
@@ -6978,7 +7063,7 @@
               "url": "https://github.com/mage-os/mageos-async-events-admin-ui/pull/4",
               "createdAt": "2026-12-05T23:35:05Z",
               "updatedAt": "2026-12-05T23:35:06Z",
-              "ageDays": 4,
+              "ageDays": 5,
               "staleLevel": "ok",
               "author": "damienwebdev",
               "reviewStatus": "review_requested",
@@ -6989,9 +7074,9 @@
               "changedFiles": 4,
               "size": "M",
               "commentCount": 0,
-              "priorityScore": 14,
+              "priorityScore": 15,
               "priorityFactors": {
-                "age": 1,
+                "age": 2,
                 "reviewStatus": 13,
                 "labels": 0,
                 "repoActivity": 0
@@ -7026,7 +7111,7 @@
           "url": "https://github.com/mage-os/mageos-magento-zend-loader",
           "lastCommitDate": "2026-08-10T13:34:22Z",
           "lastWorkflowRun": {
-            "date": "2026-12-10T00:51:22.000Z",
+            "date": "2026-12-11T03:21:16.000Z",
             "conclusion": "success"
           },
           "issues": [],
@@ -7037,7 +7122,7 @@
           "url": "https://github.com/mage-os/mageos-magento-zf-captcha",
           "lastCommitDate": "2026-08-10T13:34:46Z",
           "lastWorkflowRun": {
-            "date": "2026-12-10T00:46:06.000Z",
+            "date": "2026-12-11T03:14:55.000Z",
             "conclusion": "success"
           },
           "issues": [],
@@ -7048,7 +7133,7 @@
           "url": "https://github.com/mage-os/mageos-magento-zf-soap",
           "lastCommitDate": "2026-08-10T13:34:38Z",
           "lastWorkflowRun": {
-            "date": "2026-12-10T00:47:28.000Z",
+            "date": "2026-12-11T03:17:16.000Z",
             "conclusion": "success"
           },
           "issues": [],
@@ -7059,7 +7144,7 @@
           "url": "https://github.com/mage-os/mageos-magento-zend-pdf",
           "lastCommitDate": "2026-08-10T13:34:27Z",
           "lastWorkflowRun": {
-            "date": "2026-12-10T00:50:04.000Z",
+            "date": "2026-12-11T03:19:59.000Z",
             "conclusion": "success"
           },
           "issues": [],
@@ -7070,7 +7155,7 @@
           "url": "https://github.com/mage-os/mageos-inventory-composer-installer",
           "lastCommitDate": "2026-08-10T13:34:11Z",
           "lastWorkflowRun": {
-            "date": "2026-12-10T00:51:09.000Z",
+            "date": "2026-12-11T03:21:11.000Z",
             "conclusion": "success"
           },
           "issues": [],
@@ -7081,7 +7166,7 @@
           "url": "https://github.com/mage-os/mageos-magento-allure-phpunit",
           "lastCommitDate": "2026-08-10T13:34:01Z",
           "lastWorkflowRun": {
-            "date": "2026-12-10T00:50:57.000Z",
+            "date": "2026-12-11T03:20:44.000Z",
             "conclusion": "success"
           },
           "issues": [],
@@ -7411,6 +7496,42 @@
     "mage-os-lab": {
       "repositories": [
         {
+          "name": "module-maxmind-geoip-redirect",
+          "url": "https://github.com/mage-os-lab/module-maxmind-geoip-redirect",
+          "lastCommitDate": "2026-11-23T10:49:28Z",
+          "lastWorkflowRun": {
+            "date": "2026-12-09T22:35:34.000Z",
+            "conclusion": "success"
+          },
+          "issues": [],
+          "pullRequests": [
+            {
+              "title": "Declare Cms/CurrencySymbol dependencies and fix popup issues",
+              "url": "https://github.com/mage-os-lab/module-maxmind-geoip-redirect/pull/21",
+              "createdAt": "2026-12-03T11:04:14Z",
+              "updatedAt": "2026-12-03T11:04:14Z",
+              "ageDays": 7,
+              "staleLevel": "ok",
+              "author": "gianporta",
+              "reviewStatus": "none",
+              "isDraft": false,
+              "approvalStatus": "not_required",
+              "additions": 20,
+              "deletions": 6,
+              "changedFiles": 5,
+              "size": "S",
+              "commentCount": 0,
+              "priorityScore": 8,
+              "priorityFactors": {
+                "age": 2,
+                "reviewStatus": 6,
+                "labels": 0,
+                "repoActivity": 0
+              }
+            }
+          ]
+        },
+        {
           "name": "module-template-parser",
           "url": "https://github.com/mage-os-lab/module-template-parser",
           "lastCommitDate": "2026-12-01T14:01:17Z",
@@ -7426,7 +7547,7 @@
           "url": "https://github.com/mage-os-lab/module-customer-custom-attributes",
           "lastCommitDate": "2026-12-10T10:46:40Z",
           "lastWorkflowRun": {
-            "date": "2026-12-10T10:51:32.000Z",
+            "date": "2026-12-10T15:26:48.000Z",
             "conclusion": "success"
           },
           "issues": [],
@@ -7459,7 +7580,7 @@
           "url": "https://github.com/mage-os-lab/module-abandoned-cart",
           "lastCommitDate": "2026-11-29T09:13:05Z",
           "lastWorkflowRun": {
-            "date": "2026-12-08T00:44:55.000Z",
+            "date": "2026-12-11T04:22:27.000Z",
             "conclusion": "success"
           },
           "issues": [],
@@ -7493,7 +7614,7 @@
               "url": "https://github.com/mage-os-lab/module-abandoned-cart/pull/14",
               "createdAt": "2026-12-08T00:44:50Z",
               "updatedAt": "2026-12-08T00:44:51Z",
-              "ageDays": 2,
+              "ageDays": 3,
               "staleLevel": "ok",
               "author": "dependabot",
               "reviewStatus": "none",
@@ -7517,7 +7638,7 @@
               "url": "https://github.com/mage-os-lab/module-abandoned-cart/pull/13",
               "createdAt": "2026-12-08T00:44:13Z",
               "updatedAt": "2026-12-08T00:44:15Z",
-              "ageDays": 2,
+              "ageDays": 3,
               "staleLevel": "ok",
               "author": "dependabot",
               "reviewStatus": "none",
@@ -7541,7 +7662,7 @@
               "url": "https://github.com/mage-os-lab/module-abandoned-cart/pull/12",
               "createdAt": "2026-12-08T00:44:12Z",
               "updatedAt": "2026-12-08T00:44:14Z",
-              "ageDays": 2,
+              "ageDays": 3,
               "staleLevel": "ok",
               "author": "dependabot",
               "reviewStatus": "none",
@@ -7565,7 +7686,7 @@
               "url": "https://github.com/mage-os-lab/module-abandoned-cart/pull/11",
               "createdAt": "2026-12-05T18:08:06Z",
               "updatedAt": "2026-12-05T18:41:25Z",
-              "ageDays": 4,
+              "ageDays": 5,
               "staleLevel": "ok",
               "author": "damienwebdev",
               "reviewStatus": "none",
@@ -7576,9 +7697,9 @@
               "changedFiles": 2,
               "size": "S",
               "commentCount": 0,
-              "priorityScore": 7,
+              "priorityScore": 8,
               "priorityFactors": {
-                "age": 1,
+                "age": 2,
                 "reviewStatus": 6,
                 "labels": 0,
                 "repoActivity": 0
@@ -7591,7 +7712,7 @@
           "url": "https://github.com/mage-os-lab/module-redirect",
           "lastCommitDate": "2026-12-07T12:39:34Z",
           "lastWorkflowRun": {
-            "date": "2026-12-07T12:39:38.000Z",
+            "date": "2026-12-10T22:54:51.000Z",
             "conclusion": "success"
           },
           "issues": [],
@@ -7612,7 +7733,7 @@
               "url": "https://github.com/mage-os-lab/module-turnstile-graph-ql/pull/2",
               "createdAt": "2026-12-05T18:09:07Z",
               "updatedAt": "2026-12-05T18:41:50Z",
-              "ageDays": 4,
+              "ageDays": 5,
               "staleLevel": "ok",
               "author": "damienwebdev",
               "reviewStatus": "none",
@@ -7623,9 +7744,9 @@
               "changedFiles": 2,
               "size": "S",
               "commentCount": 0,
-              "priorityScore": 7,
+              "priorityScore": 8,
               "priorityFactors": {
-                "age": 1,
+                "age": 2,
                 "reviewStatus": 6,
                 "labels": 0,
                 "repoActivity": 0
@@ -7636,7 +7757,7 @@
               "url": "https://github.com/mage-os-lab/module-turnstile-graph-ql/pull/1",
               "createdAt": "2026-12-05T16:53:07Z",
               "updatedAt": "2026-12-05T17:18:54Z",
-              "ageDays": 4,
+              "ageDays": 5,
               "staleLevel": "ok",
               "author": "lbajsarowicz",
               "reviewStatus": "none",
@@ -7647,9 +7768,9 @@
               "changedFiles": 14,
               "size": "L",
               "commentCount": 0,
-              "priorityScore": 7,
+              "priorityScore": 8,
               "priorityFactors": {
-                "age": 1,
+                "age": 2,
                 "reviewStatus": 6,
                 "labels": 0,
                 "repoActivity": 0
@@ -7672,7 +7793,7 @@
               "url": "https://github.com/mage-os-lab/module-turnstile-hyva/pull/2",
               "createdAt": "2026-12-05T18:09:10Z",
               "updatedAt": "2026-12-05T18:41:53Z",
-              "ageDays": 4,
+              "ageDays": 5,
               "staleLevel": "ok",
               "author": "damienwebdev",
               "reviewStatus": "none",
@@ -7683,9 +7804,9 @@
               "changedFiles": 2,
               "size": "S",
               "commentCount": 0,
-              "priorityScore": 7,
+              "priorityScore": 8,
               "priorityFactors": {
-                "age": 1,
+                "age": 2,
                 "reviewStatus": 6,
                 "labels": 0,
                 "repoActivity": 0
@@ -7696,7 +7817,7 @@
               "url": "https://github.com/mage-os-lab/module-turnstile-hyva/pull/1",
               "createdAt": "2026-12-05T16:53:02Z",
               "updatedAt": "2026-12-05T17:18:50Z",
-              "ageDays": 4,
+              "ageDays": 5,
               "staleLevel": "ok",
               "author": "lbajsarowicz",
               "reviewStatus": "none",
@@ -7707,9 +7828,9 @@
               "changedFiles": 9,
               "size": "L",
               "commentCount": 0,
-              "priorityScore": 7,
+              "priorityScore": 8,
               "priorityFactors": {
-                "age": 1,
+                "age": 2,
                 "reviewStatus": 6,
                 "labels": 0,
                 "repoActivity": 0
@@ -7722,8 +7843,8 @@
           "url": "https://github.com/mage-os-lab/module-turnstile",
           "lastCommitDate": "2026-12-05T16:57:41Z",
           "lastWorkflowRun": {
-            "date": "2026-12-05T18:41:52.000Z",
-            "conclusion": "failure"
+            "date": "2026-12-10T16:35:11.000Z",
+            "conclusion": "success"
           },
           "issues": [],
           "pullRequests": [
@@ -7732,7 +7853,7 @@
               "url": "https://github.com/mage-os-lab/module-turnstile/pull/2",
               "createdAt": "2026-12-05T18:09:14Z",
               "updatedAt": "2026-12-05T18:41:48Z",
-              "ageDays": 4,
+              "ageDays": 5,
               "staleLevel": "ok",
               "author": "damienwebdev",
               "reviewStatus": "none",
@@ -7743,9 +7864,9 @@
               "changedFiles": 2,
               "size": "S",
               "commentCount": 0,
-              "priorityScore": 7,
+              "priorityScore": 8,
               "priorityFactors": {
-                "age": 1,
+                "age": 2,
                 "reviewStatus": 6,
                 "labels": 0,
                 "repoActivity": 0
@@ -7756,7 +7877,7 @@
               "url": "https://github.com/mage-os-lab/module-turnstile/pull/1",
               "createdAt": "2026-12-05T16:52:52Z",
               "updatedAt": "2026-12-05T16:52:53Z",
-              "ageDays": 4,
+              "ageDays": 5,
               "staleLevel": "ok",
               "author": "lbajsarowicz",
               "reviewStatus": "none",
@@ -7767,9 +7888,9 @@
               "changedFiles": 72,
               "size": "XL",
               "commentCount": 0,
-              "priorityScore": 7,
+              "priorityScore": 8,
               "priorityFactors": {
-                "age": 1,
+                "age": 2,
                 "reviewStatus": 6,
                 "labels": 0,
                 "repoActivity": 0
@@ -7791,7 +7912,7 @@
               "url": "https://github.com/mage-os-lab/magento-workflows/issues/16",
               "createdAt": "2026-07-07T15:00:25Z",
               "updatedAt": "2026-07-30T01:58:58Z",
-              "ageDays": 133,
+              "ageDays": 134,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -7807,7 +7928,7 @@
               "url": "https://github.com/mage-os-lab/magento-workflows/issues/14",
               "createdAt": "2026-07-07T15:00:11Z",
               "updatedAt": "2026-07-30T01:58:43Z",
-              "ageDays": 133,
+              "ageDays": 134,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -7823,7 +7944,7 @@
               "url": "https://github.com/mage-os-lab/magento-workflows/issues/9",
               "createdAt": "2026-07-07T04:50:08Z",
               "updatedAt": "2026-07-29T04:47:57Z",
-              "ageDays": 134,
+              "ageDays": 135,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -7839,7 +7960,7 @@
               "url": "https://github.com/mage-os-lab/magento-workflows/issues/17",
               "createdAt": "2026-07-07T15:00:32Z",
               "updatedAt": "2026-07-29T04:45:18Z",
-              "ageDays": 134,
+              "ageDays": 135,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -7857,7 +7978,7 @@
               "url": "https://github.com/mage-os-lab/magento-workflows/pull/45",
               "createdAt": "2026-12-05T18:08:03Z",
               "updatedAt": "2026-12-05T18:08:03Z",
-              "ageDays": 4,
+              "ageDays": 5,
               "staleLevel": "ok",
               "author": "damienwebdev",
               "reviewStatus": "none",
@@ -7868,9 +7989,9 @@
               "changedFiles": 2,
               "size": "M",
               "commentCount": 0,
-              "priorityScore": 7,
+              "priorityScore": 8,
               "priorityFactors": {
-                "age": 1,
+                "age": 2,
                 "reviewStatus": 6,
                 "labels": 0,
                 "repoActivity": 0
@@ -7893,7 +8014,7 @@
               "url": "https://github.com/mage-os-lab/module-catalog-image-cleanup/pull/1",
               "createdAt": "2026-12-05T19:15:10Z",
               "updatedAt": "2026-12-05T19:45:28Z",
-              "ageDays": 4,
+              "ageDays": 5,
               "staleLevel": "ok",
               "author": "damienwebdev",
               "reviewStatus": "none",
@@ -7904,9 +8025,9 @@
               "changedFiles": 4,
               "size": "M",
               "commentCount": 0,
-              "priorityScore": 7,
+              "priorityScore": 8,
               "priorityFactors": {
-                "age": 1,
+                "age": 2,
                 "reviewStatus": 6,
                 "labels": 0,
                 "repoActivity": 0
@@ -7940,7 +8061,7 @@
               "url": "https://github.com/mage-os-lab/module-profiler/pull/6",
               "createdAt": "2026-12-05T18:08:51Z",
               "updatedAt": "2026-12-05T18:41:41Z",
-              "ageDays": 4,
+              "ageDays": 5,
               "staleLevel": "ok",
               "author": "damienwebdev",
               "reviewStatus": "none",
@@ -7951,9 +8072,9 @@
               "changedFiles": 2,
               "size": "S",
               "commentCount": 0,
-              "priorityScore": 7,
+              "priorityScore": 8,
               "priorityFactors": {
-                "age": 1,
+                "age": 2,
                 "reviewStatus": 6,
                 "labels": 0,
                 "repoActivity": 0
@@ -8000,7 +8121,7 @@
               "url": "https://github.com/mage-os-lab/module-store-locator/pull/1",
               "createdAt": "2026-12-05T19:19:51Z",
               "updatedAt": "2026-12-05T19:45:35Z",
-              "ageDays": 4,
+              "ageDays": 5,
               "staleLevel": "ok",
               "author": "damienwebdev",
               "reviewStatus": "none",
@@ -8011,9 +8132,9 @@
               "changedFiles": 4,
               "size": "M",
               "commentCount": 0,
-              "priorityScore": 7,
+              "priorityScore": 8,
               "priorityFactors": {
-                "age": 1,
+                "age": 2,
                 "reviewStatus": 6,
                 "labels": 0,
                 "repoActivity": 0
@@ -8072,7 +8193,7 @@
               "url": "https://github.com/mage-os-lab/module-advanced-report/pull/6",
               "createdAt": "2026-12-09T16:20:17Z",
               "updatedAt": "2026-12-09T16:21:22Z",
-              "ageDays": 0,
+              "ageDays": 1,
               "staleLevel": "ok",
               "author": "dependabot",
               "reviewStatus": "review_requested",
@@ -8107,7 +8228,7 @@
               "url": "https://github.com/mage-os-lab/module-b2b/issues/8",
               "createdAt": "2026-11-23T20:23:43Z",
               "updatedAt": "2026-12-07T18:03:45Z",
-              "ageDays": 2,
+              "ageDays": 3,
               "staleLevel": "ok",
               "labels": [],
               "priorityScore": 1,
@@ -8155,12 +8276,12 @@
               "url": "https://github.com/mage-os-lab/module-b2b/issues/5",
               "createdAt": "2026-11-23T11:35:25Z",
               "updatedAt": "2026-11-23T14:33:24Z",
-              "ageDays": 16,
+              "ageDays": 17,
               "staleLevel": "ok",
               "labels": [],
-              "priorityScore": 5,
+              "priorityScore": 6,
               "priorityFactors": {
-                "age": 5,
+                "age": 6,
                 "reviewStatus": 0,
                 "labels": 0,
                 "repoActivity": 0
@@ -8259,7 +8380,7 @@
               "url": "https://github.com/mage-os-lab/module-quick-order/pull/13",
               "createdAt": "2026-12-09T14:14:57Z",
               "updatedAt": "2026-12-09T14:14:59Z",
-              "ageDays": 0,
+              "ageDays": 1,
               "staleLevel": "ok",
               "author": "dependabot",
               "reviewStatus": "none",
@@ -8307,7 +8428,7 @@
               "url": "https://github.com/mage-os-lab/module-quick-order/pull/10",
               "createdAt": "2026-12-05T18:08:54Z",
               "updatedAt": "2026-12-05T18:41:46Z",
-              "ageDays": 4,
+              "ageDays": 5,
               "staleLevel": "ok",
               "author": "damienwebdev",
               "reviewStatus": "none",
@@ -8318,9 +8439,9 @@
               "changedFiles": 2,
               "size": "S",
               "commentCount": 0,
-              "priorityScore": 7,
+              "priorityScore": 8,
               "priorityFactors": {
-                "age": 1,
+                "age": 2,
                 "reviewStatus": 6,
                 "labels": 0,
                 "repoActivity": 0
@@ -8331,7 +8452,7 @@
               "url": "https://github.com/mage-os-lab/module-quick-order/pull/9",
               "createdAt": "2026-12-02T14:15:43Z",
               "updatedAt": "2026-12-02T14:15:47Z",
-              "ageDays": 7,
+              "ageDays": 8,
               "staleLevel": "ok",
               "author": "dependabot",
               "reviewStatus": "none",
@@ -8342,9 +8463,9 @@
               "changedFiles": 1,
               "size": "XS",
               "commentCount": 0,
-              "priorityScore": 8,
+              "priorityScore": 9,
               "priorityFactors": {
-                "age": 2,
+                "age": 3,
                 "reviewStatus": 6,
                 "labels": 0,
                 "repoActivity": 0
@@ -8391,7 +8512,7 @@
               "url": "https://github.com/mage-os-lab/module-loyalty/pull/12",
               "createdAt": "2026-12-09T18:15:06Z",
               "updatedAt": "2026-12-09T18:15:08Z",
-              "ageDays": 0,
+              "ageDays": 1,
               "staleLevel": "ok",
               "author": "dependabot",
               "reviewStatus": "none",
@@ -8415,7 +8536,7 @@
               "url": "https://github.com/mage-os-lab/module-loyalty/pull/11",
               "createdAt": "2026-12-09T18:14:27Z",
               "updatedAt": "2026-12-09T18:14:29Z",
-              "ageDays": 0,
+              "ageDays": 1,
               "staleLevel": "ok",
               "author": "dependabot",
               "reviewStatus": "none",
@@ -8439,7 +8560,7 @@
               "url": "https://github.com/mage-os-lab/module-loyalty/pull/10",
               "createdAt": "2026-12-09T18:14:24Z",
               "updatedAt": "2026-12-09T18:14:26Z",
-              "ageDays": 0,
+              "ageDays": 1,
               "staleLevel": "ok",
               "author": "dependabot",
               "reviewStatus": "none",
@@ -8463,7 +8584,7 @@
               "url": "https://github.com/mage-os-lab/module-loyalty/pull/9",
               "createdAt": "2026-12-05T18:08:41Z",
               "updatedAt": "2026-12-05T18:41:36Z",
-              "ageDays": 4,
+              "ageDays": 5,
               "staleLevel": "ok",
               "author": "damienwebdev",
               "reviewStatus": "none",
@@ -8474,9 +8595,9 @@
               "changedFiles": 2,
               "size": "S",
               "commentCount": 0,
-              "priorityScore": 7,
+              "priorityScore": 8,
               "priorityFactors": {
-                "age": 1,
+                "age": 2,
                 "reviewStatus": 6,
                 "labels": 0,
                 "repoActivity": 0
@@ -8487,7 +8608,7 @@
               "url": "https://github.com/mage-os-lab/module-loyalty/pull/8",
               "createdAt": "2026-12-03T01:53:54Z",
               "updatedAt": "2026-12-03T01:53:59Z",
-              "ageDays": 7,
+              "ageDays": 8,
               "staleLevel": "ok",
               "author": "dependabot",
               "reviewStatus": "none",
@@ -8498,9 +8619,9 @@
               "changedFiles": 1,
               "size": "XS",
               "commentCount": 0,
-              "priorityScore": 8,
+              "priorityScore": 9,
               "priorityFactors": {
-                "age": 2,
+                "age": 3,
                 "reviewStatus": 6,
                 "labels": 0,
                 "repoActivity": 0
@@ -8547,7 +8668,7 @@
               "url": "https://github.com/mage-os-lab/module-gift-card/pull/14",
               "createdAt": "2026-12-09T18:54:40Z",
               "updatedAt": "2026-12-09T18:54:42Z",
-              "ageDays": 0,
+              "ageDays": 1,
               "staleLevel": "ok",
               "author": "dependabot",
               "reviewStatus": "none",
@@ -8571,7 +8692,7 @@
               "url": "https://github.com/mage-os-lab/module-gift-card/pull/13",
               "createdAt": "2026-12-09T18:54:18Z",
               "updatedAt": "2026-12-09T18:54:19Z",
-              "ageDays": 0,
+              "ageDays": 1,
               "staleLevel": "ok",
               "author": "dependabot",
               "reviewStatus": "none",
@@ -8595,7 +8716,7 @@
               "url": "https://github.com/mage-os-lab/module-gift-card/pull/12",
               "createdAt": "2026-12-09T18:54:16Z",
               "updatedAt": "2026-12-09T18:54:17Z",
-              "ageDays": 0,
+              "ageDays": 1,
               "staleLevel": "ok",
               "author": "dependabot",
               "reviewStatus": "none",
@@ -8619,7 +8740,7 @@
               "url": "https://github.com/mage-os-lab/module-gift-card/pull/11",
               "createdAt": "2026-12-05T18:08:37Z",
               "updatedAt": "2026-12-05T18:41:33Z",
-              "ageDays": 4,
+              "ageDays": 5,
               "staleLevel": "ok",
               "author": "damienwebdev",
               "reviewStatus": "none",
@@ -8630,9 +8751,9 @@
               "changedFiles": 2,
               "size": "S",
               "commentCount": 0,
-              "priorityScore": 7,
+              "priorityScore": 8,
               "priorityFactors": {
-                "age": 1,
+                "age": 2,
                 "reviewStatus": 6,
                 "labels": 0,
                 "repoActivity": 0
@@ -8643,7 +8764,7 @@
               "url": "https://github.com/mage-os-lab/module-gift-card/pull/10",
               "createdAt": "2026-12-05T14:13:33Z",
               "updatedAt": "2026-12-05T14:13:33Z",
-              "ageDays": 4,
+              "ageDays": 5,
               "staleLevel": "ok",
               "author": "lorenzhoyet",
               "reviewStatus": "none",
@@ -8654,9 +8775,9 @@
               "changedFiles": 5,
               "size": "M",
               "commentCount": 0,
-              "priorityScore": 7,
+              "priorityScore": 8,
               "priorityFactors": {
-                "age": 1,
+                "age": 2,
                 "reviewStatus": 6,
                 "labels": 0,
                 "repoActivity": 0
@@ -8667,7 +8788,7 @@
               "url": "https://github.com/mage-os-lab/module-gift-card/pull/9",
               "createdAt": "2026-12-03T02:16:15Z",
               "updatedAt": "2026-12-03T02:16:20Z",
-              "ageDays": 7,
+              "ageDays": 8,
               "staleLevel": "ok",
               "author": "dependabot",
               "reviewStatus": "none",
@@ -8678,9 +8799,9 @@
               "changedFiles": 1,
               "size": "XS",
               "commentCount": 0,
-              "priorityScore": 8,
+              "priorityScore": 9,
               "priorityFactors": {
-                "age": 2,
+                "age": 3,
                 "reviewStatus": 6,
                 "labels": 0,
                 "repoActivity": 0
@@ -8703,7 +8824,7 @@
               "url": "https://github.com/mage-os-lab/module-content-versions/pull/11",
               "createdAt": "2026-12-09T18:14:24Z",
               "updatedAt": "2026-12-09T18:14:26Z",
-              "ageDays": 0,
+              "ageDays": 1,
               "staleLevel": "ok",
               "author": "dependabot",
               "reviewStatus": "none",
@@ -8727,7 +8848,7 @@
               "url": "https://github.com/mage-os-lab/module-content-versions/pull/10",
               "createdAt": "2026-12-09T18:14:24Z",
               "updatedAt": "2026-12-09T18:14:26Z",
-              "ageDays": 0,
+              "ageDays": 1,
               "staleLevel": "ok",
               "author": "dependabot",
               "reviewStatus": "none",
@@ -8751,7 +8872,7 @@
               "url": "https://github.com/mage-os-lab/module-content-versions/pull/9",
               "createdAt": "2026-12-05T18:08:30Z",
               "updatedAt": "2026-12-05T18:41:30Z",
-              "ageDays": 4,
+              "ageDays": 5,
               "staleLevel": "ok",
               "author": "damienwebdev",
               "reviewStatus": "none",
@@ -8762,9 +8883,9 @@
               "changedFiles": 2,
               "size": "S",
               "commentCount": 0,
-              "priorityScore": 7,
+              "priorityScore": 8,
               "priorityFactors": {
-                "age": 1,
+                "age": 2,
                 "reviewStatus": 6,
                 "labels": 0,
                 "repoActivity": 0
@@ -8787,7 +8908,7 @@
               "url": "https://github.com/mage-os-lab/module-content-schedule/pull/11",
               "createdAt": "2026-12-05T18:08:26Z",
               "updatedAt": "2026-12-05T18:41:28Z",
-              "ageDays": 4,
+              "ageDays": 5,
               "staleLevel": "ok",
               "author": "damienwebdev",
               "reviewStatus": "none",
@@ -8798,9 +8919,9 @@
               "changedFiles": 2,
               "size": "S",
               "commentCount": 0,
-              "priorityScore": 7,
+              "priorityScore": 8,
               "priorityFactors": {
-                "age": 1,
+                "age": 2,
                 "reviewStatus": 6,
                 "labels": 0,
                 "repoActivity": 0
@@ -8823,7 +8944,7 @@
               "url": "https://github.com/mage-os-lab/module-social-login/pull/11",
               "createdAt": "2026-12-05T18:09:04Z",
               "updatedAt": "2026-12-05T18:09:04Z",
-              "ageDays": 4,
+              "ageDays": 5,
               "staleLevel": "ok",
               "author": "damienwebdev",
               "reviewStatus": "none",
@@ -8834,9 +8955,9 @@
               "changedFiles": 2,
               "size": "S",
               "commentCount": 0,
-              "priorityScore": 7,
+              "priorityScore": 8,
               "priorityFactors": {
-                "age": 1,
+                "age": 2,
                 "reviewStatus": 6,
                 "labels": 0,
                 "repoActivity": 0
@@ -8859,7 +8980,7 @@
               "url": "https://github.com/mage-os-lab/library-ai-opencode-zen-platform/pull/2",
               "createdAt": "2026-12-05T18:07:59Z",
               "updatedAt": "2026-12-05T18:37:04Z",
-              "ageDays": 4,
+              "ageDays": 5,
               "staleLevel": "ok",
               "author": "damienwebdev",
               "reviewStatus": "none",
@@ -8870,9 +8991,9 @@
               "changedFiles": 2,
               "size": "S",
               "commentCount": 0,
-              "priorityScore": 7,
+              "priorityScore": 8,
               "priorityFactors": {
-                "age": 1,
+                "age": 2,
                 "reviewStatus": 6,
                 "labels": 0,
                 "repoActivity": 0
@@ -8954,7 +9075,7 @@
               "url": "https://github.com/mage-os-lab/module-catalog-data-ai/issues/47",
               "createdAt": "2026-02-13T16:51:24Z",
               "updatedAt": "2026-04-19T21:41:43Z",
-              "ageDays": 234,
+              "ageDays": 235,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -8970,7 +9091,7 @@
               "url": "https://github.com/mage-os-lab/module-catalog-data-ai/issues/44",
               "createdAt": "2026-01-22T01:47:58Z",
               "updatedAt": "2026-02-15T04:12:46Z",
-              "ageDays": 298,
+              "ageDays": 299,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -8986,7 +9107,7 @@
               "url": "https://github.com/mage-os-lab/module-catalog-data-ai/issues/43",
               "createdAt": "2025-10-09T13:12:53Z",
               "updatedAt": "2026-02-13T16:56:05Z",
-              "ageDays": 299,
+              "ageDays": 300,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -9004,7 +9125,7 @@
               "url": "https://github.com/mage-os-lab/module-catalog-data-ai/pull/70",
               "createdAt": "2026-12-05T19:09:38Z",
               "updatedAt": "2026-12-05T19:45:27Z",
-              "ageDays": 4,
+              "ageDays": 5,
               "staleLevel": "ok",
               "author": "damienwebdev",
               "reviewStatus": "commented",
@@ -9015,9 +9136,9 @@
               "changedFiles": 4,
               "size": "M",
               "commentCount": 2,
-              "priorityScore": 11,
+              "priorityScore": 12,
               "priorityFactors": {
-                "age": 1,
+                "age": 2,
                 "reviewStatus": 10,
                 "labels": 0,
                 "repoActivity": 0
@@ -9028,7 +9149,7 @@
               "url": "https://github.com/mage-os-lab/module-catalog-data-ai/pull/50",
               "createdAt": "2026-02-15T04:27:36Z",
               "updatedAt": "2026-11-28T16:47:22Z",
-              "ageDays": 11,
+              "ageDays": 12,
               "staleLevel": "ok",
               "author": "rhoerr",
               "reviewStatus": "changes_requested",
@@ -9064,7 +9185,7 @@
               "url": "https://github.com/mage-os-lab/module-page-builder-improved/pull/13",
               "createdAt": "2026-12-05T18:08:44Z",
               "updatedAt": "2026-12-05T18:41:38Z",
-              "ageDays": 4,
+              "ageDays": 5,
               "staleLevel": "ok",
               "author": "damienwebdev",
               "reviewStatus": "none",
@@ -9075,9 +9196,9 @@
               "changedFiles": 2,
               "size": "S",
               "commentCount": 0,
-              "priorityScore": 7,
+              "priorityScore": 8,
               "priorityFactors": {
-                "age": 1,
+                "age": 2,
                 "reviewStatus": 6,
                 "labels": 0,
                 "repoActivity": 0
@@ -9099,7 +9220,7 @@
               "url": "https://github.com/mage-os-lab/patch-objectmanager-lazy-object/issues/4",
               "createdAt": "2026-08-12T15:59:57Z",
               "updatedAt": "2026-08-12T18:22:02Z",
-              "ageDays": 119,
+              "ageDays": 120,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 30,
@@ -9115,7 +9236,7 @@
               "url": "https://github.com/mage-os-lab/patch-objectmanager-lazy-object/issues/2",
               "createdAt": "2025-11-11T12:29:25Z",
               "updatedAt": "2026-05-04T03:33:20Z",
-              "ageDays": 220,
+              "ageDays": 221,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 30,
@@ -9213,7 +9334,7 @@
               "url": "https://github.com/mage-os-lab/module-digital-signature/pull/3",
               "createdAt": "2026-12-05T18:08:34Z",
               "updatedAt": "2026-12-05T18:23:24Z",
-              "ageDays": 4,
+              "ageDays": 5,
               "staleLevel": "ok",
               "author": "damienwebdev",
               "reviewStatus": "none",
@@ -9224,9 +9345,9 @@
               "changedFiles": 2,
               "size": "S",
               "commentCount": 0,
-              "priorityScore": 7,
+              "priorityScore": 8,
               "priorityFactors": {
-                "age": 1,
+                "age": 2,
                 "reviewStatus": 6,
                 "labels": 0,
                 "repoActivity": 0
@@ -9272,7 +9393,7 @@
               "url": "https://github.com/mage-os-lab/module-customer-two-factor-auth/issues/1",
               "createdAt": "2026-09-28T15:03:00Z",
               "updatedAt": "2026-09-28T15:03:00Z",
-              "ageDays": 72,
+              "ageDays": 73,
               "staleLevel": "warning",
               "labels": [],
               "priorityScore": 37,
@@ -9290,7 +9411,7 @@
               "url": "https://github.com/mage-os-lab/module-customer-two-factor-auth/pull/3",
               "createdAt": "2026-12-05T19:16:41Z",
               "updatedAt": "2026-12-05T19:45:31Z",
-              "ageDays": 4,
+              "ageDays": 5,
               "staleLevel": "ok",
               "author": "damienwebdev",
               "reviewStatus": "none",
@@ -9301,9 +9422,9 @@
               "changedFiles": 4,
               "size": "M",
               "commentCount": 0,
-              "priorityScore": 7,
+              "priorityScore": 8,
               "priorityFactors": {
-                "age": 1,
+                "age": 2,
                 "reviewStatus": 6,
                 "labels": 0,
                 "repoActivity": 0
@@ -9348,7 +9469,7 @@
               "url": "https://github.com/mage-os-lab/library-ai-opencode-custom-platform/pull/2",
               "createdAt": "2026-12-05T18:07:56Z",
               "updatedAt": "2026-12-05T18:37:03Z",
-              "ageDays": 4,
+              "ageDays": 5,
               "staleLevel": "ok",
               "author": "damienwebdev",
               "reviewStatus": "none",
@@ -9359,9 +9480,9 @@
               "changedFiles": 2,
               "size": "S",
               "commentCount": 0,
-              "priorityScore": 7,
+              "priorityScore": 8,
               "priorityFactors": {
-                "age": 1,
+                "age": 2,
                 "reviewStatus": 6,
                 "labels": 0,
                 "repoActivity": 0
@@ -9428,7 +9549,7 @@
               "url": "https://github.com/mage-os-lab/module-agentic/pull/8",
               "createdAt": "2026-12-05T18:08:13Z",
               "updatedAt": "2026-12-05T18:08:13Z",
-              "ageDays": 4,
+              "ageDays": 5,
               "staleLevel": "ok",
               "author": "damienwebdev",
               "reviewStatus": "none",
@@ -9437,42 +9558,6 @@
               "additions": 17,
               "deletions": 2,
               "changedFiles": 2,
-              "size": "S",
-              "commentCount": 0,
-              "priorityScore": 7,
-              "priorityFactors": {
-                "age": 1,
-                "reviewStatus": 6,
-                "labels": 0,
-                "repoActivity": 0
-              }
-            }
-          ]
-        },
-        {
-          "name": "module-maxmind-geoip-redirect",
-          "url": "https://github.com/mage-os-lab/module-maxmind-geoip-redirect",
-          "lastCommitDate": "2026-11-23T10:49:28Z",
-          "lastWorkflowRun": {
-            "date": "2026-12-09T22:35:34.000Z",
-            "conclusion": "success"
-          },
-          "issues": [],
-          "pullRequests": [
-            {
-              "title": "Declare Cms/CurrencySymbol dependencies and fix popup issues",
-              "url": "https://github.com/mage-os-lab/module-maxmind-geoip-redirect/pull/21",
-              "createdAt": "2026-12-03T11:04:14Z",
-              "updatedAt": "2026-12-03T11:04:14Z",
-              "ageDays": 7,
-              "staleLevel": "ok",
-              "author": "gianporta",
-              "reviewStatus": "none",
-              "isDraft": false,
-              "approvalStatus": "not_required",
-              "additions": 20,
-              "deletions": 6,
-              "changedFiles": 5,
               "size": "S",
               "commentCount": 0,
               "priorityScore": 8,
@@ -9500,7 +9585,7 @@
               "url": "https://github.com/mage-os-lab/module-netsuite-connector/pull/6",
               "createdAt": "2026-12-05T19:19:03Z",
               "updatedAt": "2026-12-05T19:45:33Z",
-              "ageDays": 4,
+              "ageDays": 5,
               "staleLevel": "ok",
               "author": "damienwebdev",
               "reviewStatus": "none",
@@ -9511,9 +9596,9 @@
               "changedFiles": 3,
               "size": "M",
               "commentCount": 0,
-              "priorityScore": 7,
+              "priorityScore": 8,
               "priorityFactors": {
-                "age": 1,
+                "age": 2,
                 "reviewStatus": 6,
                 "labels": 0,
                 "repoActivity": 0
@@ -9524,7 +9609,7 @@
               "url": "https://github.com/mage-os-lab/module-netsuite-connector/pull/5",
               "createdAt": "2026-10-13T20:06:03Z",
               "updatedAt": "2026-10-20T18:51:41Z",
-              "ageDays": 50,
+              "ageDays": 51,
               "staleLevel": "warning",
               "author": "gabriel3iri",
               "reviewStatus": "none",
@@ -9595,7 +9680,7 @@
               "url": "https://github.com/mage-os-lab/module-widgetkit/pull/14",
               "createdAt": "2026-09-10T16:08:47Z",
               "updatedAt": "2026-09-10T16:08:47Z",
-              "ageDays": 90,
+              "ageDays": 91,
               "staleLevel": "critical",
               "author": "mattmacrocket",
               "reviewStatus": "none",
@@ -9653,7 +9738,7 @@
               "url": "https://github.com/mage-os-lab/module-profiler-admin-ui/pull/3",
               "createdAt": "2026-12-05T18:08:47Z",
               "updatedAt": "2026-12-05T18:41:43Z",
-              "ageDays": 4,
+              "ageDays": 5,
               "staleLevel": "ok",
               "author": "damienwebdev",
               "reviewStatus": "none",
@@ -9664,9 +9749,9 @@
               "changedFiles": 2,
               "size": "S",
               "commentCount": 0,
-              "priorityScore": 7,
+              "priorityScore": 8,
               "priorityFactors": {
-                "age": 1,
+                "age": 2,
                 "reviewStatus": 6,
                 "labels": 0,
                 "repoActivity": 0
@@ -9701,9 +9786,9 @@
         {
           "name": "module-alpine-minicart",
           "url": "https://github.com/mage-os-lab/module-alpine-minicart",
-          "lastCommitDate": "2026-12-07T19:51:20Z",
+          "lastCommitDate": "2026-12-10T23:11:58Z",
           "lastWorkflowRun": {
-            "date": "2026-12-07T19:51:24.000Z",
+            "date": "2026-12-10T23:22:39.000Z",
             "conclusion": "success"
           },
           "issues": [],
@@ -9723,9 +9808,9 @@
         {
           "name": "module-alpine-local-storage",
           "url": "https://github.com/mage-os-lab/module-alpine-local-storage",
-          "lastCommitDate": "2026-09-02T07:05:17Z",
+          "lastCommitDate": "2026-12-10T23:11:58Z",
           "lastWorkflowRun": {
-            "date": "2026-11-27T16:16:13.000Z",
+            "date": "2026-12-10T23:22:37.000Z",
             "conclusion": "success"
           },
           "issues": [],
@@ -9734,9 +9819,9 @@
         {
           "name": "module-alpine-messages",
           "url": "https://github.com/mage-os-lab/module-alpine-messages",
-          "lastCommitDate": "2026-09-02T07:05:17Z",
+          "lastCommitDate": "2026-12-10T23:11:58Z",
           "lastWorkflowRun": {
-            "date": "2026-11-27T17:21:35.000Z",
+            "date": "2026-12-10T23:22:37.000Z",
             "conclusion": "success"
           },
           "issues": [],
@@ -9757,7 +9842,7 @@
               "url": "https://github.com/mage-os-lab/module-blog-hyva/pull/2",
               "createdAt": "2026-09-01T07:09:09Z",
               "updatedAt": "2026-11-30T08:33:20Z",
-              "ageDays": 10,
+              "ageDays": 11,
               "staleLevel": "ok",
               "author": "Sental",
               "reviewStatus": "commented",
@@ -9768,9 +9853,9 @@
               "changedFiles": 3,
               "size": "S",
               "commentCount": 0,
-              "priorityScore": 13,
+              "priorityScore": 14,
               "priorityFactors": {
-                "age": 3,
+                "age": 4,
                 "reviewStatus": 10,
                 "labels": 0,
                 "repoActivity": 0
@@ -9872,7 +9957,7 @@
               "url": "https://github.com/mage-os-lab/module-advanced-widget/issues/1",
               "createdAt": "2026-01-19T08:07:41Z",
               "updatedAt": "2026-01-19T08:07:41Z",
-              "ageDays": 325,
+              "ageDays": 326,
               "staleLevel": "critical",
               "labels": [
                 {
@@ -9895,7 +9980,7 @@
               "url": "https://github.com/mage-os-lab/module-advanced-widget/pull/12",
               "createdAt": "2026-12-05T19:14:42Z",
               "updatedAt": "2026-12-05T19:45:24Z",
-              "ageDays": 4,
+              "ageDays": 5,
               "staleLevel": "ok",
               "author": "damienwebdev",
               "reviewStatus": "none",
@@ -9906,9 +9991,9 @@
               "changedFiles": 4,
               "size": "M",
               "commentCount": 0,
-              "priorityScore": 7,
+              "priorityScore": 8,
               "priorityFactors": {
-                "age": 1,
+                "age": 2,
                 "reviewStatus": 6,
                 "labels": 0,
                 "repoActivity": 0
@@ -9955,7 +10040,7 @@
               "url": "https://github.com/mage-os-lab/module-admin-user-time-zone/pull/1",
               "createdAt": "2026-12-05T19:14:24Z",
               "updatedAt": "2026-12-05T19:45:22Z",
-              "ageDays": 4,
+              "ageDays": 5,
               "staleLevel": "ok",
               "author": "damienwebdev",
               "reviewStatus": "none",
@@ -9966,9 +10051,9 @@
               "changedFiles": 4,
               "size": "M",
               "commentCount": 0,
-              "priorityScore": 7,
+              "priorityScore": 8,
               "priorityFactors": {
-                "age": 1,
+                "age": 2,
                 "reviewStatus": 6,
                 "labels": 0,
                 "repoActivity": 0
@@ -9991,7 +10076,7 @@
               "url": "https://github.com/mage-os-lab/mageos-module-template/pull/1",
               "createdAt": "2026-12-05T19:08:00Z",
               "updatedAt": "2026-12-05T19:45:20Z",
-              "ageDays": 4,
+              "ageDays": 5,
               "staleLevel": "ok",
               "author": "damienwebdev",
               "reviewStatus": "commented",
@@ -10002,9 +10087,9 @@
               "changedFiles": 8,
               "size": "M",
               "commentCount": 2,
-              "priorityScore": 11,
+              "priorityScore": 12,
               "priorityFactors": {
-                "age": 1,
+                "age": 2,
                 "reviewStatus": 10,
                 "labels": 0,
                 "repoActivity": 0
@@ -10026,9 +10111,9 @@
         {
           "name": "demo.mage-os.org",
           "url": "https://github.com/mage-os-lab/demo.mage-os.org",
-          "lastCommitDate": "2025-10-15T17:35:01Z",
+          "lastCommitDate": "2026-12-10T16:01:51Z",
           "lastWorkflowRun": {
-            "date": "2026-11-29T06:13:06.000Z",
+            "date": "2026-12-11T08:43:17.000Z",
             "conclusion": "success"
           },
           "issues": [],
@@ -10324,7 +10409,7 @@
       "url": "https://github.com/mage-os/github-actions/issues/359",
       "createdAt": "2026-05-12T13:24:23Z",
       "updatedAt": "2026-05-22T08:43:33Z",
-      "ageDays": 202,
+      "ageDays": 203,
       "staleLevel": "critical",
       "labels": [
         {
@@ -10348,7 +10433,7 @@
       "url": "https://github.com/mage-os/github-actions/issues/124",
       "createdAt": "2023-09-14T13:13:42Z",
       "updatedAt": "2025-12-15T16:46:51Z",
-      "ageDays": 359,
+      "ageDays": 360,
       "staleLevel": "critical",
       "labels": [
         {
@@ -10372,7 +10457,7 @@
       "url": "https://github.com/mage-os/mageos-magento2/issues/18",
       "createdAt": "2022-12-06T14:32:18Z",
       "updatedAt": "2026-01-20T15:36:18Z",
-      "ageDays": 323,
+      "ageDays": 324,
       "staleLevel": "critical",
       "labels": [
         {
@@ -10476,7 +10561,7 @@
       "url": "https://github.com/mage-os/module-automatic-translation/issues/11",
       "createdAt": "2025-02-17T12:25:46Z",
       "updatedAt": "2025-05-20T14:24:56Z",
-      "ageDays": 568,
+      "ageDays": 569,
       "staleLevel": "critical",
       "labels": [
         {
@@ -10500,7 +10585,7 @@
       "url": "https://github.com/mage-os/module-rma/issues/20",
       "createdAt": "2026-04-06T02:34:39Z",
       "updatedAt": "2026-05-11T02:24:23Z",
-      "ageDays": 213,
+      "ageDays": 214,
       "staleLevel": "critical",
       "labels": [
         {
@@ -10528,7 +10613,7 @@
       "url": "https://github.com/mage-os/module-rma/issues/17",
       "createdAt": "2026-04-06T02:34:30Z",
       "updatedAt": "2026-05-11T02:24:23Z",
-      "ageDays": 213,
+      "ageDays": 214,
       "staleLevel": "critical",
       "labels": [
         {
@@ -10580,7 +10665,7 @@
       "url": "https://github.com/mage-os/theme-adminhtml-m137/issues/25",
       "createdAt": "2025-09-12T15:04:52Z",
       "updatedAt": "2025-09-12T15:04:52Z",
-      "ageDays": 453,
+      "ageDays": 454,
       "staleLevel": "critical",
       "labels": [
         {
@@ -10604,7 +10689,7 @@
       "url": "https://github.com/mage-os/theme-adminhtml-m137/issues/12",
       "createdAt": "2025-05-15T15:26:16Z",
       "updatedAt": "2025-05-23T13:49:54Z",
-      "ageDays": 565,
+      "ageDays": 566,
       "staleLevel": "critical",
       "labels": [
         {
@@ -10628,7 +10713,7 @@
       "url": "https://github.com/mage-os/theme-adminhtml-m137/issues/9",
       "createdAt": "2025-04-17T16:43:13Z",
       "updatedAt": "2025-04-17T17:25:35Z",
-      "ageDays": 601,
+      "ageDays": 602,
       "staleLevel": "critical",
       "labels": [
         {
@@ -10652,7 +10737,7 @@
       "url": "https://github.com/mage-os/module-pagebuilder-template-import-export/issues/8",
       "createdAt": "2025-09-26T02:58:25Z",
       "updatedAt": "2026-01-20T15:08:26Z",
-      "ageDays": 323,
+      "ageDays": 324,
       "staleLevel": "critical",
       "labels": [
         {
@@ -10676,7 +10761,7 @@
       "url": "https://github.com/mage-os/module-pagebuilder-template-import-export/issues/10",
       "createdAt": "2025-09-26T03:03:37Z",
       "updatedAt": "2026-01-20T15:08:17Z",
-      "ageDays": 323,
+      "ageDays": 324,
       "staleLevel": "critical",
       "labels": [
         {
@@ -10724,7 +10809,7 @@
       "url": "https://github.com/mage-os/generate-mirror-repo-js/pull/351",
       "createdAt": "2026-08-12T16:30:36Z",
       "updatedAt": "2026-08-28T17:19:14Z",
-      "ageDays": 103,
+      "ageDays": 104,
       "staleLevel": "critical",
       "author": "marcelmtz",
       "reviewStatus": "commented",
@@ -10751,7 +10836,7 @@
       "url": "https://github.com/mage-os/module-pagebuilder-template-import-export/pull/23",
       "createdAt": "2026-09-16T10:32:05Z",
       "updatedAt": "2026-10-27T02:57:40Z",
-      "ageDays": 44,
+      "ageDays": 45,
       "staleLevel": "warning",
       "author": "dadolun95",
       "reviewStatus": "changes_requested",
@@ -10774,27 +10859,27 @@
       "org": "mage-os"
     },
     {
-      "title": "WebMCP support",
-      "url": "https://github.com/mage-os/module-aeo/issues/11",
-      "createdAt": "2026-10-13T09:23:35Z",
-      "updatedAt": "2026-10-13T12:20:21Z",
-      "ageDays": 58,
+      "title": "Uploading attachments does not work with remote storage",
+      "url": "https://github.com/mage-os/module-rma/issues/52",
+      "createdAt": "2026-09-24T11:58:40Z",
+      "updatedAt": "2026-11-08T23:40:59Z",
+      "ageDays": 32,
       "staleLevel": "warning",
       "labels": [
         {
-          "name": "enhancement",
-          "color": "a2eeef"
+          "name": "bug",
+          "color": "d73a4a"
         }
       ],
-      "priorityScore": 57,
+      "priorityScore": 56,
       "priorityFactors": {
-        "age": 19,
+        "age": 11,
         "reviewStatus": 0,
-        "labels": 13,
+        "labels": 20,
         "repoActivity": 25
       },
       "type": "issue",
-      "repo": "module-aeo",
+      "repo": "module-rma",
       "org": "mage-os"
     },
     {
@@ -10802,7 +10887,7 @@
       "url": "https://github.com/mage-os/devdocs/issues/74",
       "createdAt": "2023-10-10T13:35:01Z",
       "updatedAt": "2023-10-19T07:30:33Z",
-      "ageDays": 1148,
+      "ageDays": 1149,
       "staleLevel": "critical",
       "labels": [],
       "priorityScore": 55,
