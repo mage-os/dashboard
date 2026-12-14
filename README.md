@@ -121,6 +121,8 @@ GitHub Actions schedules `.github/workflows/deploy.yml` at 17 minutes past every
 2. Archives a JSON snapshot to the `data` branch
 3. Triggers a Cloudflare Pages deploy via webhook
 
-Cloudflare Pages also builds every other pushed branch as a preview. Those builds have no GitHub token, so `generate-dashboard.js` detects them (`CF_PAGES=1` and a `CF_PAGES_BRANCH` other than `main`) and builds from the latest `data` branch snapshot. New repositories and fields appear in previews after the first successful scheduled build that includes them.
+Snapshot commits use the [`[CF-Pages-Skip]` prefix](https://developers.cloudflare.com/pages/configuration/git-integration/github-integration/#skipping-a-build-via-a-commit-message) so the data-only branch does not trigger a second Pages build. Hourly production deployments can use up to 744 builds in a 31-day month, before other deployments and previews. Check the [Pages build limits](https://developers.cloudflare.com/pages/platform/limits/#builds) for the account hosting the project.
+
+Cloudflare Pages builds feature branches as previews. Those builds have no GitHub token, so `generate-dashboard.js` detects them (`CF_PAGES=1` and a `CF_PAGES_BRANCH` other than `main`) and builds from the latest `data` branch snapshot. New repositories and fields appear in previews after the first successful scheduled build that includes them.
 
 The `data` branch maintains historical snapshots under `snapshots/YYYY/MM/` along with `latest.json` and `latest-report.md`.
