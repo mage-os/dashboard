@@ -44,7 +44,7 @@ The `data` branch contains time-series snapshots archived by CI every 3 hours:
 ## Running
 
 ```sh
-npm install
+npm ci
 npm test                                        # run jest tests
 npm run build:snapshot && npm run serve         # local preview from the latest data branch snapshot
 GITHUB_TOKEN=ghp_... node generate-dashboard.js # generate dashboard

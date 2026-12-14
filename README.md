@@ -50,10 +50,10 @@ tests/
 
 ## Setup
 
-Requires Node.js >= 18.
+The generator requires Node.js 18 or newer. For development, use Node.js 20 as in CI or a newer LTS release.
 
 ```sh
-npm install
+npm ci
 ```
 
 ## Usage
@@ -97,7 +97,9 @@ This produces:
 npm test
 ```
 
-Runs Jest with ESM support. Tests cover utility functions, data processing logic, and HTML helpers.
+Jest runs with ESM support. The npm overrides keep `glob` and `minimatch` on patched versions until Jest and `test-exclude` support them directly.
+
+After the `Test` workflow finishes for a pull request, Sansec scans GitHub’s source archive for that PR’s head commit. The scan runs even when tests fail. The license key is available only to the scanner, and the workflow never runs code from the archive.
 
 ## Configuration
 

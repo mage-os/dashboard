@@ -2,39 +2,43 @@ name: Sansec eComscan Security Scan
 
 on:
   push:
-  pull_request_target:
+  workflow_run:
+    workflows: [Test]
+    types: [completed]
   workflow_dispatch:
+
+permissions:
+  contents: read
 
 jobs:
   run-ecomscan:
-    # Skip if it's a push event on a PR (it can't access secrets)
-    if: github.event.pull_request == null || github.event_name != 'push'
+    # Pushes already trigger their own scan. Include fork PRs even if tests fail.
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.event == 'pull_request'
     name: Run Sansec eComscan
     runs-on: ubuntu-latest
-    permissions:
-      contents: read
-      pull-requests: read
 
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v7
-        with:
-          ref: ${{ github.event.pull_request.head.sha }}
-          allow-unsafe-pr-checkout: true
-          persist-credentials: false
+      # Use GitHub's archive for the exact commit. Treat its files only as
+      # scanner input, separate from the executable and working directory.
+      - name: Download source archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SCAN_SHA: ${{ github.event.workflow_run.head_sha || github.sha }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/zipball/$SCAN_SHA" > "$RUNNER_TEMP/source.zip"
+          python3 -m zipfile -e "$RUNNER_TEMP/source.zip" "$RUNNER_TEMP/source"
 
       - name: Download eComscan
-        run: wget https://ecomscan.com/downloads/linux-amd64/ecomscan
-
-      - name: Fix permissions
-        run: chmod +x ecomscan
+        run: |
+          curl -fsSL https://ecomscan.com/downloads/linux-amd64/ecomscan -o "$RUNNER_TEMP/ecomscan"
+          chmod +x "$RUNNER_TEMP/ecomscan"
 
       - name: Run eComscan
         env:
           ECOMSCAN_KEY: ${{ secrets.SANSEC_LICENSE_KEY }}
           ECOMSCAN_SKIP_SERVER_CHECKS: 1
         run: |
-          output=$(./ecomscan --no-auto-update --skip-database --deep --format=csv .)
+          output=$("$RUNNER_TEMP/ecomscan" --no-auto-update --skip-database --skip-symlinks --deep --format=csv "$RUNNER_TEMP/source")
           if [ -n "$output" ]; then
             echo "Security issues found:"
             echo "$output"
