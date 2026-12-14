@@ -49,7 +49,7 @@ export const HISTORY_RESOURCES = [
     {
         url: `${DATA_BRANCH_RAW_URL}/snapshots/YYYY/MM/YYYY-MM-DD-HH.json`,
         title: 'snapshots/YYYY/MM/YYYY-MM-DD-HH.json',
-        description: 'Historical snapshots, archived roughly every 3 hours (UTC timestamp in the filename)'
+        description: 'Historical snapshots, scheduled hourly (UTC timestamp in the filename)'
     },
     {
         url: DATA_BRANCH_API_URL,

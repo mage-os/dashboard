@@ -2,15 +2,19 @@ name: Sansec eComscan Security Scan
 
 on:
   push:
-  pull_request_target:
+  workflow_run:
+    workflows: [Test]
+    types: [completed]
   workflow_dispatch:
 
 concurrency:
-  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
-  cancel-in-progress: ${{ github.event_name == 'pull_request_target' }}
+  group: ${{ github.workflow }}-${{ github.event.workflow_run.pull_requests[0].number || github.event.workflow_run.head_sha || github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'workflow_run' }}
 
 jobs:
   run-ecomscan:
+    # Pushes already trigger their own scan. Include fork PRs even if tests fail.
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.event == 'pull_request'
     name: Run Sansec eComscan
     runs-on: ubuntu-latest
     timeout-minutes: 10
@@ -24,16 +28,18 @@ jobs:
           wget -O "$RUNNER_TEMP/scanner/ecomscan" https://ecomscan.com/downloads/linux-amd64/ecomscan
           chmod +x "$RUNNER_TEMP/scanner/ecomscan"
 
-      - name: Checkout repository
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          ref: ${{ github.event.pull_request.head.sha }}
-          path: source
-          allow-unsafe-pr-checkout: true
-          persist-credentials: false
+      # Treat GitHub's archive for the exact commit only as scanner input.
+      # Keep it separate from the executable and the working directory.
+      - name: Download source archive
+        env:
+          GH_TOKEN: ${{ github.token }}
+          SCAN_SHA: ${{ github.event.workflow_run.head_sha || github.sha }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/zipball/$SCAN_SHA" > "$RUNNER_TEMP/source.zip"
+          python3 -m zipfile -e "$RUNNER_TEMP/source.zip" "$RUNNER_TEMP/source"
 
       - name: Remove symlinks
-        run: find source -type l -delete
+        run: find "$RUNNER_TEMP/source" -type l -delete
 
       - name: Run eComscan
         env:
@@ -46,7 +52,7 @@ jobs:
           fi
           token=$(openssl rand -hex 16)
           echo "::stop-commands::$token"
-          output=$("$RUNNER_TEMP/scanner/ecomscan" --no-auto-update --skip-database --deep --format=csv source)
+          output=$("$RUNNER_TEMP/scanner/ecomscan" --no-auto-update --skip-database --skip-symlinks --deep --format=csv "$RUNNER_TEMP/source")
           if [ -n "$output" ]; then
             echo "Security issues found:"
             echo "$output"

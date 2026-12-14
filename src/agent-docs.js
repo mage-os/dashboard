@@ -136,7 +136,7 @@ export function generateMarkdownDashboard(data, config) {
 
     return `# Mage-OS Dashboard
 
-> Open issues, pull requests, CI health, and mirror coverage for the Mage-OS GitHub organizations (${describeOrgs(organizations)}). This is the Markdown version of the HTML dashboard, regenerated about every 3 hours.
+> Open issues, pull requests, CI health, and mirror coverage for tracked repositories in ${describeOrgs(organizations)}. This Markdown version of the dashboard is scheduled to refresh hourly.
 
 Generated: ${formatDateUTC(generatedAt)} UTC
 
@@ -186,7 +186,7 @@ export function generateLlmsTxt(data, config) {
 
     return `# Mage-OS Dashboard
 
-> Health dashboard for the Mage-OS GitHub organizations (${describeOrgs(data.organizations)}): open issues and pull requests, priority-ranked action items, CI status per repository, and Magento repositories not yet mirrored. Rebuilt from the GitHub API about every 3 hours.
+> Health dashboard for tracked repositories in ${describeOrgs(data.organizations)}. Includes open issues and pull requests, priority-ranked action items, CI status per repository, and Magento repositories not yet mirrored. Updates from the GitHub API are scheduled hourly.
 
 Prefer the Markdown or JSON versions below over scraping the HTML page. Requesting \`/\` with \`Accept: text/markdown\` also returns the Markdown version.
 

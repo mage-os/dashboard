@@ -9,7 +9,7 @@ This is a Node.js static site generator (ES modules, Node >= 18) that builds an 
 - Cloudflare Pages preview builds (`CF_PAGES=1`, `CF_PAGES_BRANCH` not `main`) have no token; `generate-dashboard.js` detects them via `isPreviewBuild()` in `src/build-mode.js` and builds from the snapshot instead
 - `src/site-output.js` defines the files every build publishes; add new pages there so both build paths ship them
 - `generate-report.js` — standalone CLI that regenerates `dist/report.md` from `dist/dashboard-data.json`
-- `config.json` — organizations, thresholds, priority weights, ignore lists
+- `config.json` — organizations, repository allowlists, thresholds, priority weights, ignore lists
 
 ## Pages
 
@@ -35,7 +35,7 @@ Every build also writes, alongside `index.html`:
 
 ## Historical data
 
-The `data` branch contains time-series snapshots archived by CI every 3 hours:
+CI is scheduled to archive hourly snapshots on the `data` branch.
 
 - `latest.json` — most recent dashboard JSON snapshot
 - `latest-report.md` — most recent markdown report
@@ -44,7 +44,7 @@ The `data` branch contains time-series snapshots archived by CI every 3 hours:
 ## Running
 
 ```sh
-npm install
+npm ci
 npm test                                        # run jest tests
 npm run build:snapshot && npm run serve         # local preview from the latest data branch snapshot
 GITHUB_TOKEN=ghp_... node generate-dashboard.js # generate dashboard

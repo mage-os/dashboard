@@ -1,5 +1,8 @@
 {
-  "organizations": ["mage-os", "mage-os-lab"],
+  "organizations": ["mage-os", "mage-os-lab", "mago-assistant"],
+  "repositoryAllowlist": {
+    "mago-assistant": ["mago"]
+  },
   "reviewQueue": {
     "organizations": ["mage-os"]
   },

@@ -159,6 +159,21 @@ describe('computePriorityScore', () => {
 });
 
 describe('collectWorkflowRuns', () => {
+    test('bounds concurrent requests and keeps every repository in order across batches', async () => {
+        const repos = Array.from({ length: 105 }, (_, i) => makeRepo({ name: `repo-${String(i).padStart(3, '0')}` }));
+        let pending = 0;
+        let peak = 0;
+        const { reposWithRuns } = await collectWorkflowRuns(makeOrgDataMap({ org: repos }), async () => {
+            pending++;
+            peak = Math.max(peak, pending);
+            await Promise.resolve();
+            pending--;
+            return { workflow_runs: [] };
+        });
+        expect(peak).toBeLessThan(100);
+        expect(reposWithRuns.map(repo => repo.name)).toEqual(repos.map(repo => repo.name));
+    });
+
     test('iterates ALL orgs, not just mage-os', async () => {
         const calledWith = [];
         const mockFetch = async (owner, repo) => {
