@@ -5,7 +5,7 @@ A dashboard showing an overview of all Mage-OS repositories, open issues, and pu
 ## Features
 
 - **PR review queue** (`/reviews/`): every open PR in the mage-os organization with age, comments, size and approval status, filterable by status and searchable; the overview links to it with counts per status
-- **Organization overview** — open issues and PRs for all configured GitHub organizations
+- **Organization overview** — open issues and PRs for Mage-OS, Mage-OS Lab, and [Mago](https://github.com/mago-assistant/mago)
 - **Repository health** — CI status, last workflow run, and last commit date for each repo
 - **Missing mirrors** — Magento repositories not yet mirrored in Mage-OS
 - **Priority scoring** — action items ranked by age, review status, labels, and repo activity
@@ -20,7 +20,7 @@ A dashboard showing an overview of all Mage-OS repositories, open issues, and pu
 generate-dashboard.js    # Entry point — orchestrates fetching, processing, and HTML generation
 generate-report.js       # Reads JSON output and generates a markdown report
 generate-dashboard-from-snapshot.js # Builds the site from an archived snapshot, no token needed
-config.json              # Organizations, thresholds, priority weights, ignore lists
+config.json              # Organizations, repository allowlists, thresholds, priority weights, ignore lists
 src/
   config.js              # Loads and exports config
   utils.js               # Pure utility functions (date formatting, staleness, review status)
@@ -43,6 +43,7 @@ functions/
 tests/
   utils.test.js          # Tests for utility functions
   data-processing.test.js # Tests for stats, priority scoring, workflow/mirror collection
+  github-api.test.js     # Tests for repository selection and pagination
   html-generators.test.js # Tests for badge and icon helpers
   review-queue.test.js   # Tests for the PR review queue, its pages and navigation
   build-mode.test.js     # Tests for preview detection, site output and snapshot builds
@@ -106,6 +107,7 @@ After the `Test` workflow finishes for a pull request, Sansec scans GitHub’s s
 Edit `config.json`:
 
 - **`organizations`** — GitHub org names to track
+- **`repositoryAllowlist`** — optional repository names per organization. The dashboard fetches only `mago` for `mago-assistant`. Organizations without an entry include all public, non-archived repositories. The same visibility and archive rules apply to listed repositories.
 - **`reviewQueue.organizations`**: organizations shown in the PR review queue (defaults to all)
 - **`staleThresholds`** — days before issues/PRs are flagged as warning (30) or critical (90)
 - **`priorityWeights`** — weights for priority scoring factors (age, reviewStatus, labels, repoActivity)
@@ -113,12 +115,12 @@ Edit `config.json`:
 
 ## Deployment
 
-The GitHub Actions workflow (`.github/workflows/deploy.yml`) runs every 3 hours:
+GitHub Actions schedules `.github/workflows/deploy.yml` at 17 minutes past every hour.
 
 1. Generates the dashboard and report
 2. Archives a JSON snapshot to the `data` branch
 3. Triggers a Cloudflare Pages deploy via webhook
 
-Cloudflare Pages also builds every other pushed branch as a preview. Those builds have no GitHub token, so `generate-dashboard.js` detects them (`CF_PAGES=1` and a `CF_PAGES_BRANCH` other than `main`) and builds from the latest `data` branch snapshot instead. Previews show production data up to 6 hours old; fields a branch adds stay empty until it is merged and the next scheduled build has run.
+Cloudflare Pages also builds every other pushed branch as a preview. Those builds have no GitHub token, so `generate-dashboard.js` detects them (`CF_PAGES=1` and a `CF_PAGES_BRANCH` other than `main`) and builds from the latest `data` branch snapshot. New repositories and fields appear in previews after the first successful scheduled build that includes them.
 
 The `data` branch maintains historical snapshots under `snapshots/YYYY/MM/` along with `latest.json` and `latest-report.md`.

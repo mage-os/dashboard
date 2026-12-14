@@ -33,11 +33,7 @@ async function main() {
         const orgResults = await Promise.all(
             GITHUB_ORGS.map(async (orgName) => {
                 try {
-                    const data = await fetchOrgData(orgName, token);
-                    if (data.errors) {
-                        console.error(`Error fetching data for ${orgName}:`, data.errors);
-                        return [orgName, null];
-                    }
+                    const data = await fetchOrgData(orgName, token, config.repositoryAllowlist?.[orgName]);
                     return [orgName, data];
                 } catch (error) {
                     console.error(`Error fetching data for ${orgName}:`, error);

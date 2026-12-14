@@ -157,6 +157,9 @@ export function collectDashboardData(orgDataMap, reposWithRunsMap, missingMirror
     };
 }
 
+// Large organizations can exceed GitHub's concurrent request limit in a single batch.
+const WORKFLOW_BATCH_SIZE = 10;
+
 export async function collectWorkflowRuns(orgDataMap, fetchWorkflowRunsFn) {
     const runsMap = {};
     const reposWithRuns = [];
@@ -166,25 +169,25 @@ export async function collectWorkflowRuns(orgDataMap, fetchWorkflowRunsFn) {
             .filter(repo => !repo.isArchived)
             .sort((a, b) => a.name.localeCompare(b.name));
 
-        const results = await Promise.all(
-            repos.map(async (repo) => {
-                try {
-                    const runsData = await fetchWorkflowRunsFn(orgName, repo.name);
-                    const lastRun = runsData.workflow_runs?.[0];
-                    const info = {
-                        date: lastRun ? new Date(lastRun.created_at).toISOString() : null,
-                        conclusion: lastRun?.conclusion || lastRun?.status || null
-                    };
-                    runsMap[`${orgName}/${repo.name}`] = info;
-                    return { ...repo, lastRunDate: lastRun ? new Date(lastRun.created_at) : null, lastRunConclusion: info.conclusion };
-                } catch (error) {
-                    console.error(`Error fetching workflow runs for ${orgName}/${repo.name}:`, error);
-                    runsMap[`${orgName}/${repo.name}`] = { date: null, conclusion: null };
-                    return { ...repo, lastRunDate: null, lastRunConclusion: null };
-                }
-            })
-        );
-        reposWithRuns.push(...results);
+        const collectRun = async repo => {
+            let lastRunDate = null;
+            let lastRunConclusion = null;
+            try {
+                const runsData = await fetchWorkflowRunsFn(orgName, repo.name);
+                const lastRun = runsData.workflow_runs?.[0];
+                lastRunDate = lastRun ? new Date(lastRun.created_at).toISOString() : null;
+                lastRunConclusion = lastRun?.conclusion || lastRun?.status || null;
+            } catch (error) {
+                console.error(`Error fetching workflow runs for ${orgName}/${repo.name}:`, error);
+            }
+            runsMap[`${orgName}/${repo.name}`] = { date: lastRunDate, conclusion: lastRunConclusion };
+            return { ...repo, lastRunDate: lastRunDate ? new Date(lastRunDate) : null, lastRunConclusion };
+        };
+
+        for (let i = 0; i < repos.length; i += WORKFLOW_BATCH_SIZE) {
+            const batch = repos.slice(i, i + WORKFLOW_BATCH_SIZE);
+            reposWithRuns.push(...await Promise.all(batch.map(collectRun)));
+        }
     }
 
     return { runsMap, reposWithRuns };
