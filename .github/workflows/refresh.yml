@@ -1,0 +1,20 @@
+name: Refresh dashboard
+on:
+  schedule:
+    # Every 15 minutes, off the full hour when GitHub delays schedules the most
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      # Cloudflare fetches the live GitHub data itself when it builds main, so a
+      # refresh needs neither a build here nor a snapshot on the data branch.
+      - name: Trigger Cloudflare Pages build
+        env:
+          DEPLOY_HOOK: ${{ secrets.CLOUDFLARE_DEPLOY_HOOK }}
+        run: curl --fail --silent --show-error --request POST "$DEPLOY_HOOK"
