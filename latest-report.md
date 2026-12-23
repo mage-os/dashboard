@@ -1,10 +1,10 @@
 # Mage-OS Project Health Report
-Generated: Tue, 22 Dec 2026 22:50:13 GMT
+Generated: Wed, 23 Dec 2026 05:16:13 GMT
 
 ## Summary
 - **185** active repositories across 2 organizations
 - **227** open issues (86 stale >90d)
-- **188** open PRs (11 stale >30d)
+- **194** open PRs (11 stale >30d)
 
 ## Top Action Items
 1. **[Issue: \[BUG\] sansec ecomscan workflow should be removed from this repo](https://github.com/mage-os/github-actions/issues/359)** in `github-actions` (mage-os) — Score: 75/100
@@ -36,11 +36,11 @@ Generated: Tue, 22 Dec 2026 22:50:13 GMT
 | [Keep NetSuite ids when saving through a repository](https://github.com/mage-os-lab/module-netsuite-connector/pull/5) | module-netsuite-connector (mage-os-lab) | 63d | gabriel3iri | none |
 | [Prevent Redis tag-index loss during concurrent invalidation (3.5+)](https://github.com/mage-os/mageos-magento2/pull/358) | mageos-magento2 (mage-os) | 60d | mattmacrocket | none |
 | [Preserve relative inline-translation links and libxml state (3.5+)](https://github.com/mage-os/mageos-magento2/pull/359) | mageos-magento2 (mage-os) | 60d | mattmacrocket | none |
-| [Add CMS widgets media export](https://github.com/mage-os/module-pagebuilder-template-import-export/pull/23) | module-pagebuilder-template-import-export (mage-os) | 56d | dadolun95 | changes_requested |
+| [Add CMS widgets media export](https://github.com/mage-os/module-pagebuilder-template-import-export/pull/23) | module-pagebuilder-template-import-export (mage-os) | 57d | dadolun95 | changes_requested |
 | [Move Reports' wish list code into a new Magento\_WishlistReports module](https://github.com/mage-os/mageos-magento2/pull/400) | mageos-magento2 (mage-os) | 51d | pingiun | none |
 | [Move the grouped-product wish list plugin into Magento\_Wishlist](https://github.com/mage-os/mageos-magento2/pull/397) | mageos-magento2 (mage-os) | 51d | pingiun | review_requested |
-| [Remove Magento\_Sales' remaining dependency on Magento\_Wishlist](https://github.com/mage-os/mageos-magento2/pull/399) | mageos-magento2 (mage-os) | 43d | pingiun | review_requested |
-| [Define the base WishlistItemInterface in Magento\_CatalogGraphQl](https://github.com/mage-os/mageos-magento2/pull/398) | mageos-magento2 (mage-os) | 43d | pingiun | review_requested |
+| [Remove Magento\_Sales' remaining dependency on Magento\_Wishlist](https://github.com/mage-os/mageos-magento2/pull/399) | mageos-magento2 (mage-os) | 44d | pingiun | review_requested |
+| [Define the base WishlistItemInterface in Magento\_CatalogGraphQl](https://github.com/mage-os/mageos-magento2/pull/398) | mageos-magento2 (mage-os) | 44d | pingiun | review_requested |
 | [Use the block to check whether adding to the wish list is allowed](https://github.com/mage-os/module-page-builder-widget/pull/29) | module-page-builder-widget (mage-os) | 36d | pingiun | none |
 
 ## Stale Issues (>90 days)
@@ -49,7 +49,7 @@ Generated: Tue, 22 Dec 2026 22:50:13 GMT
 | [Write a Github Action that runs the MFTF tests of Magento 2 as described here https://developer.adobe.com/commerce/testing/functional-testing-framework/cicd/](https://github.com/mage-os/mageos-magento2/issues/7) | mageos-magento2 (mage-os) | 1516d |
 | [Write a Github Action that runs the integration tests of Magento 2 as described here https://developer.adobe.com/commerce/testing/guide/integration/](https://github.com/mage-os/mageos-magento2/issues/3) | mageos-magento2 (mage-os) | 1516d |
 | [Write a Github Actions that runs the Jasmine tests for the frontend https://developer.adobe.com/commerce/testing/guide/js/](https://github.com/mage-os/mageos-magento2/issues/6) | mageos-magento2 (mage-os) | 1515d |
-| [Write a Github Action that runs the the semantic version checker as defined by https://developer.adobe.com/commerce/testing/guide/svc/](https://github.com/mage-os/mageos-magento2/issues/5) | mageos-magento2 (mage-os) | 1511d |
+| [Write a Github Action that runs the the semantic version checker as defined by https://developer.adobe.com/commerce/testing/guide/svc/](https://github.com/mage-os/mageos-magento2/issues/5) | mageos-magento2 (mage-os) | 1512d |
 | [Workflows On Inactive Repositories Should Remain Enabled](https://github.com/mage-os/terraform/issues/73) | terraform (mage-os) | 1198d |
 | [\[FEAT\] As a developer, I want to see these actions listed on the Github Marketplace.](https://github.com/mage-os/github-actions/issues/131) | github-actions (mage-os) | 1195d |
 | [\[FEAT\] Support Static Tests](https://github.com/mage-os/github-actions/issues/22) | github-actions (mage-os) | 1194d |
