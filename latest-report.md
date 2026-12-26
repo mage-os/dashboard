@@ -1,10 +1,10 @@
 # Mage-OS Project Health Report
-Generated: Sat, 26 Dec 2026 05:02:58 GMT
+Generated: Sat, 26 Dec 2026 12:38:17 GMT
 
 ## Summary
 - **185** active repositories across 2 organizations
 - **268** open issues (85 stale >90d)
-- **276** open PRs (6 stale >30d)
+- **303** open PRs (6 stale >30d)
 
 ## Top Action Items
 1. **[Issue: \[BUG\] sansec ecomscan workflow should be removed from this repo](https://github.com/mage-os/github-actions/issues/359)** in `github-actions` (mage-os) — Score: 75/100
@@ -50,17 +50,17 @@ Generated: Sat, 26 Dec 2026 05:02:58 GMT
 | [\[FEAT\] Support Static Tests](https://github.com/mage-os/github-actions/issues/22) | github-actions (mage-os) | 1197d |
 | [\[FEAT\] Create an action that works with the MageOS nightlies to determine whats going to break between your current Magento version and the next.](https://github.com/mage-os/github-actions/issues/15) | github-actions (mage-os) | 1197d |
 | [\[FEAT\] Support API and GraphQL tests](https://github.com/mage-os/github-actions/issues/97) | github-actions (mage-os) | 1197d |
-| [\[FEAT\] Add support for \`magento/magento-cloud-metapackage\` in \`get-magento-version\`](https://github.com/mage-os/github-actions/issues/126) | github-actions (mage-os) | 1191d |
-| [\[FEAT\] Use \`composer.lock\` to find installed Magento version in \`store\` mode of \`get-magento-version\`](https://github.com/mage-os/github-actions/issues/129) | github-actions (mage-os) | 1191d |
-| [\[FEAT\] Add support for \`phpcs\_path\` phpcs in \`coding-standard\`](https://github.com/mage-os/github-actions/issues/133) | github-actions (mage-os) | 1191d |
-| [\[DOCS\] Write a yaml processor which converts the \`actions.yml\` to a table for READMEs.](https://github.com/mage-os/github-actions/issues/134) | github-actions (mage-os) | 1191d |
-| [\[DOCS\] Write a yaml processor which adds the actions to the root README](https://github.com/mage-os/github-actions/issues/137) | github-actions (mage-os) | 1191d |
-| [\[FEAT\] \`fix-magento-install\` should use the new \`get-composer-version\` action](https://github.com/mage-os/github-actions/issues/148) | github-actions (mage-os) | 1191d |
+| [\[FEAT\] Add support for \`magento/magento-cloud-metapackage\` in \`get-magento-version\`](https://github.com/mage-os/github-actions/issues/126) | github-actions (mage-os) | 1192d |
+| [\[FEAT\] Use \`composer.lock\` to find installed Magento version in \`store\` mode of \`get-magento-version\`](https://github.com/mage-os/github-actions/issues/129) | github-actions (mage-os) | 1192d |
+| [\[FEAT\] Add support for \`phpcs\_path\` phpcs in \`coding-standard\`](https://github.com/mage-os/github-actions/issues/133) | github-actions (mage-os) | 1192d |
+| [\[DOCS\] Write a yaml processor which converts the \`actions.yml\` to a table for READMEs.](https://github.com/mage-os/github-actions/issues/134) | github-actions (mage-os) | 1192d |
+| [\[DOCS\] Write a yaml processor which adds the actions to the root README](https://github.com/mage-os/github-actions/issues/137) | github-actions (mage-os) | 1192d |
+| [\[FEAT\] \`fix-magento-install\` should use the new \`get-composer-version\` action](https://github.com/mage-os/github-actions/issues/148) | github-actions (mage-os) | 1192d |
 | [Pre-build for tests execution](https://github.com/mage-os/mageos-magento2/issues/75) | mageos-magento2 (mage-os) | 1066d |
 | [Integration Tests - make services&versions to be user inputs](https://github.com/mage-os/mageos-magento2/issues/77) | mageos-magento2 (mage-os) | 1065d |
 | [Configure the Licenses](https://github.com/mage-os/terraform/issues/27) | terraform (mage-os) | 726d |
-| [Write a Github Action that runs the static analysis tests as described in the https://developer.adobe.com/commerce/testing/guide/static/](https://github.com/mage-os/mageos-magento2/issues/4) | mageos-magento2 (mage-os) | 647d |
-| [Document Permissions](https://github.com/mage-os/terraform/issues/8) | terraform (mage-os) | 647d |
+| [Write a Github Action that runs the static analysis tests as described in the https://developer.adobe.com/commerce/testing/guide/static/](https://github.com/mage-os/mageos-magento2/issues/4) | mageos-magento2 (mage-os) | 648d |
+| [Document Permissions](https://github.com/mage-os/terraform/issues/8) | terraform (mage-os) | 648d |
 
 *...and 65 more stale issues*
 
