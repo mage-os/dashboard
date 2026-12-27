@@ -1,10 +1,10 @@
 # Mage-OS Project Health Report
-Generated: Sat, 26 Dec 2026 21:31:09 GMT
+Generated: Sun, 27 Dec 2026 04:52:06 GMT
 
 ## Summary
 - **185** active repositories across 2 organizations
 - **278** open issues (85 stale >90d)
-- **307** open PRs (5 stale >30d)
+- **316** open PRs (5 stale >30d)
 
 ## Top Action Items
 1. **[Issue: \[BUG\] sansec ecomscan workflow should be removed from this repo](https://github.com/mage-os/github-actions/issues/359)** in `github-actions` (mage-os) — Score: 75/100
@@ -35,7 +35,7 @@ Generated: Sat, 26 Dec 2026 21:31:09 GMT
 | [Fix widget security and Mage-OS 3.5 compatibility](https://github.com/mage-os-lab/module-widgetkit/pull/14) | module-widgetkit (mage-os-lab) | 107d | mattmacrocket | none |
 | [Prevent Redis tag-index loss during concurrent invalidation (3.5+)](https://github.com/mage-os/mageos-magento2/pull/358) | mageos-magento2 (mage-os) | 64d | mattmacrocket | none |
 | [Preserve relative inline-translation links and libxml state (3.5+)](https://github.com/mage-os/mageos-magento2/pull/359) | mageos-magento2 (mage-os) | 64d | mattmacrocket | none |
-| [Add CMS widgets media export](https://github.com/mage-os/module-pagebuilder-template-import-export/pull/23) | module-pagebuilder-template-import-export (mage-os) | 60d | dadolun95 | changes_requested |
+| [Add CMS widgets media export](https://github.com/mage-os/module-pagebuilder-template-import-export/pull/23) | module-pagebuilder-template-import-export (mage-os) | 61d | dadolun95 | changes_requested |
 
 ## Stale Issues (>90 days)
 | Issue | Repository | Age |
@@ -43,7 +43,7 @@ Generated: Sat, 26 Dec 2026 21:31:09 GMT
 | [Write a Github Action that runs the MFTF tests of Magento 2 as described here https://developer.adobe.com/commerce/testing/functional-testing-framework/cicd/](https://github.com/mage-os/mageos-magento2/issues/7) | mageos-magento2 (mage-os) | 1520d |
 | [Write a Github Action that runs the integration tests of Magento 2 as described here https://developer.adobe.com/commerce/testing/guide/integration/](https://github.com/mage-os/mageos-magento2/issues/3) | mageos-magento2 (mage-os) | 1520d |
 | [Write a Github Actions that runs the Jasmine tests for the frontend https://developer.adobe.com/commerce/testing/guide/js/](https://github.com/mage-os/mageos-magento2/issues/6) | mageos-magento2 (mage-os) | 1519d |
-| [Write a Github Action that runs the the semantic version checker as defined by https://developer.adobe.com/commerce/testing/guide/svc/](https://github.com/mage-os/mageos-magento2/issues/5) | mageos-magento2 (mage-os) | 1515d |
+| [Write a Github Action that runs the the semantic version checker as defined by https://developer.adobe.com/commerce/testing/guide/svc/](https://github.com/mage-os/mageos-magento2/issues/5) | mageos-magento2 (mage-os) | 1516d |
 | [Workflows On Inactive Repositories Should Remain Enabled](https://github.com/mage-os/terraform/issues/73) | terraform (mage-os) | 1202d |
 | [\[FEAT\] As a developer, I want to see these actions listed on the Github Marketplace.](https://github.com/mage-os/github-actions/issues/131) | github-actions (mage-os) | 1199d |
 | [\[FEAT\] Support Static Tests](https://github.com/mage-os/github-actions/issues/22) | github-actions (mage-os) | 1198d |
