@@ -1,65 +1,50 @@
 # Mage-OS Project Health Report
-Generated: Mon, 28 Dec 2026 15:51:51 GMT
+Generated: Tue, 29 Dec 2026 01:36:24 GMT
 
 ## Summary
-- **185** active repositories across 2 organizations
-- **276** open issues (86 stale >90d)
-- **414** open PRs (3 stale >30d)
+- **78** active repositories across 1 organizations
+- **55** open issues (9 stale >90d)
+- **182** open PRs (1 stale >30d)
 
 ## Top Action Items
-1. **[Issue: \[BUG\] sansec ecomscan workflow should be removed from this repo](https://github.com/mage-os/github-actions/issues/359)** in `github-actions` (mage-os) — Score: 75/100
-   age: 30 | labels: 20 | repoActivity: 25
-2. **[Issue: \[BUG\] Various automatic changelog generation and release generation aspects are not working](https://github.com/mage-os/github-actions/issues/124)** in `github-actions` (mage-os) — Score: 75/100
-   age: 30 | labels: 20 | repoActivity: 25
-3. **[Issue: Introduce PHPStan](https://github.com/mage-os/mageos-magento2/issues/18)** in `mageos-magento2` (mage-os) — Score: 68/100
-   age: 30 | labels: 13 | repoActivity: 25
-4. **[Issue: Introduce Dependency Checker](https://github.com/mage-os/mageos-magento2/issues/20)** in `mageos-magento2` (mage-os) — Score: 68/100
-   age: 30 | labels: 13 | repoActivity: 25
-5. **[Issue: Introduce deptrac](https://github.com/mage-os/mageos-magento2/issues/17)** in `mageos-magento2` (mage-os) — Score: 68/100
-   age: 30 | labels: 13 | repoActivity: 25
-6. **[Issue: Improve grid row selection UX](https://github.com/mage-os/theme-adminhtml-m137/issues/25)** in `theme-adminhtml-m137` (mage-os) — Score: 68/100
-   age: 30 | labels: 13 | repoActivity: 25
-7. **[Issue: Increase Target Size to Meet WCAG AAA Guidelines](https://github.com/mage-os/theme-adminhtml-m137/issues/12)** in `theme-adminhtml-m137` (mage-os) — Score: 68/100
-   age: 30 | labels: 13 | repoActivity: 25
-8. **[Issue: Suggestion: Add more color](https://github.com/mage-os/theme-adminhtml-m137/issues/9)** in `theme-adminhtml-m137` (mage-os) — Score: 68/100
-   age: 30 | labels: 13 | repoActivity: 25
-9. **[Issue: Implement AbstractExtensibleModel](https://github.com/mage-os/module-rma/issues/20)** in `module-rma` (mage-os) — Score: 68/100
-   age: 30 | labels: 13 | repoActivity: 25
-10. **[Issue: No customer-facing REST API endpoints](https://github.com/mage-os/module-rma/issues/17)** in `module-rma` (mage-os) — Score: 68/100
-   age: 30 | labels: 13 | repoActivity: 25
+1. **[Issue: Field-level redaction before ES indexing is not implemented (docs/10 PII containment #2 — GA blocker)](https://github.com/mage-os-lab/magento-workflows/issues/16)** in `magento-workflows` (mage-os-lab) — Score: 55/100
+   age: 30 | repoActivity: 25
+2. **[Issue: Execution-time scope re-check / author-lost-access suspension is not implemented (docs/09, docs/10)](https://github.com/mage-os-lab/magento-workflows/issues/14)** in `magento-workflows` (mage-os-lab) — Score: 55/100
+   age: 30 | repoActivity: 25
+3. **[Issue: Translation coverage: 6 of 10 modules ship no i18n catalog; canvas is untranslatable](https://github.com/mage-os-lab/magento-workflows/issues/9)** in `magento-workflows` (mage-os-lab) — Score: 55/100
+   age: 30 | repoActivity: 25
+4. **[Issue: Manual mass-run cap, matched-count preview, and audit log are unverified/absent (docs/10 §Manual mass-run)](https://github.com/mage-os-lab/magento-workflows/issues/17)** in `magento-workflows` (mage-os-lab) — Score: 55/100
+   age: 30 | repoActivity: 25
+5. **[Issue: Video field](https://github.com/mage-os-lab/module-advanced-widget/issues/1)** in `module-advanced-widget` (mage-os-lab) — Score: 43/100
+   age: 30 | labels: 13
+6. **[Issue: Local Mage-OS 4 store with Reward](https://github.com/mage-os-lab/module-b2b/issues/5)** in `module-b2b` (mage-os-lab) — Score: 37/100
+   age: 12 | repoActivity: 25
+7. **[Issue: Project management & decision-making](https://github.com/mage-os-lab/module-b2b/issues/7)** in `module-b2b` (mage-os-lab) — Score: 37/100
+   age: 12 | repoActivity: 25
+8. **[Issue: Development installation guide](https://github.com/mage-os-lab/module-b2b/issues/4)** in `module-b2b` (mage-os-lab) — Score: 37/100
+   age: 12 | repoActivity: 25
+9. **[Issue: Mage-OS Lab setup guide](https://github.com/mage-os-lab/module-b2b/issues/3)** in `module-b2b` (mage-os-lab) — Score: 37/100
+   age: 12 | repoActivity: 25
+10. **[Issue: Developer workflow & external contributions](https://github.com/mage-os-lab/module-b2b/issues/2)** in `module-b2b` (mage-os-lab) — Score: 37/100
+   age: 12 | repoActivity: 25
 
 ## Stale PRs (>30 days)
 | PR | Repository | Age | Author | Review Status |
 |----|------------|-----|--------|---------------|
-| [Add release-mageos orchestration skill](https://github.com/mage-os/generate-mirror-repo-js/pull/351) | generate-mirror-repo-js (mage-os) | 121d | marcelmtz | commented |
-| [Fix widget security and Mage-OS 3.5 compatibility](https://github.com/mage-os-lab/module-widgetkit/pull/14) | module-widgetkit (mage-os-lab) | 108d | mattmacrocket | none |
-| [Add CMS widgets media export](https://github.com/mage-os/module-pagebuilder-template-import-export/pull/23) | module-pagebuilder-template-import-export (mage-os) | 62d | dadolun95 | changes_requested |
+| [Fix widget security and Mage-OS 3.5 compatibility](https://github.com/mage-os-lab/module-widgetkit/pull/14) | module-widgetkit (mage-os-lab) | 109d | mattmacrocket | none |
 
 ## Stale Issues (>90 days)
 | Issue | Repository | Age |
 |-------|------------|-----|
-| [Write a Github Actions that runs the Jasmine tests for the frontend https://developer.adobe.com/commerce/testing/guide/js/](https://github.com/mage-os/mageos-magento2/issues/6) | mageos-magento2 (mage-os) | 1521d |
-| [Write a Github Action that runs the MFTF tests of Magento 2 as described here https://developer.adobe.com/commerce/testing/functional-testing-framework/cicd/](https://github.com/mage-os/mageos-magento2/issues/7) | mageos-magento2 (mage-os) | 1521d |
-| [Write a Github Action that runs the integration tests of Magento 2 as described here https://developer.adobe.com/commerce/testing/guide/integration/](https://github.com/mage-os/mageos-magento2/issues/3) | mageos-magento2 (mage-os) | 1521d |
-| [Write a Github Action that runs the the semantic version checker as defined by https://developer.adobe.com/commerce/testing/guide/svc/](https://github.com/mage-os/mageos-magento2/issues/5) | mageos-magento2 (mage-os) | 1517d |
-| [Workflows On Inactive Repositories Should Remain Enabled](https://github.com/mage-os/terraform/issues/73) | terraform (mage-os) | 1203d |
-| [\[FEAT\] Support Static Tests](https://github.com/mage-os/github-actions/issues/22) | github-actions (mage-os) | 1200d |
-| [\[FEAT\] Create an action that works with the MageOS nightlies to determine whats going to break between your current Magento version and the next.](https://github.com/mage-os/github-actions/issues/15) | github-actions (mage-os) | 1200d |
-| [\[FEAT\] Support API and GraphQL tests](https://github.com/mage-os/github-actions/issues/97) | github-actions (mage-os) | 1200d |
-| [\[FEAT\] As a developer, I want to see these actions listed on the Github Marketplace.](https://github.com/mage-os/github-actions/issues/131) | github-actions (mage-os) | 1200d |
-| [\[FEAT\] Add support for \`magento/magento-cloud-metapackage\` in \`get-magento-version\`](https://github.com/mage-os/github-actions/issues/126) | github-actions (mage-os) | 1194d |
-| [\[FEAT\] Use \`composer.lock\` to find installed Magento version in \`store\` mode of \`get-magento-version\`](https://github.com/mage-os/github-actions/issues/129) | github-actions (mage-os) | 1194d |
-| [\[FEAT\] Add support for \`phpcs\_path\` phpcs in \`coding-standard\`](https://github.com/mage-os/github-actions/issues/133) | github-actions (mage-os) | 1194d |
-| [\[DOCS\] Write a yaml processor which converts the \`actions.yml\` to a table for READMEs.](https://github.com/mage-os/github-actions/issues/134) | github-actions (mage-os) | 1194d |
-| [\[DOCS\] Write a yaml processor which adds the actions to the root README](https://github.com/mage-os/github-actions/issues/137) | github-actions (mage-os) | 1194d |
-| [\[FEAT\] \`fix-magento-install\` should use the new \`get-composer-version\` action](https://github.com/mage-os/github-actions/issues/148) | github-actions (mage-os) | 1194d |
-| [Integration Tests - make services&versions to be user inputs](https://github.com/mage-os/mageos-magento2/issues/77) | mageos-magento2 (mage-os) | 1068d |
-| [Pre-build for tests execution](https://github.com/mage-os/mageos-magento2/issues/75) | mageos-magento2 (mage-os) | 1068d |
-| [Configure the Licenses](https://github.com/mage-os/terraform/issues/27) | terraform (mage-os) | 728d |
-| [Write a Github Action that runs the static analysis tests as described in the https://developer.adobe.com/commerce/testing/guide/static/](https://github.com/mage-os/mageos-magento2/issues/4) | mageos-magento2 (mage-os) | 650d |
-| [Document Permissions](https://github.com/mage-os/terraform/issues/8) | terraform (mage-os) | 650d |
-
-*...and 66 more stale issues*
+| [Video field](https://github.com/mage-os-lab/module-advanced-widget/issues/1) | module-advanced-widget (mage-os-lab) | 343d |
+| [Add exceptions for PHP native classes](https://github.com/mage-os-lab/patch-objectmanager-lazy-object/issues/2) | patch-objectmanager-lazy-object (mage-os-lab) | 238d |
+| [Translation coverage: 6 of 10 modules ship no i18n catalog; canvas is untranslatable](https://github.com/mage-os-lab/magento-workflows/issues/9) | magento-workflows (mage-os-lab) | 152d |
+| [Manual mass-run cap, matched-count preview, and audit log are unverified/absent (docs/10 §Manual mass-run)](https://github.com/mage-os-lab/magento-workflows/issues/17) | magento-workflows (mage-os-lab) | 152d |
+| [Field-level redaction before ES indexing is not implemented (docs/10 PII containment #2 — GA blocker)](https://github.com/mage-os-lab/magento-workflows/issues/16) | magento-workflows (mage-os-lab) | 151d |
+| [Execution-time scope re-check / author-lost-access suspension is not implemented (docs/09, docs/10)](https://github.com/mage-os-lab/magento-workflows/issues/14) | magento-workflows (mage-os-lab) | 151d |
+| [GraphCommerce\_PagebuilderGraphQL](https://github.com/mage-os-lab/module-page-builder-graph-ql/issues/1) | module-page-builder-graph-ql (mage-os-lab) | 151d |
+| [Blank Admin Panel page in Production Mode](https://github.com/mage-os-lab/patch-objectmanager-lazy-object/issues/4) | patch-objectmanager-lazy-object (mage-os-lab) | 138d |
+| [Rename module maybe](https://github.com/mage-os-lab/module-customer-two-factor-auth/issues/1) | module-customer-two-factor-auth (mage-os-lab) | 91d |
 
 ## Missing Mirrors
-13 Magento repositories without Mage-OS mirrors.
+46 Magento repositories without Mage-OS mirrors.
