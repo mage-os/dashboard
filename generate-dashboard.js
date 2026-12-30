@@ -1,5 +1,5 @@
 import { config, GITHUB_ORGS } from './src/config.js';
-import { fetchOrgData, fetchWorkflowRunsForRepo, fetchMagentoRepos } from './src/github-api.js';
+import { fetchAllOrgs, fetchOrgData, fetchWorkflowRunsForRepo, fetchMagentoRepos } from './src/github-api.js';
 import { computeStats, collectDashboardData, collectWorkflowRuns, collectMissingMirrors } from './src/data-processing.js';
 import {
     generateOrgSection,
@@ -30,26 +30,7 @@ async function main() {
         }
 
         console.log(`Fetching data for organizations: ${GITHUB_ORGS.join(', ')}...`);
-        const orgResults = await Promise.all(
-            GITHUB_ORGS.map(async (orgName) => {
-                try {
-                    const data = await fetchOrgData(orgName, token);
-                    if (data.errors) {
-                        console.error(`Error fetching data for ${orgName}:`, data.errors);
-                        return [orgName, null];
-                    }
-                    return [orgName, data];
-                } catch (error) {
-                    console.error(`Error fetching data for ${orgName}:`, error);
-                    return [orgName, null];
-                }
-            })
-        );
-        const orgDataMap = Object.fromEntries(orgResults.filter(([, data]) => data !== null));
-
-        if (Object.keys(orgDataMap).length === 0) {
-            throw new Error('No organization data was successfully retrieved');
-        }
+        const orgDataMap = await fetchAllOrgs(GITHUB_ORGS, orgName => fetchOrgData(orgName, token));
 
         console.log('Fetching workflow runs and missing mirrors...');
         const { runsMap, reposWithRuns } = await collectWorkflowRuns(
