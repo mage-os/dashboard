@@ -115,13 +115,18 @@ Edit `config.json`:
 
 ## Deployment
 
-GitHub Actions schedules `.github/workflows/deploy.yml` at 17 minutes past every hour.
+Two GitHub Actions workflows keep the dashboard up to date:
 
-1. Generates the dashboard and report
-2. Archives a JSON snapshot to the `data` branch
-3. Triggers a Cloudflare Pages deploy via webhook
+- `.github/workflows/refresh.yml` is scheduled every 15 minutes and triggers a Cloudflare Pages build of `main`, which fetches live GitHub data.
+- `.github/workflows/deploy.yml` is scheduled every 6 hours. It generates the dashboard and report, archives a JSON snapshot to the `data` branch and then triggers the same Cloudflare Pages build.
 
-Snapshot commits use the [`[CF-Pages-Skip]` prefix](https://developers.cloudflare.com/pages/configuration/git-integration/github-integration/#skipping-a-build-via-a-commit-message) so the data-only branch does not trigger a second Pages build. Hourly production deployments can use up to 744 builds in a 31-day month, before other deployments and previews. Check the [Pages build limits](https://developers.cloudflare.com/pages/platform/limits/#builds) for the account hosting the project.
+If any configured organization cannot be fetched after retries, the build fails instead of publishing partial data, and the last good deployment stays live.
+
+GitHub can start scheduled runs hours late or drop them. For a punctual refresh, call the Cloudflare deploy hook from an external scheduler instead of `refresh.yml`.
+
+Every refresh uses one Cloudflare Pages build, about 2,980 a month at 15 minutes. The Free plan includes 500 and Pro 5,000 ([limits](https://developers.cloudflare.com/pages/platform/limits/#builds)). It also uses about 600 of the 5,000 GraphQL points GitHub allows per user and hour.
+
+Snapshot commits use the [`[CF-Pages-Skip]` prefix](https://developers.cloudflare.com/pages/configuration/git-integration/github-integration/#skipping-a-build-via-a-commit-message) so the data-only branch does not trigger a second Pages build.
 
 Cloudflare Pages builds feature branches as previews. Those builds have no GitHub token, so `generate-dashboard.js` detects them (`CF_PAGES=1` and a `CF_PAGES_BRANCH` other than `main`) and builds from the latest `data` branch snapshot. New repositories and fields appear in previews after the first successful scheduled build that includes them.
 
