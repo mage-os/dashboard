@@ -102,7 +102,7 @@ export function generateOrgSection(orgName, data, config) {
 
     const sectionId = `section-${orgName.replace(/[^a-zA-Z0-9]/g, '-')}`;
     return `
-      <section class="mb-5">
+      <section class="mb-5 org-section">
         <h2 class="display-6 mb-4">
           <a class="text-decoration-none section-toggle" data-bs-toggle="collapse" href="#${sectionId}" role="button" aria-expanded="true" aria-controls="${sectionId}">
             ${escapeHtml(orgName)}
@@ -194,7 +194,7 @@ export function generateRecentActivitySection(orgDataMap, limit = 15) {
           <tr>
             <td class="activity-type-cell">${typeBadge}</td>
             <td class="activity-repo">${escapeHtml(item.org)}/${escapeHtml(item.repo)}</td>
-            <td>
+            <td class="activity-details">
               <a href="${escapeHtml(item.url)}" class="text-decoration-none truncate-text" target="_blank" title="${escapeHtml(item.title)}">${escapeHtml(item.title)}</a>
               ${author}
             </td>
@@ -346,7 +346,7 @@ const PAGES = {
     reviews: { path: '/reviews/', label: 'PR Review Queue' }
 };
 
-const OVERVIEW_DESCRIPTION = 'Open issues, pull requests, CI health, and mirror coverage for the Mage-OS GitHub organizations. Machine-readable versions: /index.md, /dashboard-data.json, /llms.txt.';
+const OVERVIEW_DESCRIPTION = 'Open issues, pull requests, CI health, and mirror coverage for public repositories tracked by Mage-OS. Machine-readable versions include /index.md, /dashboard-data.json and /llms.txt.';
 const REVIEWS_DESCRIPTION = 'Open pull requests in the Mage-OS GitHub organization with age, comments, size and approval status. Machine-readable versions: /index.md, /dashboard-data.json, /llms.txt.';
 
 export function generateNav(activePage) {
@@ -424,14 +424,31 @@ function generatePage({ title, description, activePage, content }) {
             width: 3.5rem;
           }
           .recent-activity-table .activity-repo {
-            white-space: nowrap;
+            overflow-wrap: anywhere;
             font-family: monospace;
             font-size: 0.85em;
             color: #495057;
           }
           .recent-activity-table .activity-age {
             white-space: nowrap;
-            width: 1%;
+            width: 4.5rem;
+            text-align: right;
+          }
+          @media (max-width: 767.98px) {
+            .recent-activity-table tr {
+              display: grid;
+              grid-template-columns: auto minmax(0, 1fr) auto;
+              align-items: center;
+              border-bottom: var(--bs-border-width) solid var(--bs-table-border-color);
+            }
+            .recent-activity-table td {
+              border: 0;
+            }
+            .recent-activity-table .activity-details {
+              grid-row: 2;
+              grid-column: 2 / -1;
+              padding-top: 0;
+            }
           }
 
           .source-link svg {
@@ -622,7 +639,10 @@ function generatePage({ title, description, activePage, content }) {
 
               document.querySelectorAll('.repo-card').forEach(function (card) {
                 var text = card.textContent.toLowerCase();
-                card.style.display = !query || text.includes(query) ? '' : 'none';
+                card.hidden = !text.includes(query);
+              });
+              document.querySelectorAll('.org-section').forEach(function (section) {
+                section.hidden = !section.querySelector('.repo-card:not([hidden])');
               });
 
               document.querySelectorAll('table.sortable:not(.review-queue-table) tbody tr').forEach(function (row) {

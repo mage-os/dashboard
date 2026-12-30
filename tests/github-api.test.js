@@ -1,4 +1,5 @@
 import { jest } from '@jest/globals';
+import { config, GITHUB_ORGS } from '../src/config.js';
 import { fetchAllOrgs, fetchOrgData } from '../src/github-api.js';
 
 const realFetch = globalThis.fetch;
@@ -17,6 +18,7 @@ function repoPage(prIds, { hasNextPage = false, endCursor = null, name = 'repo' 
                     nodes: [{
                         name,
                         isArchived: false,
+                        visibility: 'PUBLIC',
                         issues: { totalCount: 0, nodes: [] },
                         pullRequests: { totalCount: prIds.length, nodes: prIds.map(id => ({ id, title: id })) }
                     }]
@@ -58,6 +60,57 @@ function reposOf(result) {
 }
 
 describe('fetchOrgData', () => {
+    test('fetches only Mago from mago-assistant and keeps the release review queue scoped to Mage-OS', async () => {
+        const org = 'mago-assistant';
+        const repository = { name: 'mago', isArchived: false, visibility: 'PUBLIC', pullRequests: { nodes: [{ id: 'm1' }] } };
+        mockGitHub([reply({ data: { repository } })]);
+
+        expect(GITHUB_ORGS).toContain(org);
+        const result = await fetchOrgData(org, 'token', config.repositoryAllowlist[org]);
+
+        expect(calls.map(call => call.variables)).toEqual([{ org, name: 'mago' }, { ids: ['m1'] }]);
+        expect(calls[0].query).not.toMatch(/additions|reviewDecision|reviewThreads/);
+        expect(reposOf(result)[0].pullRequests.nodes[0]).toMatchObject({ id: 'm1', reviewDecision: 'APPROVED' });
+        expect(config.reviewQueue.organizations).not.toContain(org);
+    });
+
+    test('skips archived and non-public repositories before loading PR details', async () => {
+        const page = repoPage(['public']);
+        const repos = page.data.organization.repositories.nodes;
+        repos.push(
+            { ...repos[0], name: 'archived', isArchived: true },
+            { ...repos[0], name: 'private', visibility: 'PRIVATE' }
+        );
+        mockGitHub([reply(page)]);
+
+        expect(reposOf(await fetchOrgData('mage-os', 't')).map(repo => repo.name)).toEqual(['repo']);
+        expect(calls[0].query).toContain('privacy: PUBLIC');
+        expect(calls[1].variables.ids).toEqual(['public']);
+    });
+
+    test('an allowlist cannot expose private, internal or archived repositories', async () => {
+        const repos = [
+            { name: 'private', visibility: 'PRIVATE' },
+            { name: 'internal', visibility: 'INTERNAL' },
+            { name: 'old', visibility: 'PUBLIC', isArchived: true }
+        ];
+        mockGitHub(repos.map(repository => reply({ data: { repository } })));
+        const result = await fetchOrgData('org', 'token', repos.map(repo => repo.name));
+        expect(result.data.organization.repositories.nodes).toEqual([]);
+    });
+
+    test('an empty allowlist never falls back to fetching the entire organization', async () => {
+        mockGitHub([]);
+        const result = await fetchOrgData('org', 'token', []);
+        expect(result.data.organization.repositories.nodes).toEqual([]);
+        expect(calls).toHaveLength(0);
+    });
+
+    test('reports GraphQL errors for unavailable repositories', async () => {
+        mockGitHub([reply({ errors: [{ message: 'Not found' }] })]);
+        await expect(fetchOrgData('org', 'token', ['missing'])).rejects.toThrow('Not found');
+    });
+
     test('loads PR review fields separately, in small batches, and merges them', async () => {
         const ids = Array.from({ length: 60 }, (_, i) => `PR_${i}`);
         mockGitHub([reply(repoPage(ids))]);

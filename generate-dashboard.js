@@ -30,7 +30,10 @@ async function main() {
         }
 
         console.log(`Fetching data for organizations: ${GITHUB_ORGS.join(', ')}...`);
-        const orgDataMap = await fetchAllOrgs(GITHUB_ORGS, orgName => fetchOrgData(orgName, token));
+        const orgDataMap = await fetchAllOrgs(
+            GITHUB_ORGS,
+            orgName => fetchOrgData(orgName, token, config.repositoryAllowlist?.[orgName])
+        );
 
         console.log('Fetching workflow runs and missing mirrors...');
         const { runsMap, reposWithRuns } = await collectWorkflowRuns(

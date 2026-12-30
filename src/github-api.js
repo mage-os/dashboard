@@ -4,62 +4,79 @@
 const REPOSITORIES_PER_PAGE = 10;
 const PR_DETAILS_PER_REQUEST = 25;
 
+const REPOSITORY_FRAGMENT = `
+    fragment RepositoryFields on Repository {
+      name
+      url
+      updatedAt
+      visibility
+      isArchived
+      defaultBranchRef {
+        target {
+          ... on Commit {
+            committedDate
+          }
+        }
+      }
+      issues(states: OPEN, first: 100, orderBy: {field: UPDATED_AT, direction: DESC}) {
+        totalCount
+        nodes {
+          title
+          url
+          createdAt
+          updatedAt
+          labels(first: 5) {
+            nodes {
+              name
+              color
+            }
+          }
+        }
+      }
+      pullRequests(states: OPEN, first: 100, orderBy: {field: UPDATED_AT, direction: DESC}) {
+        totalCount
+        nodes {
+          id
+          title
+          url
+          createdAt
+          updatedAt
+          author {
+            login
+          }
+          reviews(last: 1) {
+            nodes {
+              state
+            }
+          }
+          reviewRequests(first: 1) {
+            totalCount
+          }
+        }
+      }
+    }
+`;
+
+const REPOSITORY_QUERY = `
+    ${REPOSITORY_FRAGMENT}
+    query ($org: String!, $name: String!) {
+      repository(owner: $org, name: $name) {
+        ...RepositoryFields
+      }
+    }
+`;
+
 const ORG_QUERY = `
+    ${REPOSITORY_FRAGMENT}
     query ($org: String!, $cursor: String) {
       organization(login: $org) {
-        repositories(first: ${REPOSITORIES_PER_PAGE}, after: $cursor, orderBy: {field: UPDATED_AT, direction: DESC}) {
+        repositories(privacy: PUBLIC, first: ${REPOSITORIES_PER_PAGE}, after: $cursor, orderBy: {field: UPDATED_AT, direction: DESC}) {
           pageInfo {
             hasNextPage
             endCursor
           }
           nodes {
-            name
-            url
-            updatedAt
-            isArchived
-            defaultBranchRef {
-              target {
-                ... on Commit {
-                  committedDate
-                }
-              }
-            }
-            issues(states: OPEN, first: 100, orderBy: {field: UPDATED_AT, direction: DESC}) {
-              totalCount
-              nodes {
-                title
-                url
-                createdAt
-                updatedAt
-                labels(first: 5) {
-                  nodes {
-                    name
-                    color
-                  }
-                }
-              }
-            }
-            pullRequests(states: OPEN, first: 100, orderBy: {field: UPDATED_AT, direction: DESC}) {
-              totalCount
-              nodes {
-                id
-                title
-                url
-                createdAt
-                updatedAt
-                author {
-                  login
-                }
-                reviews(last: 1) {
-                  nodes {
-                    state
-                  }
-                }
-                reviewRequests(first: 1) {
-                  totalCount
-                }
-              }
-            }
+            ...RepositoryFields
           }
         }
       }
@@ -157,27 +174,34 @@ async function addPullRequestDetails(repos, token) {
     }
 }
 
-export async function fetchOrgData(orgName, token) {
-    let allRepos = [];
+async function fetchAllRepositories(org, token) {
+    const repos = [];
     let cursor = null;
-    let hasNextPage = true;
+    do {
+        const { organization } = await fetchGraphQL(ORG_QUERY, { org, cursor }, token);
+        const { nodes, pageInfo } = organization.repositories;
+        repos.push(...nodes);
+        cursor = pageInfo.hasNextPage ? pageInfo.endCursor : null;
+    } while (cursor);
+    return repos;
+}
 
-    while (hasNextPage) {
-        const data = await fetchGraphQL(ORG_QUERY, { org: orgName, cursor }, token);
-        const repoData = data.organization.repositories;
-        const nonArchived = repoData.nodes.filter(repo => !repo.isArchived);
-        allRepos = allRepos.concat(nonArchived);
-        hasNextPage = repoData.pageInfo.hasNextPage;
-        cursor = repoData.pageInfo.endCursor;
-    }
+export async function fetchOrgData(org, token, repositoryNames) {
+    const repos = repositoryNames
+        ? await Promise.all(repositoryNames.map(async name => {
+            const { repository } = await fetchGraphQL(REPOSITORY_QUERY, { org, name }, token);
+            return repository;
+        }))
+        : await fetchAllRepositories(org, token);
 
-    await addPullRequestDetails(allRepos, token);
+    const publicRepos = repos.filter(repo => repo.visibility === 'PUBLIC' && !repo.isArchived);
+    await addPullRequestDetails(publicRepos, token);
 
     return {
         data: {
             organization: {
                 repositories: {
-                    nodes: allRepos
+                    nodes: publicRepos
                 }
             }
         }
@@ -212,7 +236,7 @@ export async function fetchMagentoRepos(token) {
     let hasMoreRepos = true;
 
     while (hasMoreRepos) {
-        const repos = await fetchJson(`https://api.github.com/orgs/magento/repos?per_page=100&page=${page}`, {
+        const repos = await fetchJson(`https://api.github.com/orgs/magento/repos?type=public&per_page=100&page=${page}`, {
             method: 'GET',
             headers: createGitHubHeaders(token)
         });
