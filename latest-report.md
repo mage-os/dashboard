@@ -1,10 +1,10 @@
 # Mage-OS Project Health Report
-Generated: Wed, 30 Dec 2026 13:51:05 GMT
+Generated: Wed, 30 Dec 2026 23:23:43 GMT
 
 ## Summary
 - **186** active repositories across 3 organizations
-- **321** open issues (86 stale >90d)
-- **418** open PRs (4 stale >30d)
+- **319** open issues (86 stale >90d)
+- **426** open PRs (4 stale >30d)
 
 ## Top Action Items
 1. **[Issue: \[BUG\] sansec ecomscan workflow should be removed from this repo](https://github.com/mage-os/github-actions/issues/359)** in `github-actions` (mage-os) — Score: 75/100
@@ -31,32 +31,32 @@ Generated: Wed, 30 Dec 2026 13:51:05 GMT
 ## Stale PRs (>30 days)
 | PR | Repository | Age | Author | Review Status |
 |----|------------|-----|--------|---------------|
-| [Add release-mageos orchestration skill](https://github.com/mage-os/generate-mirror-repo-js/pull/351) | generate-mirror-repo-js (mage-os) | 123d | marcelmtz | commented |
-| [Fix widget security and Mage-OS 3.5 compatibility](https://github.com/mage-os-lab/module-widgetkit/pull/14) | module-widgetkit (mage-os-lab) | 110d | mattmacrocket | none |
+| [Add release-mageos orchestration skill](https://github.com/mage-os/generate-mirror-repo-js/pull/351) | generate-mirror-repo-js (mage-os) | 124d | marcelmtz | commented |
+| [Fix widget security and Mage-OS 3.5 compatibility](https://github.com/mage-os-lab/module-widgetkit/pull/14) | module-widgetkit (mage-os-lab) | 111d | mattmacrocket | none |
 | [Add CMS widgets media export](https://github.com/mage-os/module-pagebuilder-template-import-export/pull/23) | module-pagebuilder-template-import-export (mage-os) | 64d | dadolun95 | changes_requested |
 | [Add Release Please support](https://github.com/mage-os-lab/module-blog-hyva/pull/2) | module-blog-hyva (mage-os-lab) | 30d | Sental | commented |
 
 ## Stale Issues (>90 days)
 | Issue | Repository | Age |
 |-------|------------|-----|
+| [Write a Github Action that runs the MFTF tests of Magento 2 as described here https://developer.adobe.com/commerce/testing/functional-testing-framework/cicd/](https://github.com/mage-os/mageos-magento2/issues/7) | mageos-magento2 (mage-os) | 1524d |
+| [Write a Github Action that runs the integration tests of Magento 2 as described here https://developer.adobe.com/commerce/testing/guide/integration/](https://github.com/mage-os/mageos-magento2/issues/3) | mageos-magento2 (mage-os) | 1524d |
 | [Write a Github Actions that runs the Jasmine tests for the frontend https://developer.adobe.com/commerce/testing/guide/js/](https://github.com/mage-os/mageos-magento2/issues/6) | mageos-magento2 (mage-os) | 1523d |
-| [Write a Github Action that runs the MFTF tests of Magento 2 as described here https://developer.adobe.com/commerce/testing/functional-testing-framework/cicd/](https://github.com/mage-os/mageos-magento2/issues/7) | mageos-magento2 (mage-os) | 1523d |
-| [Write a Github Action that runs the integration tests of Magento 2 as described here https://developer.adobe.com/commerce/testing/guide/integration/](https://github.com/mage-os/mageos-magento2/issues/3) | mageos-magento2 (mage-os) | 1523d |
 | [Write a Github Action that runs the the semantic version checker as defined by https://developer.adobe.com/commerce/testing/guide/svc/](https://github.com/mage-os/mageos-magento2/issues/5) | mageos-magento2 (mage-os) | 1519d |
-| [Workflows On Inactive Repositories Should Remain Enabled](https://github.com/mage-os/terraform/issues/73) | terraform (mage-os) | 1205d |
-| [\[FEAT\] As a developer, I want to see these actions listed on the Github Marketplace.](https://github.com/mage-os/github-actions/issues/131) | github-actions (mage-os) | 1202d |
-| [\[FEAT\] Support Static Tests](https://github.com/mage-os/github-actions/issues/22) | github-actions (mage-os) | 1201d |
-| [\[FEAT\] Create an action that works with the MageOS nightlies to determine whats going to break between your current Magento version and the next.](https://github.com/mage-os/github-actions/issues/15) | github-actions (mage-os) | 1201d |
-| [\[FEAT\] Support API and GraphQL tests](https://github.com/mage-os/github-actions/issues/97) | github-actions (mage-os) | 1201d |
+| [Workflows On Inactive Repositories Should Remain Enabled](https://github.com/mage-os/terraform/issues/73) | terraform (mage-os) | 1206d |
+| [\[FEAT\] As a developer, I want to see these actions listed on the Github Marketplace.](https://github.com/mage-os/github-actions/issues/131) | github-actions (mage-os) | 1203d |
+| [\[FEAT\] Support Static Tests](https://github.com/mage-os/github-actions/issues/22) | github-actions (mage-os) | 1202d |
+| [\[FEAT\] Create an action that works with the MageOS nightlies to determine whats going to break between your current Magento version and the next.](https://github.com/mage-os/github-actions/issues/15) | github-actions (mage-os) | 1202d |
+| [\[FEAT\] Support API and GraphQL tests](https://github.com/mage-os/github-actions/issues/97) | github-actions (mage-os) | 1202d |
 | [\[FEAT\] Add support for \`magento/magento-cloud-metapackage\` in \`get-magento-version\`](https://github.com/mage-os/github-actions/issues/126) | github-actions (mage-os) | 1196d |
 | [\[FEAT\] Use \`composer.lock\` to find installed Magento version in \`store\` mode of \`get-magento-version\`](https://github.com/mage-os/github-actions/issues/129) | github-actions (mage-os) | 1196d |
 | [\[FEAT\] Add support for \`phpcs\_path\` phpcs in \`coding-standard\`](https://github.com/mage-os/github-actions/issues/133) | github-actions (mage-os) | 1196d |
 | [\[DOCS\] Write a yaml processor which converts the \`actions.yml\` to a table for READMEs.](https://github.com/mage-os/github-actions/issues/134) | github-actions (mage-os) | 1196d |
 | [\[DOCS\] Write a yaml processor which adds the actions to the root README](https://github.com/mage-os/github-actions/issues/137) | github-actions (mage-os) | 1196d |
 | [\[FEAT\] \`fix-magento-install\` should use the new \`get-composer-version\` action](https://github.com/mage-os/github-actions/issues/148) | github-actions (mage-os) | 1196d |
-| [Pre-build for tests execution](https://github.com/mage-os/mageos-magento2/issues/75) | mageos-magento2 (mage-os) | 1070d |
-| [Integration Tests - make services&versions to be user inputs](https://github.com/mage-os/mageos-magento2/issues/77) | mageos-magento2 (mage-os) | 1069d |
-| [Configure the Licenses](https://github.com/mage-os/terraform/issues/27) | terraform (mage-os) | 730d |
+| [Pre-build for tests execution](https://github.com/mage-os/mageos-magento2/issues/75) | mageos-magento2 (mage-os) | 1071d |
+| [Integration Tests - make services&versions to be user inputs](https://github.com/mage-os/mageos-magento2/issues/77) | mageos-magento2 (mage-os) | 1070d |
+| [Configure the Licenses](https://github.com/mage-os/terraform/issues/27) | terraform (mage-os) | 731d |
 | [Write a Github Action that runs the static analysis tests as described in the https://developer.adobe.com/commerce/testing/guide/static/](https://github.com/mage-os/mageos-magento2/issues/4) | mageos-magento2 (mage-os) | 652d |
 | [Document Permissions](https://github.com/mage-os/terraform/issues/8) | terraform (mage-os) | 652d |
 
