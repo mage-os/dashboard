@@ -116,6 +116,8 @@ Two GitHub Actions workflows keep the dashboard up to date:
 - `.github/workflows/refresh.yml` is scheduled every 15 minutes and triggers a Cloudflare Pages build of `main`, which fetches live GitHub data.
 - `.github/workflows/deploy.yml` is scheduled every 6 hours. It generates the dashboard and report, archives a JSON snapshot to the `data` branch and then triggers the same Cloudflare Pages build.
 
+If any configured organization cannot be fetched after retries, the build fails instead of publishing partial data, and the last good deployment stays live.
+
 GitHub can start scheduled runs hours late or drop them. For a punctual refresh, call the Cloudflare deploy hook from an external scheduler instead of `refresh.yml`.
 
 Every refresh uses one Cloudflare Pages build, about 2,980 a month at 15 minutes. The Free plan includes 500 and Pro 5,000 ([limits](https://developers.cloudflare.com/pages/platform/limits/#builds)). It also uses about 600 of the 5,000 GraphQL points GitHub allows per user and hour.
