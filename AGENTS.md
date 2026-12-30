@@ -35,7 +35,7 @@ Every build also writes, alongside `index.html`:
 
 ## Historical data
 
-CI is scheduled to archive hourly snapshots on the `data` branch.
+The `data` branch contains time-series snapshots archived by `deploy.yml`, scheduled every 6 hours. `refresh.yml` updates the site every 15 minutes without archiving a snapshot:
 
 - `latest.json` — most recent dashboard JSON snapshot
 - `latest-report.md` — most recent markdown report

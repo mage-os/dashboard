@@ -1,6 +1,8 @@
-// Each repository pulls up to 100 issues and 100 PRs with counts, so keep
-// pages small: larger pages make GitHub time out with 502s.
+// GitHub aborts GraphQL queries after about 10 seconds with a 502. Each
+// repository pulls up to 100 issues and 100 PRs, so keep pages small and leave
+// fields that are slow to compute per PR to PR_DETAILS_QUERY.
 const REPOSITORIES_PER_PAGE = 10;
+const PR_DETAILS_PER_REQUEST = 25;
 
 const REPOSITORY_FRAGMENT = `
     fragment RepositoryFields on Repository {
@@ -34,23 +36,13 @@ const REPOSITORY_FRAGMENT = `
       pullRequests(states: OPEN, first: 100, orderBy: {field: UPDATED_AT, direction: DESC}) {
         totalCount
         nodes {
+          id
           title
           url
           createdAt
           updatedAt
           author {
             login
-          }
-          isDraft
-          additions
-          deletions
-          changedFiles
-          reviewDecision
-          comments {
-            totalCount
-          }
-          reviewThreads {
-            totalCount
           }
           reviews(last: 1) {
             nodes {
@@ -91,6 +83,27 @@ const ORG_QUERY = `
     }
 `;
 
+const PR_DETAILS_QUERY = `
+    query ($ids: [ID!]!) {
+      nodes(ids: $ids) {
+        ... on PullRequest {
+          id
+          isDraft
+          additions
+          deletions
+          changedFiles
+          reviewDecision
+          comments {
+            totalCount
+          }
+          reviewThreads {
+            totalCount
+          }
+        }
+      }
+    }
+`;
+
 function createGitHubHeaders(token) {
     return {
         'Authorization': `Bearer ${token}`,
@@ -99,38 +112,66 @@ function createGitHubHeaders(token) {
     };
 }
 
-async function fetchWithRetry(url, options, maxRetries = 3) {
-    for (let attempt = 0; attempt <= maxRetries; attempt++) {
-        const response = await fetch(url, options);
-        if (response.ok || response.status < 500) {
-            return response;
-        }
-        if (attempt < maxRetries) {
-            const delay = Math.pow(2, attempt + 1) * 1000;
-            console.warn(`GitHub API returned ${response.status}, retrying in ${delay / 1000}s (attempt ${attempt + 1}/${maxRetries})...`);
-            await new Promise(r => setTimeout(r, delay));
-        } else {
-            return response;
-        }
+async function fetchJsonOnce(url, options) {
+    let response;
+    let body;
+    try {
+        response = await fetch(url, options);
+        body = await response.text();
+    } catch (error) {
+        return { error: new Error(`GitHub API request failed: ${error.message}`, { cause: error }), retryable: true };
+    }
+
+    if (!response.ok) {
+        return {
+            error: new Error(`GitHub API error: ${response.statusText} (Status: ${response.status})`),
+            retryable: response.status >= 500
+        };
+    }
+
+    try {
+        return { data: JSON.parse(body) };
+    } catch (error) {
+        // Timed-out queries can also arrive as a 200 with an empty or cut-off body.
+        return { error: new Error('GitHub API returned invalid JSON', { cause: error }), retryable: true };
+    }
+}
+
+async function fetchJson(url, options, maxRetries = 3) {
+    for (let attempt = 0; ; attempt++) {
+        const { data, error, retryable } = await fetchJsonOnce(url, options);
+        if (!error) return data;
+        if (!retryable || attempt >= maxRetries) throw error;
+
+        const delay = Math.pow(2, attempt + 1) * 1000;
+        console.warn(`${error.message}, retrying in ${delay / 1000}s (attempt ${attempt + 1}/${maxRetries})...`);
+        await new Promise(r => setTimeout(r, delay));
     }
 }
 
 async function fetchGraphQL(query, variables, token) {
-    const response = await fetchWithRetry('https://api.github.com/graphql', {
+    const result = await fetchJson('https://api.github.com/graphql', {
         method: 'POST',
         headers: createGitHubHeaders(token),
         body: JSON.stringify({ query, variables })
     });
 
-    if (!response.ok) {
-        throw new Error(`GitHub API error: ${response.statusText}`);
+    if (result.errors) {
+        throw new Error(`GitHub GraphQL error: ${result.errors.map(error => error.message).join('; ')}`);
     }
 
-    const result = await response.json();
-    if (result.errors?.length) {
-        throw new Error(result.errors.map(error => error.message).join(', '));
-    }
     return result.data;
+}
+
+async function addPullRequestDetails(repos, token) {
+    const pullRequests = repos.flatMap(repo => repo.pullRequests.nodes);
+
+    for (let i = 0; i < pullRequests.length; i += PR_DETAILS_PER_REQUEST) {
+        const batch = pullRequests.slice(i, i + PR_DETAILS_PER_REQUEST);
+        const { nodes } = await fetchGraphQL(PR_DETAILS_QUERY, { ids: batch.map(pr => pr.id) }, token);
+        // GitHub returns the nodes in the order of the requested ids.
+        batch.forEach((pr, index) => Object.assign(pr, nodes[index]));
+    }
 }
 
 async function fetchAllRepositories(org, token) {
@@ -153,28 +194,40 @@ export async function fetchOrgData(org, token, repositoryNames) {
         }))
         : await fetchAllRepositories(org, token);
 
+    const publicRepos = repos.filter(repo => repo.visibility === 'PUBLIC' && !repo.isArchived);
+    await addPullRequestDetails(publicRepos, token);
+
     return {
         data: {
             organization: {
                 repositories: {
-                    nodes: repos.filter(repo => repo.visibility === 'PUBLIC' && !repo.isArchived)
+                    nodes: publicRepos
                 }
             }
         }
     };
 }
 
+/**
+ * Fetches every organization and rejects if any of them fails: a failed build
+ * keeps the last good deployment, a partial one would replace it.
+ */
+export async function fetchAllOrgs(orgNames, fetchOrgFn) {
+    const entries = await Promise.all(orgNames.map(async (orgName) => {
+        try {
+            return [orgName, await fetchOrgFn(orgName)];
+        } catch (error) {
+            throw new Error(`Could not fetch data for ${orgName}: ${error.message}`, { cause: error });
+        }
+    }));
+    return Object.fromEntries(entries);
+}
+
 export async function fetchWorkflowRunsForRepo(owner, repo, token) {
-    const response = await fetchWithRetry(`https://api.github.com/repos/${owner}/${repo}/actions/runs?per_page=1`, {
+    return fetchJson(`https://api.github.com/repos/${owner}/${repo}/actions/runs?per_page=1`, {
         method: 'GET',
         headers: createGitHubHeaders(token)
     });
-
-    if (!response.ok) {
-        throw new Error(`GitHub API error: ${response.statusText}`);
-    }
-
-    return response.json();
 }
 
 export async function fetchMagentoRepos(token) {
@@ -183,16 +236,10 @@ export async function fetchMagentoRepos(token) {
     let hasMoreRepos = true;
 
     while (hasMoreRepos) {
-        const response = await fetchWithRetry(`https://api.github.com/orgs/magento/repos?type=public&per_page=100&page=${page}`, {
+        const repos = await fetchJson(`https://api.github.com/orgs/magento/repos?type=public&per_page=100&page=${page}`, {
             method: 'GET',
             headers: createGitHubHeaders(token)
         });
-
-        if (!response.ok) {
-            throw new Error(`GitHub API error: ${response.statusText} (Status: ${response.status})`);
-        }
-
-        const repos = await response.json();
 
         if (repos.length < 100) {
             hasMoreRepos = false;
