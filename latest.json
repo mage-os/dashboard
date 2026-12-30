@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T04:39:23.040Z",
+  "generatedAt": "2026-12-30T05:30:12.615Z",
   "stats": {
     "totalRepos": 185,
     "totalIssues": 264,
@@ -1576,7 +1576,7 @@
               "url": "https://github.com/mage-os/mageos-magento2/issues/471",
               "createdAt": "2026-12-04T09:11:28Z",
               "updatedAt": "2026-12-14T05:09:33Z",
-              "ageDays": 15,
+              "ageDays": 16,
               "staleLevel": "ok",
               "labels": [],
               "priorityScore": 5,
@@ -5249,7 +5249,7 @@
           "url": "https://github.com/mage-os/generate-mirror-repo-js",
           "lastCommitDate": "2026-12-14T16:32:28Z",
           "lastWorkflowRun": {
-            "date": "2026-12-30T01:43:22.000Z",
+            "date": "2026-12-30T04:54:05.000Z",
             "conclusion": "success"
           },
           "issues": [
@@ -5622,7 +5622,7 @@
           "url": "https://github.com/mage-os/dashboard",
           "lastCommitDate": "2026-12-30T04:35:45Z",
           "lastWorkflowRun": {
-            "date": "2026-12-30T04:38:27.000Z",
+            "date": "2026-12-30T05:29:18.000Z",
             "conclusion": "in_progress"
           },
           "issues": [],
@@ -7738,7 +7738,7 @@
               "url": "https://github.com/mage-os/module-rma/issues/41",
               "createdAt": "2026-06-17T14:30:37Z",
               "updatedAt": "2026-06-19T04:46:08Z",
-              "ageDays": 193,
+              "ageDays": 194,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -9923,7 +9923,7 @@
               "url": "https://github.com/mage-os-lab/magento-workflows/issues/9",
               "createdAt": "2026-07-07T04:50:08Z",
               "updatedAt": "2026-07-29T04:47:57Z",
-              "ageDays": 153,
+              "ageDays": 154,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -9939,7 +9939,7 @@
               "url": "https://github.com/mage-os-lab/magento-workflows/issues/17",
               "createdAt": "2026-07-07T15:00:32Z",
               "updatedAt": "2026-07-29T04:45:18Z",
-              "ageDays": 153,
+              "ageDays": 154,
               "staleLevel": "critical",
               "labels": [],
               "priorityScore": 55,
@@ -13381,7 +13381,7 @@
           "url": "https://github.com/mage-os-lab/module-advanced-report",
           "lastCommitDate": "2026-12-19T16:47:37Z",
           "lastWorkflowRun": {
-            "date": "2026-12-26T09:04:24.000Z",
+            "date": "2026-12-30T05:23:28.000Z",
             "conclusion": "success"
           },
           "issues": [],
