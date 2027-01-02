@@ -1,5 +1,5 @@
 # Mage-OS Project Health Report
-Generated: Fri, 01 Jan 2027 23:22:45 GMT
+Generated: Sat, 02 Jan 2027 05:20:34 GMT
 
 ## Summary
 - **187** active repositories across 3 organizations
@@ -33,7 +33,7 @@ Generated: Fri, 01 Jan 2027 23:22:45 GMT
 |----|------------|-----|--------|---------------|
 | [Add release-mageos orchestration skill](https://github.com/mage-os/generate-mirror-repo-js/pull/351) | generate-mirror-repo-js (mage-os) | 126d | marcelmtz | commented |
 | [Fix widget security and Mage-OS 3.5 compatibility](https://github.com/mage-os-lab/module-widgetkit/pull/14) | module-widgetkit (mage-os-lab) | 113d | mattmacrocket | none |
-| [Add CMS widgets media export](https://github.com/mage-os/module-pagebuilder-template-import-export/pull/23) | module-pagebuilder-template-import-export (mage-os) | 66d | dadolun95 | changes_requested |
+| [Add CMS widgets media export](https://github.com/mage-os/module-pagebuilder-template-import-export/pull/23) | module-pagebuilder-template-import-export (mage-os) | 67d | dadolun95 | changes_requested |
 | [Add Release Please support](https://github.com/mage-os-lab/module-blog-hyva/pull/2) | module-blog-hyva (mage-os-lab) | 32d | Sental | commented |
 | [Let embedders turn off loading the next page on scroll](https://github.com/mage-os/directory/pull/34) | directory (mage-os) | 31d | DavidLambauer | none |
 | [Capture the search request body on its span with MAGE\_PROFILER\_SEARCH=query](https://github.com/mage-os-lab/module-profiler/pull/4) | module-profiler (mage-os-lab) | 31d | paales | changes_requested |
@@ -46,7 +46,7 @@ Generated: Fri, 01 Jan 2027 23:22:45 GMT
 | [Write a Github Action that runs the MFTF tests of Magento 2 as described here https://developer.adobe.com/commerce/testing/functional-testing-framework/cicd/](https://github.com/mage-os/mageos-magento2/issues/7) | mageos-magento2 (mage-os) | 1526d |
 | [Write a Github Action that runs the integration tests of Magento 2 as described here https://developer.adobe.com/commerce/testing/guide/integration/](https://github.com/mage-os/mageos-magento2/issues/3) | mageos-magento2 (mage-os) | 1526d |
 | [Write a Github Actions that runs the Jasmine tests for the frontend https://developer.adobe.com/commerce/testing/guide/js/](https://github.com/mage-os/mageos-magento2/issues/6) | mageos-magento2 (mage-os) | 1525d |
-| [Write a Github Action that runs the the semantic version checker as defined by https://developer.adobe.com/commerce/testing/guide/svc/](https://github.com/mage-os/mageos-magento2/issues/5) | mageos-magento2 (mage-os) | 1521d |
+| [Write a Github Action that runs the the semantic version checker as defined by https://developer.adobe.com/commerce/testing/guide/svc/](https://github.com/mage-os/mageos-magento2/issues/5) | mageos-magento2 (mage-os) | 1522d |
 | [Workflows On Inactive Repositories Should Remain Enabled](https://github.com/mage-os/terraform/issues/73) | terraform (mage-os) | 1208d |
 | [\[FEAT\] As a developer, I want to see these actions listed on the Github Marketplace.](https://github.com/mage-os/github-actions/issues/131) | github-actions (mage-os) | 1205d |
 | [\[FEAT\] Support Static Tests](https://github.com/mage-os/github-actions/issues/22) | github-actions (mage-os) | 1204d |
